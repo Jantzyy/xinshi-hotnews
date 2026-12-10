@@ -20,7 +20,7 @@ hot-news/
 ├── boards.mjs             七个板块的关键词与提示词
 ├── lib/                   复用的抓取与热度算法（来自 storage-news-bot）
 ├── data/                  输出的静态 JSON（网站读这里）
-├── site/                  静态网站（index.html / style.css / app.js）
+├── docs/                  静态网站（index.html / style.css / app.js）
 └── .github/workflows/     GitHub Actions 定时抓取
 ```
 
@@ -44,7 +44,7 @@ Actions 页 → 点左侧「行业热点抓取」→ Run workflow。首次跑约
 
 ### 4. 开启 GitHub Pages
 
-Settings → Pages → Source 选 `main` 分支的 `/site` 目录。保存后访问 `https://你的用户名.github.io/仓库名/`。workflow 每次抓取后会同时把 `data/*.json` 复制到 `site/data/`，网站读的就是这一份。
+Settings → Pages → Source 选 `main` 分支的 `/docs` 目录。保存后访问 `https://你的用户名.github.io/仓库名/`。workflow 每次抓取后会同时把 `data/*.json` 复制到 `docs/data/`，网站读的就是这一份。
 
 ### 5. 保证定时稳定（可选但建议）
 
@@ -68,7 +68,7 @@ node crawl.mjs --one=ai                            # 只跑 AI 板块
 node crawl.mjs                                     # 跑全部
 ```
 
-调试网站：在 `site/` 目录起一个静态服务器（如 `python -m http.server 8080`），浏览器打开即可。站点读的是 `site/data/`，与线上 GitHub Pages 完全一致；每次跑完 `crawl.mjs` 记得把 `data/*.json` 复制过去（workflow 已自动做这步）。
+调试网站：在 `docs/` 目录起一个静态服务器（如 `python -m http.server 8080`），浏览器打开即可。站点读的是 `docs/data/`，与线上 GitHub Pages 完全一致；每次跑完 `crawl.mjs` 记得把 `data/*.json` 复制过去（workflow 已自动做这步）。
 
 ## 小程序如何跳转
 

@@ -52,14 +52,14 @@ jobs:
 
       - name: 同步数据到站点目录
         run: |
-          mkdir -p site/data
-          cp data/*.json site/data/
+          mkdir -p docs/data
+          cp data/*.json docs/data/
 
       - name: 提交数据
         run: |
           git config user.name "hot-news-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/ site/data/
+          git add data/ docs/data/
           if git diff --cached --quiet; then
             echo "无数据变化"
           else
