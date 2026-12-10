@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>芯势热点 · 行业资讯站</title>
+<meta name="description" content="存储芯片、光通信、封装、设备与材料、算力芯片、逻辑芯片、AI 七大板块的行业热点与每日精选">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="mark">芯</span>
+    <div>
+      <div class="brand-name">芯势热点</div>
+      <div class="brand-sub">半导体与 AI 行业资讯站</div>
+    </div>
+  </div>
+  <div class="meta">
+    <span id="updated">数据加载中…</span>
+    <button id="themeBtn" class="icon-btn" title="切换深浅色" aria-label="切换深浅色">◐</button>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs" aria-label="板块导航"></nav>
+
+<main>
+  <section class="hero" id="hero">
+    <h1 id="heroTitle">今日热点</h1>
+    <p id="heroDesc">来自七大板块、按独立报道家数与时效计算的行业热点</p>
+  </section>
+
+  <div class="toolbar">
+    <div class="search-wrap">
+      <input id="search" type="search" placeholder="搜索标题或摘要…" aria-label="搜索">
+    </div>
+    <div class="sort-wrap">
+      <label for="sort">排序</label>
+      <select id="sort" aria-label="排序方式">
+        <option value="heat">热度</option>
+        <option value="time">时间</option>
+      </select>
+    </div>
+  </div>
+
+  <div id="list" class="list" aria-live="polite">
+    <div class="loading">正在加载资讯…</div>
+  </div>
+
+  <footer>
+    <p>数据每 3 小时更新一次 · 热度由独立报道源数量与时效计算，非模型主观评分</p>
+    <p class="fine">仅供行业学习与交流，内容版权归原作者所有 · <a href="https://github.com/KKKKhazix/AIHOT" target="_blank" rel="noopener">热点方法参考 AIHOT</a></p>
+  </footer>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

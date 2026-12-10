@@ -1,0 +1,128 @@
+{
+  "board": "compute",
+  "name": "算力芯片",
+  "desc": "GPU、AI 加速器与数据中心芯片",
+  "updatedAt": "2026-12-09T15:05:20.816Z",
+  "items": [
+    {
+      "rank": 1,
+      "title": "韩媒：25亿美元英伟达AI芯片被走私，涉中国军方关联企业",
+      "summary": "韩国媒体报道称，约25亿美元规模的英伟达AI芯片被走私流出，客户中包括与中国军方有关联的企业。该案凸显高端GPU出口管制的执行漏洞，可能推动美国进一步收紧对华AI芯片出口审查与转运监管，对英伟达中国区营收结构及全球算力供应链合规成本产生实质影响。",
+      "source": "The Elec",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66627",
+      "heat": 28,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796827566000,
+      "region": "其他"
+    },
+    {
+      "rank": 2,
+      "title": "AMD收购Robotec.ai，挑战英伟达机器人全栈",
+      "summary": "AMD宣布收购机器人AI软件公司Robotec.ai，补强仿真与机器人开发工具链，直接对标英伟达在机器人领域从芯片到软件的全栈布局。此举显示AMD正把GPU算力优势向Physical AI与边缘推理场景延伸，AI加速器的竞争焦点从单纯算力转向软件生态与开发平台。",
+      "source": "Digitimes",
+      "url": "https://www.digitimes.com/news/a20261209VL238/amd-nvidia-hardware-software-testing.html",
+      "heat": 22,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796806953000,
+      "region": "台"
+    },
+    {
+      "rank": 3,
+      "title": "三星SK海力士将在CES 2027展示AI内存新品",
+      "summary": "三星与SK海力士计划在CES 2027展示面向AI的新一代内存芯片，机构预计明年AI芯片全球出货量维持双位数成长。HBM与高容量DRAM是GPU与AI加速器的关键配套，存储厂商的新品节奏直接影响加速器的带宽规格与出货能力，是判断明年算力供给的重要先行指标。",
+      "source": "21世纪经济报道",
+      "url": "https://finance.eastmoney.com/a/202612093951087517.html",
+      "heat": 20,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1796799840000,
+      "region": "其他"
+    },
+    {
+      "rank": 4,
+      "title": "海光信息将发布新一代国产高端GPU",
+      "summary": "海光信息宣布将发布新一代国产高端GPU，延续其DCU/GPU产品线迭代节奏。这是国产算力芯片在高端训练与推理市场的又一进展，直接对标国际主流数据中心GPU，对国产替代进程与国内AI算力供给格局具有指标意义，后续需关注具体型号规格与量产时间表。",
+      "source": "新京报",
+      "url": "https://finance.eastmoney.com/a/202612093951473635.html",
+      "heat": 17,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1796825930000,
+      "region": "其他"
+    },
+    {
+      "rank": 5,
+      "title": "羲禾科技拟募资18.3亿投AI算力硅光芯片",
+      "summary": "羲禾科技拟首发募资18.30亿元，投向AI算力及数据中心硅光集成芯片等项目，12月16日申购。硅光集成是解决大规模GPU集群高速互联功耗与带宽瓶颈的关键技术路线，该募投项目反映国内在光互连芯片环节的资本投入正在加码，对算力集群scale-out能力有直接支撑作用。",
+      "source": "中国证券报·中证网",
+      "url": "https://finance.eastmoney.com/a/202612093950990575.html",
+      "heat": 17,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1796783225000,
+      "region": "其他"
+    },
+    {
+      "rank": 6,
+      "title": "中科曙光将发国产GPU超节点，对标NVL72",
+      "summary": "中科曙光宣布将推出基于国产GPU的超节点方案，部分性能对标英伟达NVL72机柜级系统。超节点是当前AI数据中心从单卡走向整机柜互联的关键形态，此举意味着国产GPU厂商开始以系统级方案参与竞争，对国产算力集群的scale-up互联能力与生态适配提出更高要求。",
+      "source": "每日经济新闻",
+      "url": "https://stock.eastmoney.com/a/202612093951012844.html",
+      "heat": 17,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1796783072000,
+      "region": "其他"
+    },
+    {
+      "rank": 7,
+      "title": "英伟达与韩国政府合作在延世大学建AI-RAN研究枢纽",
+      "summary": "英伟达将依据与韩国政府的协议，在延世大学建设开放的AI-RAN研究枢纽，配备其GPU平台用于AI与无线接入网融合研究。AI-RAN被视为6G时代把算力下沉到电信网络的关键路线，英伟达借此把GPU生态从数据中心延伸至运营商基础设施，与诺基亚、三星等阵营形成路线竞争。",
+      "source": "Digitimes",
+      "url": "https://www.digitimes.com/news/a20261209VL205/nvidia-government-hardware-equipment-ericsson.html",
+      "heat": 17,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796782093000,
+      "region": "台"
+    },
+    {
+      "rank": 8,
+      "title": "AI芯片管制临近，广达纬创11月营收近翻倍",
+      "summary": "在AI芯片出口管制政策可能收紧的背景下，广达与纬创11月营收接近翻倍，反映AI服务器代工订单持续强劲。作为英伟达等加速器的主要系统组装方，两家台厂的营收是观察AI芯片实际出货与供应链备货节奏的高频指标，也显示管制预期正在推动提前拉货。",
+      "source": "Digitimes",
+      "url": "https://www.digitimes.com/news/a20261209PD209/revenue-quanta-chips-wistron-nvidia.html",
+      "heat": 16,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796778179000,
+      "region": "台"
+    },
+    {
+      "rank": 9,
+      "title": "汇丰：2028年定制AI芯片或占HBM需求57%",
+      "summary": "汇丰研报指出，随着Google、AWS、Meta等云厂商加速自研ASIC，定制AI芯片到2028年可能占HBM总需求的57%。这一结构变化意味着HBM供给正从通用GPU向ASIC阵营倾斜，将重塑存储厂商的客户结构与产能分配，也反映AI加速器市场由单一GPU主导走向GPU与ASIC并行的格局。",
+      "source": "Digitimes",
+      "url": "https://www.digitimes.com/news/a20261208VL222/hbm-chips-2028-demand-google.html",
+      "heat": 16,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796775600000,
+      "region": "台"
+    },
+    {
+      "rank": 10,
+      "title": "台湾AI散热厂商营收创新高，押注ASIC",
+      "summary": "台湾AI散热厂商营收创下新高，并把2027年增长押注在ASIC服务器上。随着GPU与自研ASIC功耗持续攀升，液冷与均热方案成为数据中心部署瓶颈之一，散热供应链的订单结构变化可侧面反映ASIC阵营在AI算力中的份额提升。",
+      "source": "Digitimes",
+      "url": "https://www.digitimes.com/news/a20261208PD230/revenue-taiwan-cooling-2027-fositek.html",
+      "heat": 14,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796754960000,
+      "region": "台"
+    }
+  ]
+}

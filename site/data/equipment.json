@@ -1,0 +1,128 @@
+{
+  "board": "equipment",
+  "name": "设备与材料",
+  "desc": "半导体设备、光刻、材料与零部件",
+  "updatedAt": "2026-12-09T15:05:01.777Z",
+  "items": [
+    {
+      "rank": 1,
+      "title": "韩国Eosol挑战激光科技EUV掩模检测设备垄断",
+      "summary": "据The Elec报道，韩国Eosol在击败KLA之后，进一步挑战激光科技在EUV掩模检测设备上的垄断地位。EUV掩模检测是先进制程良率控制的关键环节，本土设备商切入该领域，意味着EUV配套检测设备供给格局可能松动，对掩模与检测设备产业链具有实质意义。",
+      "source": "The Elec",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66499",
+      "heat": 19,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796797115000,
+      "region": "其他"
+    },
+    {
+      "rank": 2,
+      "title": "中国拟对NAND技术实施出口管制，或波及三星SK海力士",
+      "summary": "Digitimes报道，中国正评估对NAND闪存技术实施出口限制，可能影响Samsung与SK Hynix在华产线的技术升级与设备采购。若落地，将改变存储设备与材料的区域供需格局，涉及沉积、刻蚀及先进封装设备的订单节奏，产业链需关注政策细则与执行范围。",
+      "source": "Digitimes",
+      "url": "https://www.digitimes.com/news/a20261209VL220/samsung-technology-nand-sk-hynix-design.html",
+      "heat": 18,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796788500000,
+      "region": "台"
+    },
+    {
+      "rank": 3,
+      "title": "应用材料每季增聘千名服务人员应对晶圆厂扩产",
+      "summary": "据Digitimes报道，Applied Materials每季度新增约1000名服务人员，以应对全球晶圆厂建设潮带来的设备安装与维护需求。服务团队规模快速扩张，说明设备装机量增长已超出原厂支持能力，设备厂商正把服务能力作为竞争要素，对零部件与备件供应体系提出更高要求。",
+      "source": "Digitimes",
+      "url": "https://www.digitimes.com/news/a20261209VL211/applied-materials-fab-equipment-online-capacity.html",
+      "heat": 18,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796787948000,
+      "region": "台"
+    },
+    {
+      "rank": 4,
+      "title": "Intel：2027年服务器增长取决于Intel 3产能而非路线图",
+      "summary": "Intel表示，2027年服务器业务增长的关键变量是Intel 3制程的供给能力，而非产品路线图本身。这一表态显示先进制程产能爬坡仍是其服务器竞争力的瓶颈，也间接影响上游设备与材料的拉货节奏，产能兑现情况将成为观察其制程进展的核心指标。",
+      "source": "Digitimes",
+      "url": "https://www.digitimes.com/news/a20261209VL209/intel-2027-intel-3-roadmap-growth.html",
+      "heat": 17,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796784453000,
+      "region": "台"
+    },
+    {
+      "rank": 5,
+      "title": "灵动佳芯完成超亿元A轮融资，宁德时代与元禾璞华领投",
+      "summary": "灵动佳芯完成超亿元A轮融资，由宁德时代与元禾璞华联合领投。资金将用于芯片相关产品研发与量产，产业方与投资机构联合下注，反映电池与电子产业链对上游芯片及配套材料的战略布局意图，值得关注其后续产品落地节奏。",
+      "source": "界面新闻",
+      "url": "https://finance.eastmoney.com/a/202612093950986370.html",
+      "heat": 17,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1796783840000,
+      "region": "其他"
+    },
+    {
+      "rank": 6,
+      "title": "物产中大投资赋能浙江电子核心产业链强链补链",
+      "summary": "物产中大投资表示，通过投资赋能强链补链，助力浙江省电子核心产业发展。该动作体现产业资本以股权投资方式介入电子核心环节，重点通常落在半导体设备、材料与零部件等短板领域，对区域产业链的协同与国产替代进程形成支撑。",
+      "source": "中国证券报",
+      "url": "https://finance.eastmoney.com/a/202612083950369321.html",
+      "heat": 12,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1796734020000,
+      "region": "其他"
+    },
+    {
+      "rank": 7,
+      "title": "西安国资5000万元注资一家半导体公司",
+      "summary": "西安国资以5000万元注资一家半导体公司，地方国资继续加码半导体产业布局。此类注资通常指向本地设备、材料或特色工艺项目，反映地方政府在产业链补链强链上的资金投入，对区域半导体设备与材料生态的培育具有直接推动作用。",
+      "source": "每日经济新闻",
+      "url": "https://finance.eastmoney.com/a/202612083950339734.html",
+      "heat": 12,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1796730962000,
+      "region": "其他"
+    },
+    {
+      "rank": 8,
+      "title": "德冠新材向消费电子、新能源电池高功能薄膜材料拓展",
+      "summary": "德冠新材表示，正将业务向消费电子、新能源电池等高功能薄膜材料领域拓展。薄膜材料是电子与电池制造的重要上游环节，此次延伸反映材料企业在高端应用上的产品结构升级，对电子材料与电池材料供应链的国产化配套具有参考意义。",
+      "source": "南方财经网",
+      "url": "https://finance.eastmoney.com/a/202612093951268939.html",
+      "heat": 11,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1796814357000,
+      "region": "其他"
+    },
+    {
+      "rank": 9,
+      "title": "SEMI：2028年全球半导体设备销售额将达2790亿美元",
+      "summary": "SEMI报告预测，2028年全球半导体设备销售额将达2790亿美元，创历史新高。这一预测反映出AI算力与先进制程扩产对设备需求的持续拉动，为刻蚀、薄膜沉积、光刻、量测等各环节设备厂商提供中长期景气度参照，也意味着设备与零部件供应链的产能规划需同步跟进。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/039/390.htm",
+      "heat": 11,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796810490000,
+      "region": "其他"
+    },
+    {
+      "rank": 10,
+      "title": "民德电子6英寸高端特色工艺晶圆代工产线具备多项核心技术",
+      "summary": "民德电子表示，已建成的6英寸高端特色工艺晶圆代工产线具备多项核心技术工艺。特色工艺产线的建成投产，将带动相关刻蚀、薄膜、清洗等设备及材料的需求，也体现国内在功率、模拟等特色工艺环节的产能扩张正在落地。",
+      "source": "南方财经网",
+      "url": "https://finance.eastmoney.com/a/202612083950309551.html",
+      "heat": 6,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1796735510000,
+      "region": "其他"
+    }
+  ]
+}

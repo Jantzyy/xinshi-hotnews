@@ -1,0 +1,69 @@
+name: 行业热点抓取
+
+# 每 3 小时抓取一次，输出静态 JSON 到 data/，网站直接读。
+# 私有仓库的 schedule 会被 GitHub 降频，建议用 cron-job.org 定时 POST 本 workflow（见 README）。
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      one:
+        description: '只跑单个板块（留空=全部），可选 storage/optical/packaging/equipment/compute/logic/ai'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hot-news-crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: 写入运行密钥（仅内存，不入库）
+        run: |
+          mkdir -p lib
+          printf 'DEEPSEEK_API_KEY=%s\n' "${{ secrets.DEEPSEEK_API_KEY }}" > lib/.env.local
+          chmod 600 lib/.env.local
+
+      - name: 抓取与精选
+        env:
+          PER_BOARD: 10
+        run: |
+          if [ -n "${{ github.event.inputs.one }}" ]; then
+            node crawl.mjs --one=${{ github.event.inputs.one }}
+          else
+            node crawl.mjs
+          fi
+
+      - name: 清理密钥文件
+        if: always()
+        run: rm -f lib/.env.local
+
+      - name: 同步数据到站点目录
+        run: |
+          mkdir -p site/data
+          cp data/*.json site/data/
+
+      - name: 提交数据
+        run: |
+          git config user.name "hot-news-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/ site/data/
+          if git diff --cached --quiet; then
+            echo "无数据变化"
+          else
+            git commit -m "chore: 更新热点数据 $(date -u +%F' '%H:%M' UTC')"
+            git pull --rebase --no-edit origin main || true
+            git push
+          fi

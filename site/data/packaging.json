@@ -1,0 +1,128 @@
+{
+  "board": "packaging",
+  "name": "封装",
+  "desc": "先进封装、Chiplet 与测试",
+  "updatedAt": "2026-12-09T15:04:43.106Z",
+  "items": [
+    {
+      "rank": 1,
+      "title": "AI与Chiplet时代的信号与电源完整性",
+      "summary": "SemiEngineering刊文探讨AI算力芯片与Chiplet架构下信号完整性（SI）与电源完整性（PI）的设计挑战，涉及高速互连、供电网络与多die封装的协同优化。随着HBM与2.5D/3D封装普及，SI/PI已成为先进封装设计的关键瓶颈，直接影响良率与性能，对封装设计与EDA流程提出更高要求。",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/signal-and-power-integrity-in-the-era-of-ai-and-chiplets/",
+      "heat": 21,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796803400000,
+      "region": "其他"
+    },
+    {
+      "rank": 2,
+      "title": "Touch Taiwan 2027年更名Tech Taiwan，聚焦先进封装与硅光子",
+      "summary": "Digitimes报道，Touch Taiwan展会将于2027年更名为Tech Taiwan，主题转向先进封装与硅光子（SiPh）。这反映台湾显示产业向半导体先进封装与光电共封装（CPO）延伸的趋势，展会将为CoWoS、面板级封装及硅光互连提供展示平台，凸显先进封装在区域产业布局中的核心地位。",
+      "source": "Digitimes",
+      "url": "https://www.digitimes.com/news/a20261208PD236/packaging-touch-taiwan-taiwan-siph-2027.html",
+      "heat": 20,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796800500000,
+      "region": "台"
+    },
+    {
+      "rank": 3,
+      "title": "天成先进完成A轮4.8亿元融资，惠华基金领投",
+      "summary": "科创板日报消息，先进封装企业天成先进完成A轮融资4.8亿元，由国家级基金惠华基金领投。资金将用于先进封装产线与技术研发。国家级基金加注表明资本对先进封装赛道的持续看好，有助于补充国内高端封装产能，推动Chiplet与2.5D/3D封装本土化供给。",
+      "source": "科创板日报",
+      "url": "https://finance.eastmoney.com/a/202612093951017180.html",
+      "heat": 18,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1796787980000,
+      "region": "其他"
+    },
+    {
+      "rank": 4,
+      "title": "Intel：2027年服务器增长取决于Intel 3产能而非路线图",
+      "summary": "Digitimes报道，Intel表示2027年服务器业务增长节奏将由Intel 3制程的供给能力决定，而非产品路线图。这意味其先进制程产能爬坡成为关键变量，直接影响服务器CPU的封装与供货节奏，也牵动先进封装产能分配与数据中心芯片供给格局。",
+      "source": "Digitimes",
+      "url": "https://www.digitimes.com/news/a20261209VL209/intel-2027-intel-3-roadmap-growth.html",
+      "heat": 17,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796784453000,
+      "region": "台"
+    },
+    {
+      "rank": 5,
+      "title": "长电科技发布面向AI、HPC、HBM的五项先进封装技术战略",
+      "summary": "Digitimes报道，JCET（长电科技）公布面向AI、HPC与HBM的五项先进封装技术战略，覆盖2.5D/3D、高密度互连与堆叠封装等方向。作为国内封测龙头，其技术路线明确指向高算力芯片封装需求，有助于提升在HBM与Chiplet供应链中的份额与产能布局。",
+      "source": "Digitimes",
+      "url": "https://www.digitimes.com/news/a20261208PD225/packaging-jcet-hpc-demand-hbm.html",
+      "heat": 16,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796779350000,
+      "region": "台"
+    },
+    {
+      "rank": 6,
+      "title": "韩国Pemtron拟设台湾基地，瞄准HBM与ABF载板检测需求",
+      "summary": "Digitimes报道，韩国检测设备商Pemtron计划在台湾设立基地，切入HBM与ABF载板检测市场。随着HBM堆叠层数与ABF载板精度要求提升，检测环节成为封装良率控制关键，此举反映先进封装检测设备供应链向台湾聚拢，也加剧该环节的竞争。",
+      "source": "Digitimes",
+      "url": "https://www.digitimes.com/news/a20261208PD232/inspection-taiwan-hbm-equipment-abf-substrate.html",
+      "heat": 16,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796776460000,
+      "region": "台"
+    },
+    {
+      "rank": 7,
+      "title": "台积电、三星暂停部分中国客户先进制程车规芯片项目",
+      "summary": "雷锋网消息，台积电、三星暂停部分中国客户的先进制程车规芯片项目，同期奥迪宣布未来几年再裁员12500人。先进制程车规项目暂停反映出口管制与客户结构调整对晶圆代工及封装订单的传导，车规芯片的先进封装与测试需求节奏或随之放缓。",
+      "source": "雷锋网",
+      "url": "https://www.leiphone.com/category/zaobao/ZKpuROLHz4UzZatT.html",
+      "heat": 15,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796795940000,
+      "region": "其他"
+    },
+    {
+      "rank": 8,
+      "title": "小鹏回应BIS新规：图灵芯片生产与供应链正常",
+      "summary": "IT之家报道，小鹏集团副总裁于涛回应美国BIS新规影响，称目前图灵芯片的生产与供应链一切正常。该表态涉及自研车规芯片的制造与封装供应稳定性，反映新规下车企对先进制程与封装供应链的关切，后续流片与封测安排仍待观察。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/039/502.htm",
+      "heat": 12,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796819457000,
+      "region": "其他"
+    },
+    {
+      "rank": 9,
+      "title": "AI需求涨3200倍而芯片算力仅提升13倍，算力供给何解",
+      "summary": "南方都市报报道，AI需求增长达3200倍，而芯片算力仅提升13倍，供需缺口显著。文章探讨算力供给路径，涉及先进制程、Chiplet与先进封装等提升单位面积算力的手段，凸显封装环节在缓解算力瓶颈中的价值，也反映产业对高密度集成路线的期待。",
+      "source": "南方都市报",
+      "url": "https://finance.eastmoney.com/a/202612093951426370.html",
+      "heat": 11,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1796814240000,
+      "region": "其他"
+    },
+    {
+      "rank": 10,
+      "title": "付鹏对话黄卫平：看懂AI时代的光连接",
+      "summary": "凤凰网财经刊出付鹏与黄卫平的对话，聚焦AI时代的光连接产业。讨论涵盖光模块、硅光与光电共封装（CPO）等方向，涉及光互连在AI数据中心中的角色。光电共封装被视为先进封装的重要延伸路线，其产业化节奏将影响封装与光器件的融合进程。",
+      "source": "凤凰网财经",
+      "url": "https://finance.eastmoney.com/a/202612083950396457.html",
+      "heat": 9,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1796736901000,
+      "region": "其他"
+    }
+  ]
+}

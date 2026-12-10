@@ -1,0 +1,128 @@
+{
+  "board": "logic",
+  "name": "逻辑芯片",
+  "desc": "CPU、制程节点与晶圆代工",
+  "updatedAt": "2026-12-09T15:05:38.936Z",
+  "items": [
+    {
+      "rank": 1,
+      "title": "小鹏回应：两代图灵芯片均已获BIS分类认证",
+      "summary": "小鹏副总裁于涛回应芯片关切称，两代图灵芯片均已获得BIS的分类认证，生产及供应链一切正常。图灵芯片为小鹏自研的车规级AI芯片，此次表态澄清了外界对其出口管制合规与代工供给的疑虑，对自研车规芯片的供应链稳定性与量产节奏具有说明意义。",
+      "source": "红星资本局",
+      "url": "https://finance.eastmoney.com/a/202612093951475472.html",
+      "heat": 19,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1796826374000,
+      "region": "其他"
+    },
+    {
+      "rank": 2,
+      "title": "LG Innotek开始向英特尔供应PC CPU用FC-BGA基板",
+      "summary": "LG Innotek已开始向英特尔供应PC CPU用FC-BGA基板，切入英特尔封装基板供应链。FC-BGA是CPU封装关键材料，此前主要由日本、中国台湾厂商主导。此次供货意味着韩国厂商在高端封装基板环节份额提升，也反映英特尔在PC CPU产能爬坡中对基板供给的多元化布局，对先进封装产业链供给格局有参考意义。",
+      "source": "科创板日报",
+      "url": "https://finance.eastmoney.com/a/202612093951050156.html",
+      "heat": 19,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1796795051000,
+      "region": "其他"
+    },
+    {
+      "rank": 3,
+      "title": "AWS高管谈内存与CPU紧缺问题",
+      "summary": "AWS高管戴夫・特雷德韦尔就内存与CPU紧缺问题发表看法，指出云数据中心在AI负载快速增长下面临处理器与内存供给紧张。这反映AI算力扩张正加剧通用CPU与DRAM的供需失衡，对服务器CPU采购节奏、云厂商资本开支及上游晶圆代工产能分配均有直接影响。",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcptsk5529160.shtml",
+      "heat": 17,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796810069000,
+      "region": "其他"
+    },
+    {
+      "rank": 4,
+      "title": "AMD中国营收占比22%，出口风险低于英伟达",
+      "summary": "Digitimes分析指出，AMD来自中国的营收占比约22%，但其对华出口风险低于英伟达，主要因产品结构与管制适用范围不同。这为评估AMD在中国市场的CPU与GPU业务敞口提供参考，也关系到其MI系列与服务器CPU的对华出货节奏及全球营收结构。",
+      "source": "Digitimes",
+      "url": "https://www.digitimes.com/news/a20261209PD215/amd-nvidia-revenue-business-pc.html",
+      "heat": 17,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796785221000,
+      "region": "台"
+    },
+    {
+      "rank": 5,
+      "title": "英特尔：2027年服务器增长取决于Intel 3供给而非路线图",
+      "summary": "英特尔表示，2027年服务器业务增长节奏将由Intel 3制程的供给能力决定，而非产品路线图本身。这意味先进制程良率与晶圆产能成为其服务器CPU放量的核心变量，也侧面反映Intel 3量产爬坡对英特尔代工与产品竞争力的关键作用，是观察其制程节点进展的重要信号。",
+      "source": "Digitimes",
+      "url": "https://www.digitimes.com/news/a20261209VL209/intel-2027-intel-3-roadmap-growth.html",
+      "heat": 17,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796784453000,
+      "region": "台"
+    },
+    {
+      "rank": 6,
+      "title": "三星电子拟144.6亿美元收购液冷公司",
+      "summary": "三星电子拟以144.6亿美元收购一家液冷公司，加码数据中心散热布局。随着AI服务器功率密度提升，液冷成为算力基础设施关键环节。此举若落地，将强化三星在数据中心热管理的能力，与其存储、代工业务形成协同，也反映芯片巨头向算力基础设施纵向延伸的趋势。",
+      "source": "21世纪经济报道",
+      "url": "https://finance.eastmoney.com/a/202612093950989846.html",
+      "heat": 17,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1796784120000,
+      "region": "其他"
+    },
+    {
+      "rank": 7,
+      "title": "台积电、三星暂停部分中国客户先进制程车规芯片项目",
+      "summary": "据报道，台积电、三星已暂停部分中国客户的先进制程车规芯片项目，涉及车规级先进节点代工。此举与出口管制及客户资质审查趋严相关，直接影响中国车规芯片设计公司的先进制程流片路径，或将推动其转向成熟制程或本土代工产能，对晶圆代工订单结构与车规供应链影响值得关注。",
+      "source": "雷锋网",
+      "url": "https://www.leiphone.com/category/zaobao/ZKpuROLHz4UzZatT.html",
+      "heat": 15,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796795940000,
+      "region": "其他"
+    },
+    {
+      "rank": 8,
+      "title": "内存涨价叠加，英特尔预测2027年PC消费量降10%",
+      "summary": "英特尔预测，受内存价格持续上涨影响，2027年PC市场消费量将下降约10%。内存成本上升推高整机BOM，压制PC出货，进而影响CPU需求节奏。这反映存储涨价正沿产业链传导至PC终端与处理器出货预期，是判断2027年PC CPU需求与晶圆代工产能规划的重要参考。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/039/539.htm",
+      "heat": 13,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796827928000,
+      "region": "其他"
+    },
+    {
+      "rank": 9,
+      "title": "华擎Z790主板BIOS更新至0x138微码",
+      "summary": "华擎为Z790主板发布BIOS更新，将微码升级至0x138，为英特尔Raptor Lake Next-S新处理器提供优化支持。微码更新通常对应新步进或新SKU的兼容与稳定性改进，表明英特尔桌面平台仍在推进产品迭代，对主板厂商适配节奏与CPU上市准备具有参考意义。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/039/525.htm",
+      "heat": 13,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796824970000,
+      "region": "其他"
+    },
+    {
+      "rank": 10,
+      "title": "Rapidus发布Rapidus DREAM",
+      "summary": "日本先进制程代工企业Rapidus发布Rapidus DREAM。该公司正推进2nm级制程研发与试产，目标是2027年实现量产。此次发布是其技术路线与生态布局的对外披露，作为日本本土先进逻辑代工的关键项目，其进展对全球2nm代工竞争格局与设备材料供应链具有观察价值。",
+      "source": "东方财富快讯",
+      "url": "https://finance.eastmoney.com/a/202612093951341770.html",
+      "heat": 11,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1796819053000,
+      "region": "其他"
+    }
+  ]
+}

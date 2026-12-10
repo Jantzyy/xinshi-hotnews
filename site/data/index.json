@@ -1,0 +1,47 @@
+{
+  "updatedAt": "2026-12-09T15:03:30.445Z",
+  "boards": [
+    {
+      "key": "storage",
+      "name": "存储芯片",
+      "desc": "DRAM、NAND、HBM 与新型存储",
+      "count": 10
+    },
+    {
+      "key": "optical",
+      "name": "光通信",
+      "desc": "光模块、硅光、CPO 与光互连",
+      "count": 10
+    },
+    {
+      "key": "packaging",
+      "name": "封装",
+      "desc": "先进封装、Chiplet 与测试",
+      "count": 10
+    },
+    {
+      "key": "equipment",
+      "name": "设备与材料",
+      "desc": "半导体设备、光刻、材料与零部件",
+      "count": 10
+    },
+    {
+      "key": "compute",
+      "name": "算力芯片",
+      "desc": "GPU、AI 加速器与数据中心芯片",
+      "count": 10
+    },
+    {
+      "key": "logic",
+      "name": "逻辑芯片",
+      "desc": "CPU、制程节点与晶圆代工",
+      "count": 10
+    },
+    {
+      "key": "ai",
+      "name": "AI",
+      "desc": "大模型、AI 产品与行业动态（沿用原资讯口径）",
+      "count": 10
+    }
+  ]
+}
