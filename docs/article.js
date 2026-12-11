@@ -82,8 +82,11 @@
       '<div class="article-actions">' +
         (x.url ? '<a class="primary-btn" href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer">查看原文 →</a>' : "") +
         '<a class="ghost-btn" href="index.html">← 返回列表</a>' +
-      "</div>";
+      "</div>" +
+      '<div class="article-vote" id="articleVote"></div>';
 
-    await initTwikoo(window.HotNews.newsId(x));
+    /* 阅读页也放一组投票按钮 */
+    if (window.HotVote) window.HotVote.renderButtons(document.getElementById("articleVote"), id);
+    await initTwikoo(id);
   })();
 })();
