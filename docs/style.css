@@ -128,3 +128,68 @@ footer p { margin: 4px 0; }
   .item { padding: 14px; }
   .item h2 { font-size: 15px; }
 }
+
+/* ============ 哈利波特风格 · 送信猫头鹰 ============ */
+.owl-sky {
+  position: fixed; inset: 0; z-index: 0;
+  overflow: hidden; pointer-events: none;
+}
+.owl-fly {
+  position: absolute; left: -140px;
+  width: 70px; height: auto;
+  animation: owl-cross linear infinite;
+  will-change: transform;
+}
+.owl-fly.owl-reverse { animation-name: owl-cross-reverse; }
+.owl {
+  width: 100%; height: auto; display: block;
+  animation: owl-bob var(--bob, 3s) ease-in-out infinite;
+  filter: drop-shadow(0 3px 3px rgba(0,0,0,.18));
+}
+.wing-l { transform-box: fill-box; transform-origin: right center; animation: flap-l var(--flap, .4s) ease-in-out infinite; }
+.wing-r { transform-box: fill-box; transform-origin: left center;  animation: flap-r var(--flap, .4s) ease-in-out infinite; }
+
+@keyframes owl-cross {
+  0%   { transform: translateX(0) translateY(0); }
+  100% { transform: translateX(calc(100vw + 280px)) translateY(-4vh); }
+}
+@keyframes owl-cross-reverse {
+  0%   { transform: translateX(calc(100vw + 140px)) translateY(0) scaleX(-1); }
+  100% { transform: translateX(-160px) translateY(-5vh) scaleX(-1); }
+}
+@keyframes owl-bob {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50%      { transform: translateY(-14px) rotate(3deg); }
+}
+@keyframes flap-l {
+  0%, 100% { transform: rotate(14deg); }
+  50%      { transform: rotate(-30deg); }
+}
+@keyframes flap-r {
+  0%, 100% { transform: rotate(-14deg); }
+  50%      { transform: rotate(30deg); }
+}
+
+.owl-star {
+  position: absolute; width: var(--size, 3px); height: var(--size, 3px);
+  border-radius: 50%; background: #fff;
+  box-shadow: 0 0 6px 2px rgba(255, 244, 200, .5);
+  animation: twinkle 4s ease-in-out infinite;
+}
+@keyframes twinkle {
+  0%, 100% { opacity: .15; transform: scale(.7); }
+  50%      { opacity: .75; transform: scale(1.15); }
+}
+
+/* 内容层盖在猫头鹰之上，保证可读性 */
+.topbar { z-index: 2; }
+main { position: relative; z-index: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .owl-fly, .owl, .wing-l, .wing-r, .owl-star { animation: none !important; }
+  .owl-fly { left: auto; right: 4%; }
+}
+
+@media (max-width: 600px) {
+  .owl-sky { opacity: .7; }
+}

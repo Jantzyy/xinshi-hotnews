@@ -49,7 +49,7 @@ function renderHero() {
   const cur = state.boards.find((b) => b.key === state.board);
   if (state.board === "hot") {
     $("#heroTitle").textContent = "今日热点";
-    $("#heroDesc").textContent = "七大板块按独立报道家数与时效计算的行业热点 · 每 3 小时更新";
+    $("#heroDesc").textContent = "七大板块按独立报道家数与时效计算的行业热点 · 每 6 小时更新";
   } else {
     $("#heroTitle").textContent = cur ? cur.name : "板块资讯";
     $("#heroDesc").textContent = cur ? cur.desc : "";

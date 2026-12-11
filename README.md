@@ -48,7 +48,7 @@ Settings → Pages → Source 选 `main` 分支的 `/docs` 目录。保存后访
 
 ### 5. 保证定时稳定（可选但建议）
 
-私有仓库的 `schedule` 会被 GitHub 降频。用 cron-job.org 每 3 小时 POST 一次：
+私有仓库的 `schedule` 会被 GitHub 降频。用 cron-job.org 每 6 小时 POST 一次：
 
 ```
 POST https://api.github.com/repos/<用户>/<仓库>/actions/workflows/daily.yml/dispatches

@@ -1,10 +1,10 @@
 name: 行业热点抓取
 
-# 每 3 小时抓取一次，输出静态 JSON 到 data/，网站直接读。
+# 每 6 小时抓取一次，输出静态 JSON 到 data/，网站直接读。
 # 私有仓库的 schedule 会被 GitHub 降频，建议用 cron-job.org 定时 POST 本 workflow（见 README）。
 on:
   schedule:
-    - cron: "23 */3 * * *"
+    - cron: "23 */6 * * *"
   workflow_dispatch:
     inputs:
       one:
