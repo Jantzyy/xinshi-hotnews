@@ -82,6 +82,7 @@ function render() {
       x.mediaCount > 1 ? x.mediaCount + " 家媒体报道" : "",
       x.pub ? timeAgo(x.pub) : "",
     ].filter(Boolean).join(" · ");
+    const nid = window.HotNews.newsId(x);
     const inner =
       '<div class="item-head">' +
         '<span class="rank' + (i < 3 ? " top" : "") + '">' + (i + 1) + "</span>" +
@@ -90,10 +91,9 @@ function render() {
       "<h2>" + esc(x.title || "") + "</h2>" +
       (x.summary ? "<p>" + esc(x.summary) + "</p>" : "") +
       '<div class="item-foot"><span>' + foot + "</span>" +
-      (x.url ? "<span>查看原文 →</span>" : "") + "</div>";
-    return x.url
-      ? '<a class="item" href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer">' + inner + "</a>"
-      : '<div class="item">' + inner + "</div>";
+      '<span>阅读与评论 →</span></div>';
+    /* 点整条进我们的阅读页（可在里面评论、再跳原文） */
+    return '<a class="item" href="article.html?id=' + encodeURIComponent(nid) + '">' + inner + "</a>";
   }).join("");
 }
 
