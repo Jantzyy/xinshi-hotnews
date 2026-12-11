@@ -92,9 +92,18 @@ function render() {
       (x.summary ? "<p>" + esc(x.summary) + "</p>" : "") +
       '<div class="item-foot"><span>' + foot + "</span>" +
       '<span>阅读与评论 →</span></div>';
-    /* 点整条进我们的阅读页（可在里面评论、再跳原文） */
-    return '<a class="item" href="article.html?id=' + encodeURIComponent(nid) + '">' + inner + "</a>";
+    /* 外层 div 包住：链接负责进阅读页，右下角投票按钮在链接之外 */
+    return '<div class="item" data-nid="' + nid + '">' +
+      '<a class="item-link" href="article.html?id=' + encodeURIComponent(nid) + '">' + inner + "</a>" +
+      '<div class="vote-slot"></div>' +
+      "</div>";
   }).join("");
+  /* 给每条注入 Attention / Ignore 按钮 */
+  if (window.HotVote) {
+    box.querySelectorAll(".item").forEach((el) => {
+      window.HotVote.renderButtons(el.querySelector(".vote-slot"), el.getAttribute("data-nid"));
+    });
+  }
 }
 
 async function loadJSON(path) {
@@ -127,11 +136,14 @@ async function refreshData() {
 async function init() {
   const saved = localStorage.getItem("hot-theme");
   if (saved) document.documentElement.dataset.theme = saved;
-  $("#themeBtn").addEventListener("click", () => {
+  const themeBtn = $("#themeBtn");
+  if (themeBtn) themeBtn.addEventListener("click", () => {
     const cur = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
     document.documentElement.dataset.theme = cur;
     localStorage.setItem("hot-theme", cur);
   });
+  /* 以下只在首页（有列表结构）执行；阅读页引用本文件仅为复用主题切换 */
+  if (!$("#tabs") || !$("#search") || !$("#list")) return;
   $("#search").addEventListener("input", (e) => { state.query = e.target.value.trim(); render(); });
   $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
 
