@@ -99,6 +99,7 @@ main { max-width: 880px; margin: 0 auto; padding: 28px 20px 60px; }
   transition: .15s;
 }
 .item:hover { border-color: var(--accent); transform: translateY(-1px); }
+.item-link { display: block; text-decoration: none; color: inherit; }
 .item-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
 .rank {
   min-width: 24px; height: 24px; padding: 0 6px;
@@ -225,3 +226,22 @@ main { position: relative; z-index: 1; }
   .article-card h1 { font-size: 20px; }
   .comments-block { padding: 16px; }
 }
+
+/* ============ Attention / Ignore 投票 ============ */
+.vote-box { display: flex; gap: 8px; margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); }
+.vote-btn {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 5px 12px; border-radius: 16px;
+  border: 1px solid var(--line); background: transparent;
+  color: var(--muted); font-size: 12px; cursor: pointer;
+  transition: .15s;
+}
+.vote-btn:hover:not(.locked) { border-color: var(--accent); color: var(--text); }
+.vote-btn.attention.active { background: var(--status-success-surface); color: var(--status-success); border-color: var(--status-success); }
+.vote-btn.ignore.active { background: var(--status-warning-surface); color: var(--status-warning); border-color: var(--status-warning); }
+.vote-btn.locked { cursor: default; opacity: .9; }
+.vote-btn.locked:not(.active) { opacity: .5; }
+.vote-ico { font-size: 10px; }
+.vote-num { font-variant-numeric: tabular-nums; font-weight: 500; }
+.article-vote { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--line); }
+.article-vote .vote-box { margin-top: 0; padding-top: 0; border-top: none; }
