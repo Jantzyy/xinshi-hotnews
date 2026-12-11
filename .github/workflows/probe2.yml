@@ -1,0 +1,17 @@
+name: probe-api2
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: test read endpoints
+        run: |
+          B=https://tallywire.cronpulse.workers.dev
+          curl -s -m 15 "$B/hit/xinshi-probe2/k1" > /dev/null
+          for ep in get value count s; do
+            echo "=== /$ep ==="
+            curl -s -m 15 -w " HTTP:%{http_code}\n" "$B/$ep/xinshi-probe2/k1" | head -c 200
+            echo
+          done
+          echo "=== /root ns ==="
+          curl -s -m 15 -w " HTTP:%{http_code}\n" "$B/xinshi-probe2/k1" | head -c 200
