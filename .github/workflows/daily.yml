@@ -46,6 +46,9 @@ jobs:
             node crawl.mjs
           fi
 
+      - name: 快照投票数据
+        run: node snapshot-votes.mjs
+
       - name: 清理密钥文件
         if: always()
         run: rm -f lib/.env.local
