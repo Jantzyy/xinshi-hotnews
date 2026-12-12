@@ -107,7 +107,8 @@ function render() {
 }
 
 async function loadJSON(path) {
-  const res = await fetch(path + "?t=" + Date.now());
+  /* 去掉强制时间戳：让浏览器与 CDN 缓存生效，避免每次切换板块都重新下载 */
+  const res = await fetch(path);
   if (!res.ok) throw new Error(path + " HTTP " + res.status);
   return res.json();
 }
@@ -117,9 +118,11 @@ async function refreshData() {
   box.innerHTML = '<div class="loading">正在加载资讯…</div>';
   try {
     if (state.board === "hot") {
-      const hot = await loadJSON("data/hot.json");
-      state.items = hot.items || [];
-      if (!state.updated && hot.updatedAt) $("#updated").textContent = fmtUpdated(hot.updatedAt);
+      if (!cache.hot) {
+        const hot = await loadJSON("data/hot.json");
+        cache.hot = hot.items || [];
+      }
+      state.items = cache.hot;
     } else {
       if (!cache[state.board]) {
         const data = await loadJSON("data/" + state.board + ".json");
@@ -147,15 +150,21 @@ async function init() {
   $("#search").addEventListener("input", (e) => { state.query = e.target.value.trim(); render(); });
   $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
 
-  try {
-    const idx = await loadJSON("data/index.json");
-    state.boards = idx.boards || [];
-    state.updated = idx.updatedAt;
+  /* index 与 hot 并行拉取，缩短首屏等待 */
+  const [idxResult, hotResult] = await Promise.allSettled([
+    loadJSON("data/index.json"),
+    loadJSON("data/hot.json"),
+  ]);
+  if (idxResult.status === "fulfilled") {
+    state.boards = idxResult.value.boards || [];
+    state.updated = idxResult.value.updatedAt;
     $("#updated").textContent = fmtUpdated(state.updated);
-  } catch (e) {
-    console.warn("index 读取失败", e);
+  } else {
+    console.warn("index 读取失败", idxResult.reason);
   }
-
+  if (hotResult.status === "fulfilled") {
+    cache.hot = hotResult.value.items || [];
+  }
   renderTabs();
   await refreshData();
 }
