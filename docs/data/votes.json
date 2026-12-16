@@ -1,97 +1,104 @@
 {
-  "updatedAt": "2026-12-16T17:27:11.496Z",
+  "updatedAt": "2026-12-16T18:38:27.312Z",
   "total": {
     "attention": 0,
     "ignore": 0
   },
   "items": [
     {
-      "id": "1q0mamu",
-      "title": "字节大模型ARR破500亿元，AI业务全面摊牌",
+      "id": "92t7em",
+      "title": "字节跳动大模型业务ARR突破500亿元",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "8lfz1m",
-      "title": "加州追回两车被盗英伟达芯片，价值2亿美元",
+      "title": "加州追回两拖车被盗英伟达芯片 价值2亿美元",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "a00dih",
-      "title": "Anthropic携手Arm制定AI操控实体设备标准",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1j9iwv4",
-      "title": "Photoshop与Lightroom将允许关闭生成式AI",
+      "title": "Anthropic携手Arm制定AI智能体操控实体设备标准",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "1ck277y",
-      "title": "Databricks融资40亿美元，估值达2360亿美元",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1yrwar8",
-      "title": "谷歌拟付10亿美元与FTC和解，学校可退出AI模式",
+      "title": "Databricks融资40亿美元 估值达2360亿美元",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "z8sslv",
-      "title": "美国四州起诉中美AI巨头，要求独立安全监管",
+      "title": "美国四州起诉中美AI巨头 要求独立安全监管",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "qatr1m",
-      "title": "OpenAI寻求新增信贷遭银行抵制",
+      "title": "OpenAI寻求新增授信遭银行抵制",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1yrwar8",
+      "title": "谷歌支付10亿美元与FTC和解 学校可关闭AI搜索",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "9oygqf",
+      "title": "SpaceX太空数据中心获批 最多发射100万颗卫星",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "1ecw098",
-      "title": "谷歌发布最强网络安全AI模型，业界担忧被用于攻击",
+      "title": "谷歌发布最强网络安全AI模型 对手担忧黑客风险",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "10qjm5j",
-      "title": "Anthropic与Arm合作制定AI操控设备标准",
+      "id": "ueuknn",
+      "title": "Meta Muse用户十天达70万 算力不足致故障",
       "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1sm8ufr",
+      "title": "OpenAI自研芯片推理性能超英伟达",
+      "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "1pvilj9",
-      "title": "中兴通讯配售募资26.44亿港元投算力研发",
+      "title": "中兴通讯向长鑫科技配售募资26.44亿港元",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "okia8y",
-      "title": "ASIC出货量2027年翻倍，2028年将超越GPU",
+      "title": "ASIC出货2027年翻倍、2028年超GPU",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "i2jfqt",
-      "title": "天数智芯代码合入RLinf主线完成具身智能验证",
+      "id": "1p28c93",
+      "title": "燧原科技登陆A股 补强DSA架构算力",
       "board": "compute",
       "a": 0,
       "i": 0
@@ -99,13 +106,6 @@
     {
       "id": "90ev40",
       "title": "海光信息发布新一代加速芯片深算四号",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "14w5ahp",
-      "title": "NAVER签12万亿韩元GPU基础设施合同",
       "board": "compute",
       "a": 0,
       "i": 0
@@ -125,43 +125,36 @@
       "i": 0
     },
     {
-      "id": "1sm8ufr",
-      "title": "OpenAI自研芯片推理性能超过英伟达",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
       "id": "1j18jbv",
-      "title": "LG Innotek投资22亿美元建芯片基板产线",
+      "title": "LG Innotek投资22亿美元建芯片基板产能",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "u8oiec",
-      "title": "英伟达四款合规AI芯片暂停对华出货",
+      "id": "1tx4t2j",
+      "title": "中美称就芯片问题同意开展合作",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "parw65",
-      "title": "SK海力士加入台积电主导的EUV光罩大型化联盟",
+      "title": "SK海力士加入TSMC主导的EUV光罩大型化联盟",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "1py91uq",
-      "title": "ASML新一代EUV光刻机获台积电、三星承诺采购",
+      "title": "ASML新一代EUV光刻机获台积电三星承诺",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "1vn1kst",
-      "title": "背面供电管制落地，DUV产线工艺分岔成关键变量",
+      "title": "背面供电管制落地，变量在DUV产线工艺分岔",
       "board": "equipment",
       "a": 0,
       "i": 0
@@ -182,7 +175,7 @@
     },
     {
       "id": "10zzynd",
-      "title": "苹果斥资约85亿美元采购美光美国产LPDDR5X内存",
+      "title": "苹果斥资约85亿美元采购美光美国产LPDDR5X",
       "board": "equipment",
       "a": 0,
       "i": 0
@@ -196,14 +189,7 @@
     },
     {
       "id": "xr5yc9",
-      "title": "SK海力士加入12英寸光罩联盟，改善High NA EUV效率",
-      "board": "equipment",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1v0gbqv",
-      "title": "荷兰与美国就MATCH法案为ASML寻找出路",
+      "title": "SK海力士加入12英寸光罩联盟改善High NA EUV效率",
       "board": "equipment",
       "a": 0,
       "i": 0
@@ -216,8 +202,22 @@
       "i": 0
     },
     {
+      "id": "gp4s95",
+      "title": "美光CEO称缺乏EUV制约中国存储厂商",
+      "board": "equipment",
+      "a": 0,
+      "i": 0
+    },
+    {
       "id": "3xvgin",
-      "title": "三星将德州投资提高至1330亿美元，新增三座晶圆厂",
+      "title": "三星将得州投资提高至1330亿美元，新增三座晶圆厂",
+      "board": "logic",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "141noz3",
+      "title": "台积电2nm SRAM单元电流提升7%，A14同步推进",
       "board": "logic",
       "a": 0,
       "i": 0
@@ -231,7 +231,7 @@
     },
     {
       "id": "16ex0xb",
-      "title": "三星加码德州投资至1330亿美元，再建三座晶圆厂",
+      "title": "三星加码得州投资至1330亿美元，再建三座晶圆厂",
       "board": "logic",
       "a": 0,
       "i": 0
@@ -245,7 +245,7 @@
     },
     {
       "id": "1und482",
-      "title": "SK海力士据称寻求日本芯片厂台积电式补贴",
+      "title": "SK海力士据称寻求日本晶圆厂台积电式补贴",
       "board": "logic",
       "a": 0,
       "i": 0
@@ -258,13 +258,6 @@
       "i": 0
     },
     {
-      "id": "10daz4m",
-      "title": "台积电选定得州厂址，投资226亿美元建芯片园区",
-      "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
       "id": "1axsmuz",
       "title": "台积电确定新厂落户得州，投资226亿美元",
       "board": "logic",
@@ -272,16 +265,9 @@
       "i": 0
     },
     {
-      "id": "1c400d6",
-      "title": "英特尔据称向韩国NPU企业提供半导体设计服务",
+      "id": "14mtffi",
+      "title": "英特尔向韩国NPU企业抛出橄榄枝，拟提供设计服务",
       "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "o7p797",
-      "title": "佳发教育9094万元跨界参股光通信电芯片公司",
-      "board": "optical",
       "a": 0,
       "i": 0
     },
@@ -300,29 +286,29 @@
       "i": 0
     },
     {
-      "id": "1nuh7tf",
-      "title": "英伟达披露下一代CPO技术路线",
+      "id": "1un5qhx",
+      "title": "全国产超节点发布，光模块需求有望再上台阶",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1un5qhx",
-      "title": "全国产超节点发布，光模块需求再上台阶",
+      "id": "5su3wg",
+      "title": "格芯获CHIPS资金，硅光叙事受关注",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
       "id": "1kei8s2",
-      "title": "意法半导体收购Almae InP激光器技术并拿下AWS大单",
+      "title": "意法半导体进军InP激光器，拿下AWS数十亿美元订单",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
       "id": "gyvvtb",
-      "title": "Qphox融资2500万欧元推进光量子互连",
+      "title": "Qphox融资2500万欧元，主攻光量子互连",
       "board": "optical",
       "a": 0,
       "i": 0
@@ -335,21 +321,28 @@
       "i": 0
     },
     {
+      "id": "1yhafzu",
+      "title": "源杰科技签17.8亿元激光器芯片订单，佳发教育参股光芯片",
+      "board": "optical",
+      "a": 0,
+      "i": 0
+    },
+    {
       "id": "8dmt4o",
-      "title": "联电携手Silicon Box推进面板级封装",
+      "title": "联电携手Silicon Box推进面板级封装商业化",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "1ex3n6o",
-      "title": "晶合集成1.5亿元参设景芯集成补高端封装",
+      "title": "晶合集成1.5亿元参设景芯集成 瞄准高端封装产能缺口",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1qir5xz",
+      "id": "1t5nhzh",
       "title": "芯天下推出WLCSP封装512M NOR Flash",
       "board": "packaging",
       "a": 0,
@@ -357,56 +350,63 @@
     },
     {
       "id": "56lqvh",
-      "title": "联发科或试水台积电英特尔混合先进封装",
+      "title": "联发科或试水台积电与英特尔混合先进封装",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "eiqo5t",
-      "title": "单颗AI芯片集成20颗Chiplet的互连方案",
+      "title": "单颗AI芯片集成20颗Chiplet的访存计算通信架构",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "3uso28",
-      "title": "英特尔联手东丽定制键合设备扩产EMIB",
+      "title": "英特尔据传联手东丽定制键合设备扩产EMIB",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "tmkkvw",
-      "title": "台积电再投226亿美元扩美国制造版图",
+      "title": "台积电再投226亿美元 美国制造版图扩至三州",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1o4t9v1",
-      "title": "Touch Taiwan更名Tech Taiwan 先进封装占过半",
+      "id": "187rtan",
+      "title": "SK海力士拟在日本建首座封装工厂 投资最高31亿美元",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "adzca0",
-      "title": "一诠跻身先进封装散热唯二供应商",
+      "title": "一诠跻身先进封装散热唯二供应商 转型看旺至2028",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "848ond",
-      "title": "AI芯片与先进封装推动半导体测试服务增长",
+      "title": "AI芯片与先进封装推动半导体测试服务市场加速增长",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "cv5g6w",
-      "title": "美光开发出“2-2-2-2”结构HBM样品，部分采用混合键合",
+      "title": "美光开发“2-2-2-2”结构HBM样品，部分采用混合键合",
+      "board": "storage",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "v5rira",
+      "title": "机构：全球存储芯片市场或2028年进入供过于求",
       "board": "storage",
       "a": 0,
       "i": 0
@@ -419,7 +419,7 @@
       "i": 0
     },
     {
-      "id": "v3mstt",
+      "id": "15d9m6y",
       "title": "长鑫存储26亿港元入股中兴通讯",
       "board": "storage",
       "a": 0,
@@ -427,14 +427,14 @@
     },
     {
       "id": "4kt7kb",
-      "title": "SK海力士新型NAND可将读取能耗降低32%",
+      "title": "SK海力士新型NAND读取能耗可降32%",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
       "id": "1wskrsc",
-      "title": "现货价更新：DDR5跌5.28%，NAND跌幅预计收窄",
+      "title": "现货价更新：DDR5跌5.28%，NAND跌幅有望收窄",
       "board": "storage",
       "a": 0,
       "i": 0
@@ -455,7 +455,7 @@
     },
     {
       "id": "tq8m7",
-      "title": "SK海力士拟投31亿美元建日本首座封装厂及研发中心",
+      "title": "SK海力士拟投31亿美元建日本首座封装厂与研发中心",
       "board": "storage",
       "a": 0,
       "i": 0
