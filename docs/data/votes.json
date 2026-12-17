@@ -1,13 +1,41 @@
 {
-  "updatedAt": "2026-12-17T12:38:32.502Z",
+  "updatedAt": "2026-12-17T13:33:57.481Z",
   "total": {
     "attention": 0,
     "ignore": 0
   },
   "items": [
     {
+      "id": "no9bhb",
+      "title": "字节跳动大模型业务ARR突破500亿元",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1e1z22c",
+      "title": "特朗普宣布微软、亚马逊加入白宫AI协议",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "ar1mne",
+      "title": "Anthropic联创：明年AI冲击将是今年十倍",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
       "id": "1ia5404",
-      "title": "谷歌发布网络安全专用AI Gemini Titanium",
+      "title": "谷歌发布网络安全AI Gemini Titanium",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "jjrv8o",
+      "title": "SpaceX联手博通自研AI芯片",
       "board": "ai",
       "a": 0,
       "i": 0
@@ -20,57 +48,29 @@
       "i": 0
     },
     {
-      "id": "1yrwar8",
-      "title": "谷歌拟付10亿美元与FTC和解AI模式争议",
+      "id": "1af3r9l",
+      "title": "台积电2纳米美国厂将与三星正面交锋",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1kwxgnd",
+      "title": "苹果与美光达成85亿美元DRAM采购合作",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "t6ui0a",
-      "title": "Meta将于1月引入AI token预算控制成本",
+      "title": "Meta将于1月推出AI token预算控制成本",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "44fzh8",
-      "title": "中国企业绕道获取AI芯片与美博弈",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "d31gqn",
-      "title": "音乐厂牌寻求推翻OpenAI在印度胜诉",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1xbbbdt",
-      "title": "航空公司用AI提升票价收入引隐私担忧",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1indgsv",
-      "title": "火山引擎谭待详解企业级Agent商业化",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1ux2vy5",
-      "title": "荷兰监管机构称AI辅助网络攻击大增",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "wqy08x",
-      "title": "Anthropic联合Arm制定AI代理操控设备标准",
+      "title": "中国企业绕道争夺AI芯片供应",
       "board": "ai",
       "a": 0,
       "i": 0
@@ -83,64 +83,64 @@
       "i": 0
     },
     {
+      "id": "db8ll6",
+      "title": "鸿海旗下鸿佰爆内鬼案 涉窃AI产品",
+      "board": "compute",
+      "a": 0,
+      "i": 0
+    },
+    {
       "id": "12d4a37",
-      "title": "寒武纪回应芯片支持超节点技术",
+      "title": "寒武纪回应：相关芯片支持超节点技术",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "qvke8y",
-      "title": "Anthropic拟融资170亿美元采购英伟达芯片",
+      "id": "1j9pllv",
+      "title": "Anthropic洽谈采购170亿美元英伟达芯片",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "18miz7v",
+      "id": "dznhxq",
       "title": "英伟达放宽亚马逊Meta芯片付款条款",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1g3duun",
-      "title": "测算称AI芯片行业97%收入来自循环融资",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
       "id": "1ycru66",
-      "title": "韩国KDB为现代汽车AI中心安排GPU融资",
+      "title": "韩国产业银行安排现代汽车GPU融资",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "vrnr3z",
-      "title": "鸿海旗下鸿佰爆内鬼案 AI芯片外流风波未歇",
+      "id": "1ta5hyu",
+      "title": "国产算力年末密集上新 超节点成竞速焦点",
+      "board": "compute",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "jh9pw8",
+      "title": "阿波罗与高盛设计新结构推动5000亿美元芯片计划",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "tdjkol",
-      "title": "中企规避美国AI算力管制兜售英伟达芯片",
+      "title": "中国企业规避美国AI算力管制兜售英伟达芯片",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "6y7tyy",
-      "title": "英特尔联手东丽破解封装瓶颈",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "lvjl0l",
-      "title": "贝森特称中国无法获得比H200更先进的AI芯片",
+      "title": "英特尔被曝联手东丽破解封装瓶颈",
       "board": "compute",
       "a": 0,
       "i": 0
@@ -161,28 +161,28 @@
     },
     {
       "id": "1qk86yg",
-      "title": "MATCH Act通过概率九成 荷兰寻求ASML豁免",
+      "title": "MATCH Act过关概率九成 荷兰寻求ASML豁免",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "bqzqhk",
-      "title": "半导体设备企业仍看好2027年前景",
+      "title": "半导体设备企业看好2027年前景",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "bnbwna",
-      "title": "ASML财报强劲：客户已咨询2030年订单",
+      "title": "ASML财报强劲 客户已咨询2030年订单",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
-      "id": "iorbo1",
-      "title": "High-NA EUV拼接曝光难题待解",
+      "id": "966py7",
+      "title": "瑞联新材高端光刻胶单体获量产订单",
       "board": "equipment",
       "a": 0,
       "i": 0
@@ -195,6 +195,13 @@
       "i": 0
     },
     {
+      "id": "iorbo1",
+      "title": "High-NA EUV拼接曝光难题待解",
+      "board": "equipment",
+      "a": 0,
+      "i": 0
+    },
+    {
       "id": "mcsmuo",
       "title": "面板厂电子纸新线下单5.6亿元光刻设备",
       "board": "equipment",
@@ -202,22 +209,15 @@
       "i": 0
     },
     {
-      "id": "8zw4pd",
+      "id": "devjxl",
       "title": "韩团队破解3D半导体刻蚀关键难题",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
-      "id": "2h9f33",
-      "title": "全球半导体设备在华销售占比骤降",
-      "board": "equipment",
-      "a": 0,
-      "i": 0
-    },
-    {
       "id": "1myb8jp",
-      "title": "台积电宣布226亿美元得州2nm晶圆厂",
+      "title": "台积电宣布在得州建226亿美元2nm晶圆厂",
       "board": "logic",
       "a": 0,
       "i": 0
@@ -230,56 +230,63 @@
       "i": 0
     },
     {
+      "id": "67yqun",
+      "title": "云天励飞与海光信息签署战略合作协议",
+      "board": "logic",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "mj1u6y",
+      "title": "英特尔Nova Lake芯片图曝光：144MB三级缓存",
+      "board": "logic",
+      "a": 0,
+      "i": 0
+    },
+    {
       "id": "njsgmm",
-      "title": "AI时代先进制程的技术路线综述",
+      "title": "AI时代的先进制程技术路线",
+      "board": "logic",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "4ud7kk",
+      "title": "美国首次制造LPDDR5X：苹果联手美光能否成行",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "1n2l7tc",
-      "title": "晶合集成入股合肥2.5D/3D封装合资项目",
-      "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "7zx2ig",
-      "title": "海光DCU-4G单柜192颗，十万卡集群选96卡",
+      "title": "晶合集成5500万元合肥合资项目布局2.5D/3D封装",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "edsihl",
-      "title": "电力供应正重塑先进芯片产能布局",
+      "title": "台积电得州布局凸显电力对先进制程选址的影响",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
-      "id": "venapu",
-      "title": "苹果AMD博通高通祝贺台积电得州2nm厂",
-      "board": "logic",
+      "id": "1ix2g4n",
+      "title": "NPO与CPO技术解析：数据中心光互连新路线",
+      "board": "optical",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1k6lpey",
-      "title": "灵睿智芯谈智能体时代RISC-V高性能CPU",
-      "board": "logic",
+      "id": "2ip2cf",
+      "title": "AI硅光芯片厂商羲禾科技科创板IPO超募10.57亿元",
+      "board": "optical",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1il1g2v",
-      "title": "国产AI芯片需求420万颗，先进制程缺口160万颗",
-      "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1qfauz8",
+      "id": "1ywlfgv",
       "title": "铭普光磁旧项目延期仍拟超12亿元扩产",
       "board": "optical",
       "a": 0,
@@ -287,7 +294,21 @@
     },
     {
       "id": "dn6g96",
-      "title": "Glotech瞄准LowDK2与Q-glass，E-glass短缺下扩产",
+      "title": "Glotech瞄准LowDK2与Q-glass，E-glass供给紧张",
+      "board": "optical",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1nnh877",
+      "title": "CPO设备缺货潮蔓延：客户追单、供应商加班赶工",
+      "board": "optical",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "gqpr3l",
+      "title": "意法半导体收购Almae磷化铟能力，锁定AWS扩产",
       "board": "optical",
       "a": 0,
       "i": 0
@@ -300,36 +321,8 @@
       "i": 0
     },
     {
-      "id": "1nnh877",
-      "title": "CPO设备缺货潮蔓延，客户追单供应商加班赶工",
-      "board": "optical",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "gqpr3l",
-      "title": "意法半导体收购Almae的InP能力，绑定AWS扩张",
-      "board": "optical",
-      "a": 0,
-      "i": 0
-    },
-    {
       "id": "byp03u",
       "title": "天孚通信：CPO配套产品已进入批量交付阶段",
-      "board": "optical",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "cevlsq",
-      "title": "舜宇合作光纤尾纤前三企业，加码光通信",
-      "board": "optical",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "10hb3x1",
-      "title": "佳发教育拟投资英思嘉，获9.75%股权",
       "board": "optical",
       "a": 0,
       "i": 0
@@ -349,43 +342,50 @@
       "i": 0
     },
     {
+      "id": "1fiy1i5",
+      "title": "联电上调资本预算至1389亿新台币 押注矽光子与先进封装",
+      "board": "packaging",
+      "a": 0,
+      "i": 0
+    },
+    {
       "id": "y6gvph",
-      "title": "北电检测突破TGV与RDL关键量检测技术",
+      "title": "北电检测突破TGV与RDL量检测技术 支撑玻璃基封装",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
-      "id": "adzca0",
-      "title": "联电通过1389亿元资本预算 布局矽光子与先进封装",
-      "board": "packaging",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "whulzo",
-      "title": "联电携手Silicon Box推进面板级封装商业化",
+      "id": "14cod66",
+      "title": "国产芯片封装引入金刚石材料 应对三千瓦级散热挑战",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "1oqjw5m",
-      "title": "东京大学实现48颗内存芯片直立堆叠 容量84GB",
+      "title": "东京大学实现48颗内存芯片直立堆叠 容量达84GB",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "1dwt41t",
-      "title": "英特尔携手日本东丽 加码AI先进封装产能",
+      "title": "英特尔携手日本东丽 开发定制键合设备切入先进封装",
+      "board": "packaging",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "whulzo",
+      "title": "联电联手Silicon Box 推进面板级封装商业化",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "16qmizp",
-      "title": "晶合集成出资1.5亿元加码高端封装",
+      "title": "晶合集成出资1.5亿元 加码高端封装布局",
       "board": "packaging",
       "a": 0,
       "i": 0
@@ -406,14 +406,7 @@
     },
     {
       "id": "1ojwatv",
-      "title": "合肥晶圆代工龙头拟5.5亿元设立新公司进军先进封装",
-      "board": "packaging",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "lfg9nl",
-      "title": "澳大利亚就首个商业半导体封装厂征集意见",
+      "title": "合肥晶圆代工龙头拟出资5.5亿设立新公司进军先进封装",
       "board": "packaging",
       "a": 0,
       "i": 0
@@ -426,7 +419,7 @@
       "i": 0
     },
     {
-      "id": "17arngz",
+      "id": "1xkr943",
       "title": "三星预警AI推理KV Cache将成存储新瓶颈",
       "board": "storage",
       "a": 0,
@@ -434,7 +427,14 @@
     },
     {
       "id": "18u8p7h",
-      "title": "32GB DDR5 RDIMM现货价下跌约38%",
+      "title": "32GB DDR5 RDIMM现货价跌约38%，合约价仍高企",
+      "board": "storage",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "17ctxv4",
+      "title": "美光、明晨财报释放存储周期信号",
       "board": "storage",
       "a": 0,
       "i": 0
@@ -468,22 +468,8 @@
       "i": 0
     },
     {
-      "id": "olufkl",
-      "title": "AI热潮推动传统DRAM平均价格首超HBM",
-      "board": "storage",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "30hka3",
-      "title": "三星高管：LPDDR6服务器落地快于手机",
-      "board": "storage",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "cv5g6w",
-      "title": "美光开发“2-2-2-2”结构HBM样品，部分采用混合键合",
+      "id": "mwws23",
+      "title": "三星预计LPDDR6在AI服务器端普及快于手机",
       "board": "storage",
       "a": 0,
       "i": 0
