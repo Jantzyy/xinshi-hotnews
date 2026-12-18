@@ -1,10 +1,17 @@
 {
-  "updatedAt": "2026-12-18T05:41:39.415Z",
+  "updatedAt": "2026-12-18T06:39:06.247Z",
   "total": {
     "attention": 0,
     "ignore": 0
   },
   "items": [
+    {
+      "id": "1bboqmw",
+      "title": "Pickle CEO：AI智能体带来10倍生产力差距",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
     {
       "id": "1thinux",
       "title": "豆包工作、飞书AI先锋大赛展示AI落地新解法",
@@ -14,21 +21,21 @@
     },
     {
       "id": "ntrnmu",
-      "title": "现代汽车集团将新万金AI数据中心投资扩至10万亿韩元",
+      "title": "现代汽车集团扩大新万金AI数据中心投资至10万亿韩元",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1wxiw8m",
-      "title": "三星电机与LG Innotek押注73亿美元AI芯片基板",
+      "id": "wr7dsn",
+      "title": "华为2027年AI芯片目标超200万颗，内存短缺成隐忧",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "lvl9u8",
-      "title": "可灵AI把视频生成模型竞争带入导演时代",
+      "id": "1fnu6ew",
+      "title": "2026医疗AI年度报告：十年亏损终结，拐点已至",
       "board": "ai",
       "a": 0,
       "i": 0
@@ -42,7 +49,7 @@
     },
     {
       "id": "dmw9py",
-      "title": "美光拟投250亿美元在纽约建HBM封装厂",
+      "title": "美光拟投资250亿美元在纽约建HBM封装厂",
       "board": "ai",
       "a": 0,
       "i": 0
@@ -56,133 +63,112 @@
     },
     {
       "id": "1vwlcw1",
-      "title": "英伟达据报为海外AI服务器提出所有权与分成模式",
+      "title": "英伟达拟对海外AI服务器推行所有权与收入分成模式",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "s5puh4",
-      "title": "八部门部署通用大模型与行业大模型研发",
+      "id": "1uokamq",
+      "title": "云天励飞与海光信息联合攻坚国产大模型推理算力",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "o5iy85",
-      "title": "腾讯发布混元图像3.5，阿里模型服务年化收入破300亿",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "366sy9",
-      "title": "谷歌10亿美元和解搜索AI罚款，马斯克否认SpaceX与博通合作",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "19fdxov",
-      "title": "英伟达拟对GPU租赁每小时先收5美元",
+      "id": "1c5xokv",
+      "title": "英伟达拟推GPU租赁分成模式，每小时先收5美元",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "17mauiv",
-      "title": "国家能源局预计2030年算力用电或达8个三峡大坝",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1uokamq",
-      "title": "云天励飞牵手海光信息攻坚国产大模型推理算力",
+      "title": "国家能源局预计2030年算力用电或达8个三峡",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "1p28c93",
-      "title": "燧原科技登陆A股，科创板补强DSA架构算力",
+      "title": "燧原科技登陆A股，科创板补强DSA算力",
+      "board": "compute",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "6e8jye",
+      "title": "Mistral与英伟达合作发布NemoChonks模型家族",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "1uo9uqg",
-      "title": "博通AI芯片收入同比猛增245%，Q4业绩指引超预期",
+      "title": "博通AI芯片收入同比猛增245%，Q4超预期",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "6y7tyy",
-      "title": "英特尔被曝联手东丽破解封装瓶颈",
+      "title": "英特尔联手东丽破解封装瓶颈，设备市场看增",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "jtd5x9",
-      "title": "美商务部长称AI芯片需设中国“kill switch”",
+      "title": "美商务部长称AI芯片需设中国kill switch",
+      "board": "compute",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "4c0nnw",
+      "title": "Supermicro推出20PB级全闪存AI存储服务器",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "juz3we",
-      "title": "富士康近百颗英伟达B200芯片疑遭盗卖",
+      "title": "富士康曝内鬼，近百颗英伟达B200疑遭盗卖",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1w3y8g0",
-      "title": "现代汽车集团10万亿韩元投建新万金AI数据中心",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1ia64k2",
-      "title": "俄罗斯首批国产光刻机交付，350纳米量产型落地",
+      "id": "15we0n8",
+      "title": "俄罗斯首批国产光刻机交付，350纳米量产落地",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "riq5a9",
-      "title": "Topco Scientific入股台湾静电吸盘厂商推动本地化",
-      "board": "equipment",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1m7t0vp",
-      "title": "美国芯片管制下中国光刻本地化率仍不足2%",
+      "title": "Topco入股台湾静电吸盘厂商推动本地化",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "xogizm",
-      "title": "imec联合三星、ASML实现High-NA EUV单次曝光18纳米导线",
+      "title": "imec联合三星ASML验证High-NA EUV单次曝光",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "1y28e62",
-      "title": "斗山评估玻璃基板投资",
+      "title": "斗山评估玻璃基板投资，先进封装材料升温",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
-      "id": "97z2ri",
-      "title": "ASML新一代EUV获台积电、三星承诺采用",
+      "id": "glkze2",
+      "title": "High-NA EUV成下一代AI芯片制造关键",
       "board": "equipment",
       "a": 0,
       "i": 0
@@ -196,133 +182,147 @@
     },
     {
       "id": "16llhrg",
-      "title": "SK海力士加入台积电、ASML推动12英寸EUV掩模",
-      "board": "equipment",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1kue3oh",
-      "title": "堀场MFC供应短缺，三星、SK海力士紧急寻替代",
+      "title": "SK海力士加入12英寸EUV掩模研发阵营",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "fc9y3s",
-      "title": "中微公司16亿元控股众硅电子，平台化扩张",
+      "title": "中微公司16亿元控股众硅电子",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
-      "id": "5s8iiy",
-      "title": "寒武纪回应：相关芯片支持超节点技术",
-      "board": "logic",
+      "id": "9l08sw",
+      "title": "KOTRA与泛林启动半导体供应链合作",
+      "board": "equipment",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "bqzqhk",
+      "title": "半导体设备企业看好2027年前景",
+      "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "64daat",
-      "title": "英伟达拟与云厂商分成算力收入，保留芯片所有权",
+      "title": "英伟达拟与云服务商分成算力收入，保留芯片所有权",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "oos4hi",
-      "title": "背面供电规则给台积电A16设计进度添变数",
+      "title": "美国背面供电新规令台积电A16设计进度存不确定性",
+      "board": "logic",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "fhgtos",
+      "title": "美光传开发八层HBM混合键合，先进封装竞争延伸至良率",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "hy0gow",
-      "title": "国产DPU公司以28纳米起步的务实路线",
+      "title": "28纳米起步：国产DPU公司的务实选择",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "mwws23",
-      "title": "三星扩大美国芯片投资至1330亿美元",
+      "title": "三星拟将美国芯片投资扩大至1330亿美元",
+      "board": "logic",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "5tvabv",
+      "title": "三星拟在得州再建三座晶圆厂，投资总额增至1330亿美元",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "1i4722u",
-      "title": "台积电逻辑与存储三维堆叠，带宽提升830倍",
-      "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1rd19nb",
-      "title": "东京大学联合台积电攻关二维半导体300mm工艺",
+      "title": "台积电逻辑与存储三维堆叠，AI芯片带宽提升830倍",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "ruy3yi",
-      "title": "台积电用AI辅助半导体设计，模拟电路效率提升6倍",
+      "title": "台积电以AI辅助半导体设计，模拟电路生产率提升6倍",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "2yufa9",
-      "title": "台积电在IEDM公布A14技术，投稿931件创新高",
+      "title": "台积电在IEDM 2026公布A14技术，投稿931件创新高",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
-      "id": "tlzxq",
-      "title": "LC：云资本开支Q3增101%，光模块增速将放缓",
-      "board": "optical",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "7ofkrj",
-      "title": "孛璞半导体12寸CMOS硅光产线量产，推OCS与NPO引擎",
-      "board": "optical",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "17tyd8",
-      "title": "CPO进入普及期，KDDI携手博通部署服务器",
-      "board": "optical",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1ix2g4n",
-      "title": "NPO与CPO解析：数据中心下一代光互连技术",
-      "board": "optical",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "7phsn9",
+      "id": "x1s4v4",
       "title": "新易盛：1.6T光模块已进入大规模放量阶段",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1m3mdtk",
-      "title": "高通入局CPO，光互连竞争格局生变",
+      "id": "28gexo",
+      "title": "LC：云资本开支Q3增101%，光模块增速将放缓",
+      "board": "optical",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "17tyd8",
+      "title": "CPO进入普及期，KDDI携手博通推进服务器应用",
+      "board": "optical",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "2ip2cf",
+      "title": "AI硅光芯片厂商羲禾科技科创板IPO超募10.57亿元",
+      "board": "optical",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1ix2g4n",
+      "title": "NPO与CPO：数据中心下一代光互连技术解析",
+      "board": "optical",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "129dx95",
+      "title": "国产12寸CMOS硅光产线量产破局，孛璞推OCS与NPO",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
       "id": "1lf6o65",
-      "title": "ST扩大与AWS光互连合作，押注InP激光器",
+      "title": "ST扩大与AWS光互连合作，InP激光器受关注",
+      "board": "optical",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "fucvuk",
+      "title": "高通入局CPO，光互连竞争格局生变",
       "board": "optical",
       "a": 0,
       "i": 0
@@ -342,106 +342,99 @@
       "i": 0
     },
     {
-      "id": "175fhkz",
-      "title": "凌云光620万美元增资光互连标的，补链外延",
-      "board": "optical",
-      "a": 0,
-      "i": 0
-    },
-    {
       "id": "1gnsaxo",
-      "title": "Wolfspeed与美光达成6亿美元碳化硅及美国封装合作",
+      "title": "Wolfspeed与美光达成6亿美元碳化硅及封装合作",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1ecbsej",
-      "title": "南亚科技展示下一代低温混合键合技术，破解DRAM堆叠温度墙",
+      "id": "1o6p4i2",
+      "title": "南亚科技展示低温混合键合技术，破解DRAM堆叠温度墙",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "13zos31",
-      "title": "联发科投资TYLsemi，强化Chiplet定制芯片生态",
+      "title": "联发科投资TYLsemi强化Chiplet生态",
+      "board": "packaging",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "11njkje",
+      "title": "美光250亿美元建HBM封装厂并溢价20%入股Wolfspeed",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "1fiy1i5",
-      "title": "联电资本预算增至1389亿新台币，押注硅光与先进封装",
+      "title": "联电资本预算增至1389亿新台币，瞄准矽光子与先进封装",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
-      "id": "h5vduw",
-      "title": "3D电源封装路线：电感电容搬进基板的十年演进",
-      "board": "packaging",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1cx7fbv",
+      "id": "nho0i7",
       "title": "Amkor在韩国建设AI芯片封装到测试一站式体系",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1oqjw5m",
-      "title": "东京大学实现48颗内存芯片直立堆叠，容量达84GB",
+      "id": "rqjrao",
+      "title": "东京大学将48颗内存芯片直立堆叠，容量达84GB",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
-      "id": "q4lz7b",
-      "title": "美光25亿美元在纽约建首座美国HBM封装厂",
+      "id": "1f7boyq",
+      "title": "美光拟在纽约建HBM封装厂",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "19lwafd",
-      "title": "美光数据中心SSD营收环比增约30%，占NAND七成",
+      "id": "1oppoaj",
+      "title": "美光：明年HBM已售罄，DRAM缺货至2028",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1f8br9c",
-      "title": "美光传成功开发八层HBM混合键合技术",
-      "board": "storage",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "yxh097",
-      "title": "铠侠拟超300亿日元收购东芝菲律宾工厂",
+      "id": "56x4y",
+      "title": "美光称存储价格续涨，DRAM供应更紧",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
       "id": "7icxrm",
-      "title": "美光财季业绩超预期，长期合同锁定至2031年",
+      "title": "美光业绩超预期，长期合同锁定至2031年",
+      "board": "storage",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "yxh097",
+      "title": "铠侠拟逾300亿日元收购东芝菲律宾工厂",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
       "id": "mcztoy",
-      "title": "长鑫科技首展LPDDR6并官宣G5平台量产",
+      "title": "长鑫首发LPDDR6并宣布G5平台量产",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "yr5mdh",
-      "title": "imec展示3D NAND先进高压元件技术",
+      "id": "9w51dn",
+      "title": "美光250亿美元纽约建HBM封装基地",
       "board": "storage",
       "a": 0,
       "i": 0
