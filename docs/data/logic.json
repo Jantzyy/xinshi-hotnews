@@ -2,24 +2,48 @@
   "board": "logic",
   "name": "逻辑芯片",
   "desc": "CPU、制程节点与晶圆代工",
-  "updatedAt": "2026-12-19T05:31:21.390Z",
+  "updatedAt": "2026-12-19T06:38:35.518Z",
   "items": [
     {
       "rank": 1,
-      "title": "台积电、美光、日月光扩产带动台湾设备商进军美国",
-      "summary": "Digitimes报道，台积电、美光与日月光在美国的扩产计划，正带动台湾晶圆厂工程与设备供应商进入美国市场。这反映先进制程与封装产能向美国转移的产业链外溢效应，对理解全球半导体设备与工程服务供应链重构具有意义。",
-      "source": "Digitimes",
-      "url": "https://www.digitimes.com/news/a20261217PD213/fab-taiwan-tsmc-capex-expansion.html",
-      "heat": 17,
+      "title": "地平线想给芯片生意多留几条路",
+      "summary": "界面新闻报道，地平线在车载智能芯片主业之外探索多条业务路径，试图降低对单一产品线的依赖。作为国内智驾芯片代表企业，其路线选择涉及产品矩阵扩展与商业模式调整，反映车载SoC厂商在算力竞争加剧、客户集中度高的环境下，对芯片生意可持续性的重新布局。",
+      "source": "界面新闻",
+      "url": "https://finance.eastmoney.com/a/202612193959738975.html",
+      "heat": 28,
       "mediaCount": 1,
-      "lang": "mix",
-      "pub": 1797609900000,
-      "region": "台"
+      "lang": "zh",
+      "pub": 1797659872000,
+      "region": "其他"
     },
     {
       "rank": 2,
-      "title": "英特尔Nova Lake笔记本CPU规格曝光：NPU达70 TOPS",
-      "summary": "ZDNet Korea报道，英特尔下一代笔记本CPU Nova Lake轮廓浮现，NPU算力达70 TOPS，较当前Lunar Lake的48 TOPS明显提升。该规格意味着英特尔在端侧AI算力上继续加码，将影响2026年笔记本平台的AI PC竞争格局与OEM产品规划。",
+      "title": "补贴之外：苹果、美光能否摆脱亚洲存储依赖",
+      "summary": "Digitimes分析指出，仅靠数十亿美元补贴难以让苹果、美光等企业摆脱对亚洲制造存储器的依赖。文章聚焦美国本土DRAM与NAND产能建设的成本、良率与人才瓶颈，认为存储供应链的区域化重构需要长期资本投入与生态配套，短期难以改变亚洲在存储制造中的主导地位。",
+      "source": "Digitimes",
+      "url": "https://www.digitimes.com/news/a20261218VL220/micron-apple-manufacturing-production-packaging.html",
+      "heat": 22,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1797639733000,
+      "region": "台"
+    },
+    {
+      "rank": 3,
+      "title": "混合键合Chiplet的良率感知I/O布局优化",
+      "summary": "SemiEngineering刊载UCLA与imec的研究，提出面向混合键合Chiplet的良率感知I/O布局优化方法。混合键合是3D堆叠与先进封装的关键工艺，键合良率直接决定chiplet互连密度与成本，该研究为代工厂与封装厂在互连布局阶段引入良率约束提供方法学参考。",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec/",
+      "heat": 19,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1797630540000,
+      "region": "其他"
+    },
+    {
+      "rank": 4,
+      "title": "英特尔Nova Lake笔记本CPU曝光：NPU达70 TOPS",
+      "summary": "ZDNet Korea披露英特尔下一代笔记本CPU Nova Lake的规格轮廓，NPU算力约70 TOPS，较现有Lunar Lake的48 TOPS明显提升。该产品是英特尔在端侧AI PC赛道对标高通与AMD的关键节点，NPU规格直接决定其能否满足微软Copilot+的本地推理门槛，也牵动2026年笔记本平台换代节奏。",
       "source": "ZDNet Korea",
       "url": "https://zdnet.co.kr/view/?no=20261218170458",
       "heat": 16,
@@ -29,9 +53,21 @@
       "region": "其他"
     },
     {
-      "rank": 3,
-      "title": "算力芯片供不应求，本土良率厂商迎订单红利",
-      "summary": "财联社报道，算力芯片需求持续供不应求，本土具备良率提升能力的厂商迎来订单红利。该趋势指向国内逻辑芯片制造环节的产能紧张与良率优化需求，对判断本土晶圆制造与配套服务的景气度有参考价值。",
+      "rank": 5,
+      "title": "台积电、美光、日月光扩产带动台系设备商赴美",
+      "summary": "Digitimes报道，台积电、美光与日月光在美国的扩产计划，正带动台湾晶圆厂工程与设备供应商进入美国市场。这反映先进制程与存储产能本土化对配套供应链的拉动效应，台系工程服务商借此获得海外订单，也意味着美国晶圆厂建设对亚洲工程能力的依赖短期内难以替代。",
+      "source": "Digitimes",
+      "url": "https://www.digitimes.com/news/a20261217PD213/fab-taiwan-tsmc-capex-expansion.html",
+      "heat": 16,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1797609900000,
+      "region": "台"
+    },
+    {
+      "rank": 6,
+      "title": "算力芯片供不应求 本土良率厂商迎订单红利",
+      "summary": "财联社报道，算力芯片需求持续供不应求，具备良率优势的本土厂商迎来订单红利。在先进制程产能受限、交付周期拉长的背景下，良率与产能利用率成为代工与封测环节的核心竞争力，订单向头部良率厂商集中，反映算力供给紧张对产业链利润分配的重新洗牌。",
       "source": "财联社",
       "url": "https://finance.eastmoney.com/a/202612183959431073.html",
       "heat": 16,
@@ -41,22 +77,22 @@
       "region": "其他"
     },
     {
-      "rank": 4,
-      "title": "美国拟要求芯片内置位置验证软件，外交部回应",
-      "summary": "科技日报报道，美国将要求芯片制造商在芯片中安装位置验证软件，中国外交部对此作出回应。该举措属于芯片出口管制与供应链安全政策的新延伸，可能影响全球芯片设计与交付流程，对逻辑芯片产业链的合规成本与市场格局产生实质影响。",
+      "rank": 7,
+      "title": "美拟要求芯片内置位置验证软件 外交部回应",
+      "summary": "科技日报报道，美国将要求芯片制造商在芯片中安装位置验证软件，中国外交部对此作出回应。该要求属于出口管制与合规追踪的技术延伸，若落地将影响GPU、AI加速器等高端逻辑芯片的出货与部署方式，对全球芯片设计、代工与分销链条形成新的合规成本。",
       "source": "科技日报",
       "url": "https://finance.eastmoney.com/a/202612183959015932.html",
-      "heat": 16,
+      "heat": 15,
       "mediaCount": 1,
       "lang": "zh",
       "pub": 1797580380000,
       "region": "其他"
     },
     {
-      "rank": 5,
+      "rank": 8,
       "title": "青岛晶圆龙头摸到全国第一梯队门槛",
-      "summary": "凤凰网报道，青岛一家晶圆制造龙头已摸到全国第一梯队门槛。报道聚焦其产能与工艺进展，反映国内特色工艺晶圆厂在区域产业集群中的成长路径，对观察中国晶圆代工产能布局与梯队分化具有参考意义。",
-      "source": "凤凰网",
+      "summary": "凤凰网财经报道，青岛一家晶圆制造企业产能与技术指标提升，已接近全国第一梯队门槛。该进展反映国内特色工艺晶圆厂在成熟制程上的扩产与良率改善，对本土功率、模拟及特色逻辑芯片的供给能力形成补充，也体现地方晶圆项目在产能爬坡阶段的竞争态势。",
+      "source": "凤凰网财经",
       "url": "https://finance.ifeng.com/c/8yyUd6lnCk1",
       "heat": 14,
       "mediaCount": 1,
@@ -65,11 +101,11 @@
       "region": "其他"
     },
     {
-      "rank": 6,
-      "title": "三星将光引擎搬进封装，押注2029年224Gbps光电集成",
-      "summary": "电子工程专辑报道，三星推进光电集成路线，将光引擎搬入封装内部，目标224 Gbps互连并押注2029年落地。该方案面向AI算力芯片的高带宽互连瓶颈，若成熟将影响先进封装与光互连的技术路线选择，对逻辑芯片封装演进有指示意义。",
+      "rank": 9,
+      "title": "三星将光引擎搬进封装 押注2029年224Gbps",
+      "summary": "电子工程专辑报道，三星推进光电集成路线，将光引擎直接集成进封装，目标速率224 Gbps，量产时间点押注2029年。该方案意在突破电互连在高速I/O上的功耗与带宽瓶颈，若成功将重塑先进封装与chiplet互连的技术路线，对晶圆代工与封装厂的竞争格局有实质影响。",
       "source": "电子工程专辑EE Times China",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wQmFJS3ZqbTcxNzJ4bGRSNGZKNjhsVkhFZkE1SloxWkpWeVllSGdEaFRoOFhLb3VxTy0wU3VtM2UyZWt3YU80TUZyX1RHbVhuRl80?oc=5",
+      "url": "https://www.eet-china.com/mp/a547627.html",
       "heat": 14,
       "mediaCount": 1,
       "lang": "zh",
@@ -77,21 +113,9 @@
       "region": "其他"
     },
     {
-      "rank": 7,
-      "title": "中芯国际称最新工艺超越英特尔，但性能局限明显",
-      "summary": "朝鲜日报中文版报道，中芯国际表示其最新工艺在部分指标上超越英特尔，但审视其实际性能仍存在明显局限。该表态反映国产先进制程在追赶过程中的真实位置，对评估国内晶圆代工技术路线与产能竞争力具有参考意义。",
-      "source": "朝鮮日報中文版",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa0RpRG85b3Qtem5DR2ZQSzJKOXNseVVOX0N2WEpLTWlHZ1Jjckt0S1l4WDVnVTFVOWRpRHp2c3pBdmQ4UktncklZa0YzYkQ3R3JIbHdOWHZGTWdtQWFoY01LaWNkMWlKSU9Qemo1OTBRX002NVpKVGlVbkIwbDRCSlVCZTlkdkVBZG4zYWlsTUpkQ1BMVFVhTE1tMmRzX0lB?oc=5",
-      "heat": 13,
-      "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1797655145000,
-      "region": "其他"
-    },
-    {
-      "rank": 8,
-      "title": "英特尔据报向韩国芯片厂提供设计服务但不要求转代工",
-      "summary": "Digitimes报道，英特尔据报向韩国芯片制造商提供设计服务，且不要求对方将代工订单转向英特尔。此举被视为英特尔代工业务拓展客户的新策略，若落地将改变先进制程代工的合作模式，对全球晶圆代工竞争格局有观察价值。",
+      "rank": 10,
+      "title": "英特尔向韩国芯片厂提供设计服务但不换代工",
+      "summary": "Digitimes报道，英特尔向韩国芯片制造商提出可提供设计服务，但对方无需将代工订单转向Intel Foundry。此举被视为英特尔在先进制程产能与客户获取受限下，以设计服务切入韩国产业链的迂回策略，反映其代工业务在争取外部大客户上的现实妥协，也牵动三星、SK海力士的供应链选择。",
       "source": "Digitimes",
       "url": "https://www.digitimes.com/news/a20261217VL217/design-intel-intel-foundry-chipmakers-manufacturing.html",
       "heat": 13,
@@ -99,30 +123,6 @@
       "lang": "mix",
       "pub": 1797580208000,
       "region": "台"
-    },
-    {
-      "rank": 9,
-      "title": "南亚科技大举扩产，2027年资本支出上限暴增334%",
-      "summary": "芯智讯报道，南亚科技大幅扩产，2027年资本支出上限暴增334%。该扩产计划反映存储厂商对AI驱动需求的长期判断，其资本开支节奏将影响全球存储供给与设备订单，对半导体产业链产能周期判断具有参考价值。",
-      "source": "芯智讯",
-      "url": "https://www.icsmart.cn/145459/",
-      "heat": 12,
-      "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1797652063000,
-      "region": "其他"
-    },
-    {
-      "rank": 10,
-      "title": "三星拟在美投资至多1330亿美元建芯片厂",
-      "summary": "TIKR报道，三星计划在美国芯片工厂投入至多1330亿美元。该投资规模将显著改变美国本土先进制程与存储产能布局，并带动应用材料、泛林等设备商订单，对全球晶圆制造产能转移与设备供应链格局影响深远。",
-      "source": "TIKR.com",
-      "url": "https://www.tikr.com/zh/blog/samsung-will-spend-up-to-133-billion-on-us-chip-plants-thats-great-news-for-applied-materials-and-lam-research?",
-      "heat": 12,
-      "mediaCount": 1,
-      "lang": "en",
-      "pub": 1797651454000,
-      "region": "其他"
     }
   ]
 }
