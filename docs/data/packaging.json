@@ -2,12 +2,12 @@
   "board": "packaging",
   "name": "封装",
   "desc": "先进封装、Chiplet 与测试",
-  "updatedAt": "2026-12-20T12:37:57.288Z",
+  "updatedAt": "2026-12-20T12:42:41.099Z",
   "items": [
     {
       "rank": 1,
-      "title": "日本芯片材料商扩产，瞄准AI封装需求",
-      "summary": "Digitimes报道，日本半导体材料供应商正加大产能投资，重点面向AI芯片所需的先进封装环节。随着HBM堆叠与2.5D/3D封装规模扩大，封装材料供给成为产业链关键变量，日企借机巩固在高端材料领域的份额。",
+      "title": "日本半导体材料商扩产AI封装用材料",
+      "summary": "Digitimes报道，日本半导体材料供应商正加大面向AI芯片封装的产能投资，重点覆盖先进封装所需的高端材料。随着HBM与2.5D/3D封装需求攀升，材料端供给成为封装产能扩张的瓶颈之一，日企扩产将影响全球先进封装供应链的供给节奏。",
       "source": "Digitimes",
       "url": "https://www.digitimes.com/news/a20261218VL230/materials-packaging-capacity-production-manufacturing.html",
       "heat": 14,
@@ -18,20 +18,8 @@
     },
     {
       "rank": 2,
-      "title": "美光与Wolfspeed达成6亿美元战略合作",
-      "summary": "美光与Wolfspeed签署规模约6亿美元的战略合作协议，围绕碳化硅材料与相关器件供应展开。此举强化美光在功率与存储相关供应链的布局，也反映先进封装与材料环节的垂直整合趋势。",
-      "source": "光通信Pro",
-      "url": "https://www.c114.net.cn/industry/161247.html",
-      "heat": 13,
-      "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1797739985000,
-      "region": "其他"
-    },
-    {
-      "rank": 3,
       "title": "台积电N4A车规工艺预计2026年底就绪",
-      "summary": "台积电N4A车规级工艺预计2026年底准备就绪，面向智能汽车与自动驾驶芯片。车规工艺对可靠性与封装散热要求更高，该节点落地将推动车用Chiplet与先进封装方案在汽车电子中的渗透。",
+      "summary": "汽车之家报道，台积电N4A车规级工艺预计于2026年底就绪。该工艺面向智能驾驶与车载AI芯片，在先进制程基础上满足车规可靠性要求，将影响车载SoC的制程选择与封装配套方案，是汽车芯片供应链的重要节点。",
       "source": "汽车之家",
       "url": "https://chejiahao.autohome.com.cn/info/27147730",
       "heat": 9,
@@ -41,9 +29,21 @@
       "region": "其他"
     },
     {
+      "rank": 3,
+      "title": "微软将采用英特尔EMIB先进封装技术",
+      "summary": "TechPowerUp报道，微软计划在自研芯片中采用英特尔EMIB（嵌入式多芯片互连桥）先进封装技术。EMIB是英特尔区别于CoWoS的2.5D封装路线，此次被大型云厂商采用，意味着英特尔代工业务在先进封装环节获得关键外部客户，对封装技术路线竞争格局具有标志性意义。",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/354994/microsoft-to-use-intels-emib-advanced-packaging-technology?type",
+      "heat": 9,
+      "mediaCount": 1,
+      "lang": "en",
+      "pub": 1797733361000,
+      "region": "其他"
+    },
+    {
       "rank": 4,
-      "title": "8家企业披露超百亿投融资，先进封装成主线",
-      "summary": "维信诺、立讯精密、惠科股份等8家企业集中披露投融资与并购公告，合计规模超百亿元，覆盖MLED/OLED显示、算力与先进封装三条主线。资本加速流向封装载板与算力硬件，显示产业链投资重心正从面板向封装环节延伸。",
+      "title": "8家企业披露超百亿投融资并购",
+      "summary": "新浪财经报道，维信诺、立讯精密、惠科股份等8家企业披露投融资与并购公告，合计规模超百亿元，覆盖MLED/OLED显示、算力与先进封装三条主线。先进封装成为资本投向之一，反映产业链对封装环节产能与技术升级的持续投入。",
       "source": "新浪财经",
       "url": "https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkeshth5422571.shtml",
       "heat": 9,
@@ -55,7 +55,7 @@
     {
       "rank": 5,
       "title": "TCL展出玻璃基封装载板与方形硅片",
-      "summary": "TCL在展会上展出玻璃基封装载板及310mm×310mm方形硅片样品，切入先进封装关键材料环节。玻璃基载板被视为高密度互连与Chiplet封装的重要方向，方形硅片则有助于提升面积利用率，标志国内厂商在封装基板路线上的实质推进。",
+      "summary": "新浪财经报道，TCL展出玻璃基封装载板及310mm×310mm方形硅片样品，切入先进封装材料与载板环节。玻璃基载板被视为下一代高密度封装的重要方向，方形硅片则有助于提升面板级封装利用率，显示国内厂商正加速布局先进封装上游。",
       "source": "新浪财经",
       "url": "https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkeshtf0774889.shtml",
       "heat": 9,
@@ -66,8 +66,8 @@
     },
     {
       "rank": 6,
-      "title": "美光25亿美元投建美国HBM封装基地",
-      "summary": "美光计划投资25亿美元在美国纽约州上州建设先进封装基地，重点服务HBM等高带宽存储产品。该项目将HBM封装产能本土化，缓解AI算力对高带宽存储的供给瓶颈，也呼应美国推动先进封装回流制造的政策方向。",
+      "title": "美光25亿美元投建美国HBM封装厂",
+      "summary": "Yahoo Finance报道，美光计划投资25亿美元在美国建设HBM先进封装基地，聚焦高带宽内存的封装与测试环节。此举将HBM封装产能向美国本土集中，配合AI服务器对HBM的强劲需求，也反映存储厂商正把封装作为差异化竞争的关键环节。",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/technology/articles/why-micron-technology-mu-spending-001112451.html",
       "heat": 8,
@@ -78,20 +78,8 @@
     },
     {
       "rank": 7,
-      "title": "Anthropic自研芯片：博通设计、三星2nm制造",
-      "summary": "Anthropic推进自研AI芯片，设计由博通负责，制造采用三星2nm工艺。大模型厂商自研芯片趋势延续，对先进制程与配套先进封装产能形成新增需求，也加剧代工与封装环节的订单竞争。",
-      "source": "Moomoo",
-      "url": "https://www.moomoo.com/hans/community/feed/design-by-broadcom-manufactured-on-samsung-s-2nm-process-moving-117813898641414",
-      "heat": 6,
-      "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1797697428000,
-      "region": "其他"
-    },
-    {
-      "rank": 8,
       "title": "11亿元封装电子材料项目落户彭州",
-      "summary": "总投资约11亿元的封装电子材料项目落户四川彭州，聚焦半导体封装用电子材料。项目落地将补充国内封装材料本地供给，配合西部半导体产业集群建设，缓解高端封装材料对外依赖。",
+      "summary": "搜狐报道，总投资约11亿元的封装电子材料项目落户四川彭州。该项目面向半导体封装用电子材料，属于先进封装上游配套，落地后将补充国内封装材料本地供给，对区域封装产业链配套能力形成支撑。",
       "source": "Sohu",
       "url": "https://m.sohu.com/a/1117143335_116237?scm",
       "heat": 6,
@@ -101,9 +89,9 @@
       "region": "其他"
     },
     {
-      "rank": 9,
-      "title": "Axelera为Titania AI Chiplet加入KSE3",
-      "summary": "Axelera宣布为其Titania AI Chiplet产品线加入KSE3，计划2027年下半年推出。该方案延续Chiplet模块化路线，通过芯粒组合扩展AI推理算力，体现边缘AI芯片向可拼接封装架构演进的趋势。",
+      "rank": 8,
+      "title": "Axelera为Titania AI Chiplet增加KSE3",
+      "summary": "shattered.io报道，Axelera为其Titania AI芯片的Chiplet架构新增KSE3模块，计划2027年下半年推出。该产品采用Chiplet方式组合计算与接口单元，体现AI推理芯片通过模块化封装扩展能力的路线，对Chiplet设计生态具有参考价值。",
       "source": "shattered.io",
       "url": "https://shattered.io/axelera-ai-kudelski-kse3-titania-chiplet-root-of-trust-h2-2027-dec-19/",
       "heat": 6,
@@ -113,9 +101,21 @@
       "region": "其他"
     },
     {
+      "rank": 9,
+      "title": "TCL华星玻璃基封装载板通孔超500万",
+      "summary": "TCL华星展出玻璃基封装载板样品，通孔数量超过500万个，面向高密度先进封装应用。玻璃基载板以高平整度和细线路能力替代传统有机载板，通孔规模是衡量其工艺成熟度的关键指标，该样品体现国内在玻璃基封装路线上的进展。",
+      "source": "www.itsdw.cn",
+      "url": "https://www.itsdw.cn/news/63039.html",
+      "heat": 5,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1797671748000,
+      "region": "其他"
+    },
+    {
       "rank": 10,
-      "title": "美光纽约州25亿美元先进封装厂落地",
-      "summary": "美光确认在纽约州上州投资25亿美元建设先进封装工厂，聚焦HBM等高端存储封装。该基地将补齐美国本土HBM封装产能短板，配合AI服务器需求扩张，对全球高带宽存储供给格局与封装设备材料订单形成拉动。",
+      "title": "美光纽约州25亿美元先进封装基地落地",
+      "summary": "London Daily News报道，美光计划在纽约州北部投资25亿美元建设先进封装基地。该项目与美光HBM产能布局相衔接，将封装测试环节留在美国本土，对先进封装产能的区域分布和AI存储供应链具有实质影响。",
       "source": "London Daily News",
       "url": "https://www.londondaily.news/micron-plans-25bn-advanced-packaging-site-in-upstate-new-york/",
       "heat": 5,

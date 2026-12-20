@@ -2,12 +2,12 @@
   "board": "logic",
   "name": "逻辑芯片",
   "desc": "CPU、制程节点与晶圆代工",
-  "updatedAt": "2026-12-20T12:38:25.896Z",
+  "updatedAt": "2026-12-20T12:43:01.119Z",
   "items": [
     {
       "rank": 1,
-      "title": "英伟达暂停向东南亚四国交付AI服务器",
-      "summary": "财联社早报显示，英伟达已暂停向东南亚四国交付AI服务器，同时广东发布算力发展规划。该动向反映出口管制正从芯片本体向海外算力部署延伸，直接影响AI服务器整机与GPU供给节奏，对晶圆代工与先进封装订单预期构成扰动。",
+      "title": "广东发布算力发展规划，英伟达暂停向东南亚四国交付AI服务器",
+      "summary": "早报汇总两项与算力供给相关的动态：广东发布事关算力发展的重要规划，同时英伟达暂停向东南亚四国交付AI服务器。前者体现地方对算力基础设施的政策加码，后者涉及AI服务器供应链的区域调整，均与逻辑芯片需求与交付节奏密切相关。",
       "source": "财联社",
       "url": "https://www.cls.cn/detail/2545997",
       "heat": 23,
@@ -18,32 +18,8 @@
     },
     {
       "rank": 2,
-      "title": "李斌：芯片价格涨了好几倍 还得感谢供货",
-      "summary": "蔚来李斌表示芯片价格已上涨数倍，并称仍需感谢供应商愿意供货。该表态反映车用芯片供需紧张与成本压力，指向成熟制程产能分配与车规芯片供给瓶颈，对晶圆代工产能结构与汽车电子供应链具有指示意义。",
-      "source": "第一财经",
-      "url": "https://finance.eastmoney.com/a/202612203959836989.html",
-      "heat": 23,
-      "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1797751792000,
-      "region": "其他"
-    },
-    {
-      "rank": 3,
-      "title": "特朗普称芯片不卖中国很荒唐",
-      "summary": "特朗普就美国先进半导体出口管制表态，称不把芯片卖给生产芯片的地方相当荒唐。该言论涉及对华先进制程与AI芯片出口政策走向，若管制松动将影响全球晶圆代工订单结构与产能布局，是政策层面的重要变量。",
-      "source": "界面新闻",
-      "url": "https://finance.eastmoney.com/a/202612203959799235.html",
-      "heat": 17,
-      "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1797722650000,
-      "region": "其他"
-    },
-    {
-      "rank": 4,
       "title": "台积电罗镇球：先进工艺助力AI时代智能汽车",
-      "summary": "台积电罗镇球在行业大会上阐述先进工艺如何支撑AI时代的智能汽车。随着智驾SoC算力需求攀升，车用芯片正从成熟节点向更先进制程迁移，台积电借此强化车用代工布局，对制程节点路线与车规产能分配具有指引意义。",
+      "summary": "台积电高管罗镇球在行业大会上阐述先进制程如何支撑AI时代智能汽车需求，强调车用芯片对算力、功耗与可靠性的要求正推动代工工艺向更先进节点演进。该表态反映晶圆代工龙头正把汽车作为继手机、HPC之后的第三大先进制程增长极，对制程路线与产能分配具有指引意义。",
       "source": "雷锋网",
       "url": "https://www.leiphone.com/category/transportation/Z12jJXY7K2c1V6FY.html",
       "heat": 16,
@@ -53,9 +29,33 @@
       "region": "其他"
     },
     {
+      "rank": 3,
+      "title": "AMD发布AM4与AM5平台Ryzen处理器选购指南",
+      "summary": "AMD发布针对AM4与AM5两代平台的Ryzen处理器选购指南，明确不同平台对应的产品线与升级路径。该指南体现AMD在维持AM4存量生态的同时推动AM5新平台迁移，对理解其CPU产品分层与平台生命周期策略有帮助。",
+      "source": "GameGPU",
+      "url": "https://en.gamegpu.com/news/zhelezo/amd-vypustila-rukovodstvo-po-vyboru-protsessorov-ryzen-dlya-platform-am4-i-am5",
+      "heat": 14,
+      "mediaCount": 1,
+      "lang": "en",
+      "pub": 1797770207000,
+      "region": "其他"
+    },
+    {
+      "rank": 4,
+      "title": "富士康访谈：台湾能否成为量子时代的台积电",
+      "summary": "Digitimes专访富士康，探讨台湾在量子计算领域能否复制台积电在晶圆代工中的地位。访谈涉及量子硬件的制造与代工模式，与既有半导体制造能力如何延伸至新计算范式相关，对观察台湾半导体产业链的长期技术布局有参考价值。",
+      "source": "Digitimes",
+      "url": "https://www.digitimes.com/news/a20261214PD210/taiwan-investment-materials-hardware.html",
+      "heat": 14,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1797698820000,
+      "region": "台"
+    },
+    {
       "rank": 5,
-      "title": "三星测试智能手表用Micro LED样品",
-      "summary": "消息称三星电子已在测试智能手表用Micro LED样品，探索取代OLED的可行性。该动向涉及显示驱动与相关芯片的集成方案变化，若Micro LED落地将带动新型驱动IC与配套逻辑芯片需求，属于产品技术路线层面的进展。",
+      "title": "三星测试智能手表用Micro LED样品，探索替代OLED",
+      "summary": "消息称三星电子已在测试用于智能手表的Micro LED样品，评估其取代OLED的可行性。该动向涉及新型显示与相关驱动芯片的技术路线选择，若推进落地将影响可穿戴设备的芯片与显示供应链格局。",
       "source": "IT之家",
       "url": "https://www.ithome.com/1/044/815.htm",
       "heat": 13,
@@ -66,8 +66,8 @@
     },
     {
       "rank": 6,
-      "title": "先进芯片制造向美扩张 出口管制延伸至海外算力",
-      "summary": "报道指出先进芯片制造正加速向美国本土扩张，同时出口管制范围向海外算力部署延伸。这意味着管制对象从芯片本体扩展到算力基础设施，将重塑全球晶圆厂选址、产能分配与AI服务器供应链格局。",
+      "title": "先进芯片制造向美国扩张，出口管制向海外算力延伸",
+      "summary": "报道梳理先进芯片制造产能向美国本土扩张的最新动向，同时指出出口管制范围正从设备与芯片延伸至海外算力部署。这一趋势直接影响全球晶圆代工产能布局与AI芯片供应链，对制程节点落地地点和客户交付路径构成实质约束。",
       "source": "吴说",
       "url": "https://wublock123.com/articles/advanced-chip-manufacturing-expands-to-us-export-controls-target-overseas-compute-60036",
       "heat": 13,
@@ -79,7 +79,7 @@
     {
       "rank": 7,
       "title": "微软上调.NET 11指令集最低要求至x86-64-v2",
-      "summary": "微软上调.NET 11的指令集最低要求，处理器需支持x86-64-v2。该调整意味着老旧CPU将被排除在支持范围之外，推动软件生态向较新x86微架构迁移，对存量处理器替换周期与PC平台升级节奏形成实质影响。",
+      "summary": "微软宣布.NET 11将处理器最低指令集要求提升至x86-64-v2，意味着不支持SSE4.2等指令的老旧CPU将被排除在支持范围之外。此举将加速x86平台硬件代际更替，对存量CPU的软件生态寿命与换机周期产生实际影响。",
       "source": "IT之家",
       "url": "https://www.ithome.com/1/044/810.htm",
       "heat": 13,
@@ -90,20 +90,8 @@
     },
     {
       "rank": 8,
-      "title": "AMD CPU规格中与主频同等重要的参数",
-      "summary": "BGR分析指出，评估AMD CPU时除主频外还有多项关键规格同样决定实际性能，包括核心数、缓存容量、内存支持与制程节点等。该内容有助于理解CPU产品分层逻辑与架构设计取舍，对判断处理器性能定位具有参考意义。",
-      "source": "BGR",
-      "url": "https://www.bgr.com/2344408/amd-cpu-specs-matter-as-much-as-clock-speed/",
-      "heat": 13,
-      "mediaCount": 1,
-      "lang": "en",
-      "pub": 1797765420000,
-      "region": "其他"
-    },
-    {
-      "rank": 9,
-      "title": "全球前十大IC设计公司Q3营收1685.7亿美元",
-      "summary": "集邦咨询数据显示，全球前十大IC设计公司第三季度营收合计达1685.7亿美元。该数据反映AI加速芯片需求对IC设计环节的拉动，也间接映射先进制程与CoWoS等先进封装产能的紧张程度，是判断晶圆代工稼动率与制程节点需求的重要产业链指标。",
+      "title": "集邦：全球前十大IC设计公司三季度营收1685.7亿美元",
+      "summary": "集邦咨询数据显示，全球前十大IC设计公司第三季度营收合计达1685.7亿美元，反映AI算力需求持续拉动高端逻辑芯片出货。该数据是观察CPU、GPU与ASIC设计端景气度的关键产业链指标，也侧面印证先进制程晶圆代工产能的紧张格局。",
       "source": "上海证券报·中国证券网",
       "url": "https://finance.eastmoney.com/a/202612193959781591.html",
       "heat": 13,
@@ -113,15 +101,27 @@
       "region": "其他"
     },
     {
-      "rank": 10,
-      "title": "Intel Core 2000 Raptor Lake-S规格曝光",
-      "summary": "eTeknix曝光Intel Core 2000系列Raptor Lake-S的规格信息。该系列延续既有架构与制程路线，属于Intel在桌面平台的迭代补充，反映其在先进节点量产前的产品衔接策略，对CPU产品线节奏与制程过渡具有参考价值。",
+      "rank": 9,
+      "title": "Intel Core 2000 Raptor Lake-S 规格曝光",
+      "summary": "有爆料披露Intel Core 2000系列Raptor Lake-S的规格信息，显示该产品线将继续沿用既有架构与平台。若属实，说明Intel在桌面端仍以成熟节点与架构维持产品迭代，与先进制程新品形成分层，对制程节点分配与产品路线判断有参考价值。",
       "source": "eTeknix",
       "url": "https://www.eteknix.com/intel-core-2000-raptor-lake-s-next-specifications-leaked/",
       "heat": 11,
       "mediaCount": 1,
       "lang": "en",
       "pub": 1797757087000,
+      "region": "其他"
+    },
+    {
+      "rank": 10,
+      "title": "AMD CPU份额逼近Intel，显卡市场差距仍大",
+      "summary": "报道指出AMD在CPU市场的份额已接近Intel，但在独立显卡领域与NVIDIA仍有明显差距。该对比反映x86处理器竞争格局的持续变化，对判断两家厂商的产品节奏、制程依赖与数据中心CPU份额走向具有参考意义。",
+      "source": "热点科技",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ROUxHZXN6OExXQzRyNVVfQlpKNnZ3anFlYnB1cGJHQ1I1TElSX25fV1RvWVJzSTlXeHZOS1ZuUmllMkdKakRlVEJSWmNfYm8?oc=5",
+      "heat": 11,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1797756076000,
       "region": "其他"
     }
   ]
