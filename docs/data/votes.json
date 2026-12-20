@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-19T21:32:44.267Z",
+  "updatedAt": "2026-12-20T00:38:28.059Z",
   "total": {
     "attention": 0,
     "ignore": 0
   },
   "items": [
     {
-      "id": "s262lq",
-      "title": "厦门大学成立人工智能学院",
+      "id": "1sjz9nw",
+      "title": "Anthropic限制下一代Opus参与预训练研究",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "o7k12n",
-      "title": "世界人工智能合作组织投入实体化运行",
+      "id": "12q4vws",
+      "title": "世界人工智能合作组织在上海实体化运行",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1ahair9",
+      "title": "FAA推动AI接管部分空管职责",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "smv9pw",
+      "title": "微软年内二度提前部署后量子加密",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1jfebw5",
+      "title": "罗宾汉将智能体交易接入ChatGPT等平台",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "1p28c93",
-      "title": "燧原科技登陆A股 补强DSA算力拼图",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1m01e13",
-      "title": "Anthropic限制下一代Opus模型参与预训练研究",
+      "title": "燧原科技登陆A股补强DSA算力拼图",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "7icxrm",
-      "title": "美光AI存储业绩超预期 长约锁定至2031年",
+      "title": "美光财季超预期，AI存储合同锁至2031年",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "1uaas8z",
-      "title": "新一代全国产超节点发布 运营商集采扩容",
+      "title": "全国产超节点发布，运营商集采扩容",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "ueuknn",
-      "title": "Meta Muse十天用户达70万 算力不足致故障",
+      "id": "qqmchv",
+      "title": "DeepMind研究员辞职警告AI研发风险",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "103zlh5",
-      "title": "郭明錤：OpenAI首款AI硬件明年出货700万台",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1lidj5s",
-      "title": "OpenAI首席科学家呼吁放慢AI开发",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "o448a",
-      "title": "OpenAI推出Skydive 让ChatGPT通过实时视频操控电脑",
+      "id": "v20619",
+      "title": "苹果研发新一代Siri瞄准10亿用户",
       "board": "ai",
       "a": 0,
       "i": 0
@@ -84,14 +84,21 @@
     },
     {
       "id": "1r779xm",
-      "title": "三星电机邀英伟达召开Rubin用FC-BGA样品会",
+      "title": "三星电机向英伟达送样Rubin GPU用FC-BGA",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "9oygqf",
-      "title": "SpaceX太空数据中心获批 最多发射百万颗卫星",
+      "id": "7pkvj3",
+      "title": "华为昇腾650全网首拆：14U塞进8颗大芯片",
+      "board": "compute",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "klruqk",
+      "title": "内存短缺迫使新游戏PC搭载二手内存",
       "board": "compute",
       "a": 0,
       "i": 0
@@ -104,36 +111,29 @@
       "i": 0
     },
     {
-      "id": "7pkvj3",
-      "title": "华为昇腾650首拆：14U机身塞进8颗大芯片",
+      "id": "ff9kd0",
+      "title": "美扩大芯片出口黑名单 点名台湾10家企业",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "16yk4qx",
-      "title": "Anthropic算力投入远超同业 2028年自用占八成",
+      "id": "4pkl1y",
+      "title": "美国将47家公司纳入出口管制实体清单",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "187wjps",
-      "title": "美国出口管制扩大 瞄准台湾AI服务器贸易",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "13z8qxb",
-      "title": "英伟达拟按GPU租赁小时收入分成",
+      "id": "7o5m6u",
+      "title": "英伟达「只租不卖」 台厂与AI云受关注",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "1py91uq",
-      "title": "阿斯麦新一代EUV获台积电、三星承诺",
+      "title": "阿斯麦新一代EUV获台积电、三星承诺护航",
       "board": "equipment",
       "a": 0,
       "i": 0
@@ -181,29 +181,29 @@
       "i": 0
     },
     {
-      "id": "wckd64",
-      "title": "TCL展出玻璃基封装载板与方形硅片",
+      "id": "jy0q7q",
+      "title": "KAIST将EUV光源功率提升至多36倍",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1etm7qj",
-      "title": "半导体薄膜电阻实现近500万倍可逆变化",
+      "id": "dbee9m",
+      "title": "超纯应材拓宽半导体特殊涂层应用",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "t8ypz8",
-      "title": "美拟将现有设备维保纳入对华管制",
+      "title": "美拟将现有设备维保纳入管制",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1lvy6we",
-      "title": "富士康访谈：台湾能否成为量子领域的台积电",
+      "id": "1mqwhg0",
+      "title": "特朗普称不向中国卖芯片“很荒唐”",
       "board": "logic",
       "a": 0,
       "i": 0
@@ -217,42 +217,49 @@
     },
     {
       "id": "1eenozg",
-      "title": "集邦：全球前十大IC设计公司Q3营收1685.7亿美元",
+      "title": "全球前十大IC设计公司三季度营收1685.7亿美元",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1jba9nz",
-      "title": "AMD Medusa Point曝光：22核Zen 6 APU现身Geekbench",
-      "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1anmt4n",
-      "title": "特朗普：不把芯片卖给生产它的地方很荒唐",
-      "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1g7ww6t",
-      "title": "普通内存卖得比HBM还赚钱：有人做到了",
+      "id": "1tqcwpy",
+      "title": "地平线想给芯片生意多留几条路",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "z3eh7d",
-      "title": "全球前十大IC设计厂商营收年增81%",
+      "title": "三季度全球前十大IC设计营收同比增81%",
+      "board": "logic",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "164mcvr",
+      "title": "300毫米晶圆投片增长推动载具需求至2035年",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "44l4bd",
-      "title": "补贴之外：苹果、美光能否打破亚洲存储依赖",
+      "title": "苹果、美光能否打破美国对亚洲存储的依赖",
+      "board": "logic",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "v28dyr",
+      "title": "昇腾发货破百万，先进制程与HBM仍卡交付",
+      "board": "logic",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "chsuoe",
+      "title": "高通CEO将任首届CES Foundry主题演讲嘉宾",
       "board": "logic",
       "a": 0,
       "i": 0
@@ -265,13 +272,6 @@
       "i": 0
     },
     {
-      "id": "1tin2jr",
-      "title": "Intel Nova Lake-S裸片图曝光：144MB BFC缓存布局",
-      "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
       "id": "1qiq21w",
       "title": "CPO量产关键在异质光子集成键合设备",
       "board": "optical",
@@ -279,43 +279,43 @@
       "i": 0
     },
     {
-      "id": "48exn4",
-      "title": "ST获Almae激光技术并推Lumiere平台",
+      "id": "1u1sr7v",
+      "title": "ST获Almae激光技术，推Lumiere光互连平台",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
-      "id": "r095lw",
+      "id": "1ai22zh",
       "title": "imec解读光互连三关：400G/lane、CPO、0.5pJ/bit",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1r85t3f",
-      "title": "ST收购PICadvanced强化硅光设计能力",
+      "id": "1nuh7tf",
+      "title": "英伟达披露下一代CPO技术",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1w4jx1a",
-      "title": "航天级硅光企业聿凡领光完成近亿元Pre-A+轮融资",
+      "id": "4xu16f",
+      "title": "数据中心扩容与光子集成推动波导耦合器市场增长",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
       "id": "lum8gu",
-      "title": "台湾Sigurd加大先进芯片测试投入",
+      "title": "台湾Sigurd加大支出，测试转向更先进芯片",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
       "id": "1sxvq3x",
-      "title": "LightCounting预计2027年以太网光模块市场增47%",
+      "title": "LightCounting：2027年以太网光模块市场温和增长47%",
       "board": "optical",
       "a": 0,
       "i": 0
@@ -328,6 +328,13 @@
       "i": 0
     },
     {
+      "id": "1yad5sr",
+      "title": "航天级硅光企业获国资与航天科工系近亿元融资",
+      "board": "optical",
+      "a": 0,
+      "i": 0
+    },
+    {
       "id": "1w5yjol",
       "title": "德龙激光：硅光芯片激光键合设备已获小批量订单",
       "board": "optical",
@@ -335,64 +342,64 @@
       "i": 0
     },
     {
-      "id": "13ys06g",
-      "title": "业内预警以太网光模块2027-2028年或再现产能过剩",
-      "board": "optical",
+      "id": "1vsgo8k",
+      "title": "美光250亿美元在纽约建HBM先进封装基地",
+      "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "10mmsrq",
-      "title": "维信诺、立讯精密等8企披露超百亿投融资并购",
+      "title": "8企披露超百亿投融资，先进封装成主线之一",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "ymxhyg",
-      "title": "UCLA与imec提出混合键合Chiplet的良率感知I/O布局优化",
-      "board": "packaging",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "jxxzws",
-      "title": "台积电、美光、日月光扩产带动台厂赴美",
+      "title": "UCLA与imec提出混合键合Chiplet的I/O布局优化",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "12kqznk",
-      "title": "约11亿元封装电子材料项目落户彭州",
+      "title": "11亿元封装电子材料项目落户彭州",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1gp85v5",
-      "title": "美光拟投250亿美元在纽约州建先进封装基地",
+      "id": "1bszg3w",
+      "title": "TCL华星展出玻璃基封装载板，通孔超500万个",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "1og5oya",
-      "title": "混合键合成竞争焦点：趋势、优势与产业应用",
+      "title": "混合键合成行业竞争焦点，趋势与应用解析",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "147jlfj",
-      "title": "中国成邦融资1500万美元扩产存储芯片封装",
+      "title": "成邦科技融资1500万美元扩产存储芯片封装",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
-      "id": "xa09wc",
-      "title": "联发科投资TYLsemi，支持AI Chiplet生态",
+      "id": "184m8wv",
+      "title": "先进封装到算电协同，AI产业链的物理暗战",
+      "board": "packaging",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "4fb94p",
+      "title": "美光2亿美元入股Wolfspeed，共研AI电源芯片",
       "board": "packaging",
       "a": 0,
       "i": 0
@@ -412,7 +419,7 @@
       "i": 0
     },
     {
-      "id": "ew0s0q",
+      "id": "mcztoy",
       "title": "长鑫科技首展LPDDR6并官宣G5平台量产",
       "board": "storage",
       "a": 0,
@@ -420,42 +427,35 @@
     },
     {
       "id": "nqd55d",
-      "title": "阿里腾讯字节拟缩减内存长约并压价",
+      "title": "阿里腾讯字节拟缩减多年内存采购合同并压价",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1f50x79",
-      "title": "美光毛利率跃升至86.7% HBM产能售罄",
+      "id": "xllfkf",
+      "title": "Omdia上调DRAM价格预测 明年市场破万亿美元",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "11uk6o1",
-      "title": "美光CEO称NAND需求至2028年超供给",
+      "id": "ooqlkn",
+      "title": "三星SK海力士加码NAND 竞争转向数据密度",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
       "id": "tno07h",
-      "title": "三星据报加速V8、V9 NAND 推迟V10投资",
+      "title": "三星拟加速V8与V9 NAND 推迟V10投资",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "rerwjy",
-      "title": "铠侠收购东芝菲律宾SSD组装业务",
-      "board": "storage",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "5wzb8y",
-      "title": "华为AI芯片扩产遇HBM瓶颈 客户需自备内存",
+      "id": "knbkbw",
+      "title": "存储短缺迫使手机厂商转向二手内存",
       "board": "storage",
       "a": 0,
       "i": 0
