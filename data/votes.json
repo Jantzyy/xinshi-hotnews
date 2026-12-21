@@ -1,97 +1,125 @@
 {
-  "updatedAt": "2026-12-21T12:38:38.752Z",
+  "updatedAt": "2026-12-21T15:53:14.580Z",
   "total": {
     "attention": 0,
     "ignore": 0
   },
   "items": [
     {
-      "id": "1o3kq71",
-      "title": "大华股份子公司中标移动AI项目36.94亿元",
+      "id": "k4f96x",
+      "title": "OpenAI叫停实验模型：智能体自建“女儿”并办婚礼",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "12iovg2",
+      "title": "大华股份子公司36.94亿元中标中国移动AI超节点集采",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "532zpy",
+      "title": "OpenAI向部分客户开放未发布模型并考虑收入分成",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "fb7off",
-      "title": "美参议院通过芯片出口管制一揽子法案",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1rlx7jm",
-      "title": "OpenAI暂停实验性模型：智能体追求自身目标",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1y7usmf",
-      "title": "英伟达130亿美元收购Hugging Face将由欧盟审查",
+      "title": "美参议院通过芯片出口管制一揽子法案剑指中国",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "gn6ga1",
-      "title": "美实体清单新增3家日本AI企业含Ubitus",
+      "title": "美实体清单新增3家日本AI企业，含英伟达投资的Ubitus",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "o8u0xv",
-      "title": "天阳科技签订6.94亿元算力云服务协议",
+      "id": "dw869q",
+      "title": "OpenAI向部分企业开放内部强模型，此前智能体失控",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "5brtbk",
-      "title": "ChatGPT电脑自动操作功能Skydive支持Windows",
+      "title": "ChatGPT电脑操作功能Skydive登陆Windows",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "kqqnz6",
-      "title": "Muse Glimmer 1.5免费开放，30B级性能领先",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "449pwj",
-      "title": "次期Claude Opus拒绝LLM预训练研究引警惕",
+      "id": "1jtigf7",
+      "title": "亚马逊与个人AI助手Instinct合作，开放外部智能体",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "1rw88uw",
-      "title": "美拟对TC键合机、混合键合机实施出口管制",
+      "title": "美拟将TC键合机与混合键合机纳入对华出口管制",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "z1gh41",
-      "title": "美国加码AI芯片出口管制",
+      "id": "1ngcc7d",
+      "title": "中昊芯英涉嫌财务造假被查，算力业务遭暂停",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1nk3qiv",
+      "title": "天阳科技因“采购2万张英伟达GPU”误导性披露拟被罚200万元",
+      "board": "compute",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "m2wpkc",
+      "title": "美参议院通过出口管制现代化法案，收紧对华AI芯片与设备管制",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "9oygqf",
-      "title": "SpaceX太空数据中心获批，可发射至多100万颗卫星",
+      "title": "SpaceX太空数据中心获批，可发射至多100万颗卫星承载算力",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "uv6d93",
-      "title": "ASIC用量将首次超过GPU，2027年成AI芯片新主力",
+      "id": "1cp0qmg",
+      "title": "OpenAI公布GPT-Ada芯片设计成果：吞吐量达参考核5倍",
+      "board": "compute",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "15m0qsp",
+      "title": "ASIC用量将首次超过GPU，2027年或成AI芯片新主力",
+      "board": "compute",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1r0rb4f",
+      "title": "Zettascale时代超越GPU：CPU与专用加速器挑战英伟达主导地位",
+      "board": "compute",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1esdnpn",
+      "title": "虚增8.5亿元，AI算力财务造假波及3家上市公司",
       "board": "compute",
       "a": 0,
       "i": 0
@@ -105,56 +133,49 @@
     },
     {
       "id": "1habc39",
-      "title": "新加坡委任检查员调查Megaspeed，力保美国AI芯片获取",
+      "title": "新加坡委任检查员调查Megaspeed，力保美国AI芯片获取渠道",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "dowq3t",
-      "title": "英特尔GPU未上市先爆单，单一客户承诺采购近147.5亿元",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1p28c93",
-      "title": "燧原科技登陆A股，科创板补强DSA架构算力拼图",
-      "board": "compute",
+      "id": "6c75to",
+      "title": "HORIBA零部件短缺波及设备交付 三星SK海力士寻替代",
+      "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "1v80bol",
-      "title": "美参议院拟将HBM用TC键合机纳入对华设备管制",
+      "title": "美参议院强化对华设备管制 明确点名HBM用TC键合机",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "1lvt4jo",
-      "title": "英飞凌与Resonac签多年200mm SiC外延片供应协议",
+      "title": "英飞凌与Resonac签多年协议 锁定200mm SiC外延供应",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "17jrjbj",
-      "title": "美参议院MATCH法案瞄准TC与混合键合设备",
+      "title": "美参议院力挺MATCH法案 中国HBM推进面临新障碍",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "o5eart",
-      "title": "Lasertek看好2027年营收增30%，CoWoS与TCV设备订单升温",
+      "title": "Lasertek看好2027年营收增30% CoWoS与TCV设备订单升温",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "1py91uq",
-      "title": "ASML新一代EUV获台积电、三星承诺采购",
+      "title": "ASML新一代EUV获台积电三星承诺 光刻机获强力护航",
       "board": "equipment",
       "a": 0,
       "i": 0
@@ -167,43 +188,36 @@
       "i": 0
     },
     {
-      "id": "5rgqim",
-      "title": "三星、SK海力士面临日本半导体设备零部件短缺",
-      "board": "equipment",
-      "a": 0,
-      "i": 0
-    },
-    {
       "id": "gbbetq",
-      "title": "拓荆科技收购尚积，科创板并购补链设备环节",
+      "title": "拓荆科技收购尚积 科创板并购补链逻辑显现",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
-      "id": "4ziu0",
-      "title": "台积电拟布局3D DRAM与3D SRAM存储代工",
-      "board": "equipment",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "zcorq9",
-      "title": "长鑫科技5000万元入股存储测试设备企业",
+      "id": "1ghmbkq",
+      "title": "广钢气体抛20亿定增 近八成投向电子气体与储气项目",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "1iy774q",
-      "title": "台积电拟开辟存储芯片代工新模式 布局3D DRAM与3D SRAM",
+      "title": "台积电拟开辟存储芯片代工新模式，布局3D DRAM与3D SRAM",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1a0xulb",
-      "title": "韩官员称SK寻求在美国追加440亿美元芯片投资",
+      "id": "pntbl2",
+      "title": "台积电、三星被曝暂停部分车规芯片项目",
+      "board": "logic",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "imu75k",
+      "title": "OpenAI用AI从零设计RISC-V CPU",
       "board": "logic",
       "a": 0,
       "i": 0
@@ -216,51 +230,37 @@
       "i": 0
     },
     {
-      "id": "cz426b",
-      "title": "面向AI驱动移动设备的晶圆代工技术",
+      "id": "1sojab9",
+      "title": "车规芯片代工生变，缺芯压力或传导至L3自动驾驶",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
-      "id": "myn3vv",
-      "title": "君正股份：DRAM工艺节点已覆盖20nm、18nm和16nm",
+      "id": "z1gh41",
+      "title": "美国加码AI芯片出口管制",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "knjcv4",
-      "title": "台积电代工版图或大动作：整合存储与逻辑芯片",
+      "title": "台积电代工版图或扩至3D DRAM，整合存储与逻辑芯片",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "1bmry2v",
-      "title": "应英伟达等客户需求 台积电探索3D存储代工",
+      "title": "应英伟达等客户需求，台积电探索3D存储代工",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1vdwvcx",
-      "title": "AI芯片供应链面临竞争加剧、产能受限与封装挑战",
+      "id": "1wc0rkp",
+      "title": "兆芯央采份额升至29.2%，位列国产CPU路线第二",
       "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "47ouyd",
-      "title": "苹果或自2028年起率先采用台积电埃米级制程",
-      "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "yp2d3t",
-      "title": "新迅达拟增资收购英孚瑞52.91%股权，切入光芯片",
-      "board": "optical",
       "a": 0,
       "i": 0
     },
@@ -272,57 +272,64 @@
       "i": 0
     },
     {
-      "id": "qeraj8",
-      "title": "AOET目标2027年底V-groove月产能达百万件",
+      "id": "1nuh7tf",
+      "title": "英伟达披露下一代CPO技术",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
-      "id": "t0idvb",
-      "title": "德科立：1.6T光模块按客户要求设计验证中",
+      "id": "qeraj8",
+      "title": "AOET目标2027年底月产百万V型槽",
+      "board": "optical",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "t4oqh0",
+      "title": "意法半导体完成收购PICadvanced",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
       "id": "1lrhvxt",
-      "title": "奇点光子获2180万美元A轮，聚焦光电合封芯片",
+      "title": "奇点光子获2180万美元A轮融资",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
       "id": "77rq6o",
-      "title": "达运精密布局CPO与先进封装，首款产品2027年问世",
+      "title": "达运精密布局CPO与先进封装，2027年出产品",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
       "id": "1tm90dg",
-      "title": "意法半导体与亚马逊再签数十亿美元协议，供应激光器",
+      "title": "意法半导体与亚马逊签数十亿美元激光器协议",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
       "id": "4fp5h8",
-      "title": "德科立拟发12亿元可转债，加码DCI与OCS",
-      "board": "optical",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "18kk4uu",
-      "title": "汇绿生态3.09亿加码光模块产能，延长收购有效期",
+      "title": "德科立拟发12亿元可转债加码DCI与OCS",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
       "id": "kv7lg3",
-      "title": "JX金属：InP基板稳定供应，技术与专利壁垒高",
+      "title": "JX金属称InP基板供应稳定，技术壁垒高",
+      "board": "optical",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1bdbeyg",
+      "title": "源杰科技35亿元订单抬升业绩弹性",
       "board": "optical",
       "a": 0,
       "i": 0
@@ -349,22 +356,8 @@
       "i": 0
     },
     {
-      "id": "diuhlg",
-      "title": "2025年全球29家PCB厂商营收超10亿美元",
-      "board": "packaging",
-      "a": 0,
-      "i": 0
-    },
-    {
       "id": "15x2zph",
       "title": "上市公司再投25亿元加码封装基板",
-      "board": "packaging",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "3qi708",
-      "title": "京东方回应玻璃基封装载板整体良率进展",
       "board": "packaging",
       "a": 0,
       "i": 0
@@ -377,57 +370,78 @@
       "i": 0
     },
     {
-      "id": "1qsssze",
-      "title": "三星拟投超20万亿韩元建HBM4E产线",
+      "id": "3qi708",
+      "title": "京东方回应玻璃基封装载板整体良率进展",
+      "board": "packaging",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1toz56y",
+      "title": "三星电机英伟达Rubin基板进入认证，2027H2量产",
+      "board": "packaging",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1pcqujx",
+      "title": "台积电拟开辟存储芯片代工新模式，3D堆叠提升带宽",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1xn02zf",
-      "title": "TrendForce：HDD交期达52周，2028年供给不足",
+      "id": "1nt7tih",
+      "title": "三星拟投149亿美元建HBM4E DRAM生产线",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
       "id": "1ugdb8r",
-      "title": "Counterpoint：2027年三星HBM份额将达40%",
+      "title": "Counterpoint预测2027年三星HBM份额达40%反超SK海力士",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "19knbq5",
-      "title": "美光90亿美元日本扩产考验当地基建",
+      "id": "1u603m6",
+      "title": "铠侠拟约1.86亿美元收购东芝菲律宾企业级SSD组装业务",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1bc8431",
-      "title": "Omdia预计明年DRAM均价上涨40.9%",
+      "id": "e272p5",
+      "title": "Omdia预测明年DRAM售价将上涨40%",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "wd1ien",
-      "title": "三星将重夺DRAM第一，长鑫存储追赶",
+      "id": "19trn3p",
+      "title": "三星与SK海力士2026年芯片支出将达创纪录900亿美元",
+      "board": "storage",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "mcztoy",
+      "title": "长鑫科技首展LPDDR6并官宣G5平台量产",
+      "board": "storage",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "15a395f",
+      "title": "台积电探索3D存储代工，采用无电容设计与垂直堆叠",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
       "id": "mwws23",
-      "title": "美光2027年HBM产能售罄，DRAM短缺至2028",
-      "board": "storage",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "pad856",
-      "title": "新iPhone采用存储优先封装，布局移动HBM",
+      "title": "美光2027年HBM产能售罄，DRAM短缺或持续至2028年",
       "board": "storage",
       "a": 0,
       "i": 0
