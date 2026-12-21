@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T06:37:33.537Z",
+  "updatedAt": "2026-12-21T12:37:38.407Z",
   "boards": [
     {
       "key": "storage",
@@ -29,7 +29,7 @@
       "key": "compute",
       "name": "算力芯片",
       "desc": "GPU、AI 加速器与数据中心芯片",
-      "count": 10
+      "count": 9
     },
     {
       "key": "logic",
