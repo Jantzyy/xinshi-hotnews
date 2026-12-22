@@ -2,12 +2,12 @@
   "board": "optical",
   "name": "光通信",
   "desc": "光模块、硅光、CPO 与光互连",
-  "updatedAt": "2026-12-22T00:38:17.353Z",
+  "updatedAt": "2026-12-22T00:52:56.289Z",
   "items": [
     {
       "rank": 1,
-      "title": "DCI市场借AI东风加速导入IPoDWDM",
-      "summary": "韩国The Elec报道，AI算力集群跨数据中心互连需求推动DCI市场扩张，IPoDWDM方案正从长距骨干向数据中心间链路渗透。该趋势意味着相干光模块与可插拔相干DSP需求上升，为光模块厂商在800G/1.6T之外打开新的增量场景，也强化了光互连在AI基础设施中的核心地位。",
+      "title": "AI推动DCI市场加速导入IPoDWDM",
+      "summary": "韩国The Elec报道，AI数据中心互连（DCI）需求增长，正推动IPoDWDM方案加速导入，即把DWDM光层能力集成进IP设备，以降低城域与长距互连成本。该趋势利好相干光模块、光放大器与ROADM等光通信器件，也意味着DCI正从传统传输设备向IP与光融合架构演进。",
       "source": "The Elec",
       "url": "https://www.thelec.kr/news/articleView.html?idxno=67141",
       "heat": 19,
@@ -18,8 +18,8 @@
     },
     {
       "rank": 2,
-      "title": "英伟达披露下一代CPO技术路线",
-      "summary": "财联社早报提到英伟达披露下一代CPO（共封装光学）技术进展，指向交换机侧光引擎与GPU互连的进一步集成。CPO被视为突破AI集群带宽与功耗瓶颈的关键路线，英伟达的公开表态将加速产业链在光引擎、外置光源与封装环节的投入，对光模块与硅光厂商形成路线指引。",
+      "title": "英伟达披露下一代CPO技术",
+      "summary": "财联社早报提到，英伟达披露了下一代CPO（共封装光学）技术路线。CPO把光引擎与交换芯片共封装，是解决AI集群互连功耗与带宽瓶颈的关键方向；英伟达的路线披露将影响光模块、光引擎与硅光供应链的技术节奏和订单预期。",
       "source": "财联社",
       "url": "https://www.cls.cn/detail/2521932",
       "heat": 18,
@@ -30,8 +30,8 @@
     },
     {
       "rank": 3,
-      "title": "AOET目标2027年底V型槽月产百万件",
-      "summary": "台湾Digitimes报道，AOET计划到2027年底将光通信用V型槽（V-groove）月产能提升至100万件，称光通信需求增速已超过其核心业务。V型槽是光纤阵列与光耦合的关键精密件，产能扩张反映AI数据中心对光连接器件的需求外溢至上游精密加工环节。",
+      "title": "AOET目标2027年底月产百万V型槽",
+      "summary": "台湾光通信厂商AOET表示，光通信需求增速已超过其核心业务，公司计划到2027年底将V-groove（V型槽）月产能提升至100万个。V型槽是光模块与光引擎中光纤阵列耦合的关键精密件，扩产反映AI光互连对无源光器件的需求正在快速上升。",
       "source": "Digitimes",
       "url": "https://www.digitimes.com/news/a20261221PD223/ability-opto-electronics-technology-demand-communications-business-cpo.html",
       "heat": 15,
@@ -42,8 +42,20 @@
     },
     {
       "rank": 4,
-      "title": "汇绿生态3.09亿加码光模块产能并延长收购",
-      "summary": "集微网报道，汇绿生态拟投入3.09亿元扩充光模块产能，同时将收购钧恒科技剩余股权的有效期延长一年。此举显示传统企业通过并购切入光模块赛道的路径仍在推进，产能扩张与股权整合并行，反映AI驱动的光模块供给端仍在持续加码。",
+      "title": "源杰科技35亿元订单抬升业绩弹性",
+      "summary": "源杰科技获得35亿元订单，显著抬升业绩弹性，但报道指出其存在少数客户绑定与产能爬坡的双重约束。作为光芯片供应商，大额订单体现AI光模块对高速激光器芯片的强劲需求，同时暴露国内光芯片在客户结构与扩产节奏上的风险。",
+      "source": "搜狐网",
+      "url": "https://m.sohu.com/a/1117896964_237556?scm",
+      "heat": 13,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1797854751000,
+      "region": "其他"
+    },
+    {
+      "rank": 5,
+      "title": "汇绿生态3.09亿加码光模块产能",
+      "summary": "汇绿生态拟以3.09亿元加码光模块产能，并将收购钧恒科技剩余股权的有效期延长一年。公司通过并购切入光模块制造，此次追加投入显示其希望扩大高速光模块供给能力，也反映产业资本对AI光互连产能的持续押注。",
       "source": "集微网",
       "url": "https://www.laoyaoba.com/n/1113121",
       "heat": 12,
@@ -53,9 +65,9 @@
       "region": "其他"
     },
     {
-      "rank": 5,
-      "title": "德科立拟发12亿可转债加码DCI与OCS",
-      "summary": "德科立公告拟发行12亿元可转债，投向DCI、高速光模块与OCS（光电路交换）等方向。OCS被视为AI数据中心降低交换功耗与延迟的新路线，德科立同时布局DCI与高速模块，体现国内厂商在相干与光交换两条技术路线上的同步投入。",
+      "rank": 6,
+      "title": "德科立拟发12亿元可转债加码DCI与OCS",
+      "summary": "德科立公告拟发行12亿元可转债，投向DCI、高速光模块与OCS（光路交换）等方向。公司同时表示1.6T光模块正按客户要求进行设计与验证。此举反映国内光通信厂商正围绕AI数据中心的长距互连与光交换新架构扩充产能与技术储备。",
       "source": "搜狐网",
       "url": "https://m.sohu.com/a/1117741480_128242?scm",
       "heat": 11,
@@ -65,9 +77,9 @@
       "region": "其他"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "JX金属称InP基板供应稳定且壁垒高",
-      "summary": "日本Nikkei xTECH报道，JX金属对InP（磷化铟）基板的稳定供应与可靠性表示有信心，强调技术与知识产权壁垒较高。InP基板是高速光模块激光器与硅光外置光源的核心材料，其供给稳定性直接关系到800G/1.6T及CPO路线的产能爬坡节奏。",
+      "summary": "日经xTECH报道，JX金属对InP（磷化铟）基板的稳定供应与可靠性表示有信心，并强调技术与知识产权壁垒较高。InP基板是高速光模块激光器与探测器芯片的核心衬底，其供给能力直接关系到800G/1.6T光模块及硅光方案的产能与交期。",
       "source": "Nikkei xTECH",
       "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02127/00212/",
       "heat": 11,
@@ -77,9 +89,9 @@
       "region": "日"
     },
     {
-      "rank": 7,
-      "title": "意法半导体完成收购PICadvanced强化硅光",
-      "summary": "Nasdaq消息，STMicroelectronics完成对PICadvanced的收购，以扩展硅光（Silicon Photonics）能力。PICadvanced专注硅光集成与光引擎，此次并购使意法半导体从CMOS工艺平台延伸至光互连器件，反映传统半导体大厂正通过并购切入AI光互连供应链。",
+      "rank": 8,
+      "title": "意法半导体完成收购PICadvanced",
+      "summary": "STMicroelectronics宣布完成对葡萄牙硅光企业PICadvanced的收购，以扩展硅光（Silicon Photonics）能力。PICadvanced专注硅光集成与光收发芯片，此次并购显示传统半导体大厂正通过收购切入光互连赛道，可能加剧硅光芯片与光引擎环节的竞争格局。",
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/articles/stmicroelectronics-nv-completes-acquisition-picadvanced-expand-silicon-photonics",
       "heat": 9,
@@ -89,9 +101,9 @@
       "region": "其他"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "Yole发布OFC 2027 AI光学市场简报",
-      "summary": "Yole Group发布面向OFC 2027的AI光学市场简报，主题为“Module to Wafer”，梳理从光模块到晶圆级集成的产业演进。该简报聚焦AI驱动的光互连需求，为硅光、CPO与光引擎的规模化路径提供市场数据参考，是产业链判断技术拐点的重要依据。",
+      "summary": "Yole Group发布面向OFC 2027的AI光学市场简报，主题为“Module to Wafer”，从光模块到晶圆层面梳理AI光互连的产业与市场趋势。该简报为判断硅光、CPO与高速光模块的技术演进和市场规模提供第三方研究视角。",
       "source": "Yole Group",
       "url": "https://www.yolegroup.com/event/trade-shows-conferences/module-to-wafer-yole-groups-ofc-2027-market-briefing-on-ai-optics/",
       "heat": 9,
@@ -101,27 +113,15 @@
       "region": "其他"
     },
     {
-      "rank": 9,
-      "title": "剑桥科技15.2亿收购苏州鼎芯对赌延至2028",
-      "summary": "证券之星报道，剑桥科技15.2亿元收购苏州鼎芯的方案生变，业绩对赌期限延长至2028年，标的为其贡献约七成营收。该交易涉及CPO相关光器件布局，对赌延期反映标的业绩兑现存在不确定性，也折射CPO产业链并购整合中的估值与风险博弈。",
+      "rank": 10,
+      "title": "剑桥科技15.2亿收购苏州鼎芯方案生变",
+      "summary": "剑桥科技对苏州鼎芯的15.2亿元收购方案出现调整，业绩对赌期限延至2028年，标的为公司贡献约七成营收。该交易涉及CPO与光器件布局，方案变化将影响公司在光互连领域的整合节奏与产能扩张预期。",
       "source": "证券之星",
       "url": "https://hk.stockstar.com/IG2026122100034723.shtml",
       "heat": 9,
       "mediaCount": 1,
       "lang": "zh",
       "pub": 1797865065000,
-      "region": "其他"
-    },
-    {
-      "rank": 10,
-      "title": "光连接技术如何支撑大规模AI网络扩展",
-      "summary": "千家网分析光连接技术在大规模AI网络扩展中的作用，涵盖高速光模块、光交换与新型互连架构对带宽密度和功耗的改善。文章指出，随着GPU集群规模扩大，光互连正从机架间走向机架内与芯片间，为CPO与硅光路线提供应用场景支撑。",
-      "source": "千家网",
-      "url": "https://www.qianjia.com/html/2026-12/21_429073.html",
-      "heat": 8,
-      "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1797848470000,
       "region": "其他"
     }
   ]

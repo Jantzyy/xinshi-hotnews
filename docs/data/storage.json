@@ -2,12 +2,12 @@
   "board": "storage",
   "name": "存储芯片",
   "desc": "DRAM、NAND、HBM 与新型存储",
-  "updatedAt": "2026-12-22T00:38:09.905Z",
+  "updatedAt": "2026-12-22T00:52:48.504Z",
   "items": [
     {
       "rank": 1,
-      "title": "三星HBM营收份额达35%，押注HBM4E",
-      "summary": "韩媒报道，三星电子在HBM市场营收份额已达35%，并计划以HBM4E为下一代主力产品扩大领先优势。此前三星在HBM3E阶段落后于SK海力士，此次份额回升反映其HBM4量产与客户认证进展顺利，将直接影响2027年HBM竞争格局与AI服务器供给。",
+      "title": "三星HBM营收份额达35%，瞄准HBM4E",
+      "summary": "韩媒报道，三星电子在HBM市场拿下约35%的营收份额，并计划以HBM4E为下一阶段主力产品扩大领先优势。这显示HBM竞争正从HBM3E向HBM4/HBM4E代际切换，三星与SK海力士的份额争夺将直接影响AI加速器供应链的存储供给格局。",
       "source": "재경일보",
       "url": "https://news.jkn.co.kr/editions/english/post/1185051",
       "heat": 33,
@@ -19,10 +19,10 @@
     {
       "rank": 2,
       "title": "台积电拟切入存储代工，布局3D堆叠",
-      "summary": "台积电被曝正探索存储芯片代工新模式，通过3D堆叠与SoIC先进封装提升存储带宽，并研究无电容DRAM设计。若模式落地，存储制造将由IDM主导转向代工分工，对DRAM与HBM的产能组织、成本结构及与逻辑芯片的异构集成路径产生实质影响。",
+      "summary": "台积电被曝正探索存储芯片代工新模式，通过3D堆叠与无电容设计提升带宽，并整合SoIC等先进封装技术。若模式落地，逻辑代工厂将首次实质介入DRAM/HBM制造环节，可能改变存储与逻辑芯片的分工边界，对现有IDM格局形成新变量。",
       "source": "搜狐网",
       "url": "https://m.sohu.com/a/1117914111_122132398?scm",
-      "heat": 32,
+      "heat": 29,
       "mediaCount": 2,
       "lang": "zh",
       "pub": 1797857479000,
@@ -30,8 +30,8 @@
     },
     {
       "rank": 3,
-      "title": "美方或以9000亿美元逆差施压韩企在美建DRAM厂",
-      "summary": "Digitimes报道，特朗普政府可能以约9000亿美元贸易逆差为由，推动三星与SK海力士在美国本土建设DRAM晶圆厂。此举若成真，将改变全球DRAM产能地理分布，抬升资本开支并影响HBM配套产能布局，是存储供给端的重要政策变量。",
+      "title": "美方或以贸易逆差施压三星海力士在美建DRAM厂",
+      "summary": "Digitimes报道，特朗普政府可能以约900亿美元贸易逆差为筹码，推动三星与SK海力士在美国本土建设DRAM晶圆厂。此举若成真，将重塑全球DRAM产能地理分布，并影响两家韩企的资本开支节奏与HBM产能分配。",
       "source": "Digitimes",
       "url": "https://www.digitimes.com/news/a20261221PD226/samsung-sk-hynix-dram-trade-deficit-production.html",
       "heat": 27,
@@ -42,20 +42,8 @@
     },
     {
       "rank": 4,
-      "title": "IEEE：中国存储厂商2027年将走向全球",
-      "summary": "IEEE Spectrum分析指出，中国存储芯片厂商预计在2027年前后具备参与全球市场竞争的能力，覆盖DRAM与NAND。报道关注长鑫、长江存储等企业在产能扩张与技术节点上的进展，认为其将改变全球存储供给格局，但先进制程与设备获取仍是主要制约。",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/chinese-memory-industry",
-      "heat": 19,
-      "mediaCount": 1,
-      "lang": "en",
-      "pub": 1797865225000,
-      "region": "其他"
-    },
-    {
-      "rank": 5,
-      "title": "TrendForce：HDD交期达52周，2028年供给不足",
-      "summary": "TrendForce周报显示，HDD交付周期已拉长至52周，2028年供给预计仍将短缺。硬盘供给紧张推动数据中心加速转向SSD与高容量NAND，间接拉动企业级存储需求，对NAND价格与存储厂商产品结构形成支撑。",
+      "title": "HDD交期长达52周，2028年供给仍短缺",
+      "summary": "TrendForce周报指出，HDD交付周期已拉长至52周，2028年供给仍将不足。机械硬盘持续缺货正把大容量存储需求推向NAND与企业级SSD，利好闪存厂商的出货与定价，也解释了近期存储涨价从DRAM向NAND扩散的逻辑。",
       "source": "TrendForce",
       "url": "https://insights.trendforce.com/p/weekly-radar-015",
       "heat": 16,
@@ -65,9 +53,9 @@
       "region": "其他"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "美参议院支持MATCH法案，限制对华HBM设备",
-      "summary": "TrendForce报道，美国参议院支持MATCH法案，拟限制TC键合机与混合键合设备对华出口，中国HBM推进面临新障碍。键合设备是HBM堆叠的核心环节，出口管制将延缓国产HBM量产节奏，同时强化海外厂商在高端HBM的设备与工艺壁垒。",
+      "summary": "TrendForce报道，美国参议院支持MATCH法案，拟限制TC键合机与混合键合设备对华出口，中国HBM推进面临新障碍。混合键合是HBM4及更高堆叠层数的关键工艺，设备管制将直接拖慢国产HBM的量产节奏与技术迭代。",
       "source": "TrendForce",
       "url": "https://www.trendforce.com/news/2026/12/21/news-chinas-hbm-push-faces-new-hurdles-as-u-s-senate-backs-match-act-targeting-tc-and-hybrid-bonders/",
       "heat": 16,
@@ -77,21 +65,21 @@
       "region": "其他"
     },
     {
-      "rank": 7,
-      "title": "Counterpoint：2027年三星HBM份额将达40%反超",
-      "summary": "Counterpoint预测，2027年三星HBM出货份额将达40%，反超SK海力士重回第一。该预测基于三星HBM4认证进展与产能扩张节奏，若兑现将改变HBM双寡头格局，并影响AI加速器的存储供应议价与采购策略。",
-      "source": "电子工程专辑EE Times China",
-      "url": "https://www.eet-china.com/news/202612213721.html",
-      "heat": 15,
+      "rank": 6,
+      "title": "三星在美HBM布局未延伸至DRAM晶圆厂",
+      "summary": "Digitimes报道，三星在美国的HBM推进计划并未包含本土DRAM晶圆厂建设，与外界预期的“HBM+DRAM”一体化投资存在落差。这表明其美国布局更侧重封装与HBM后端环节，先进DRAM前道产能仍留在韩国，产能转移节奏慢于政策期待。",
+      "source": "Digitimes",
+      "url": "https://www.digitimes.com/news/a20261221VL221/samsung-usa-investment-dram-hbm-fab.html",
+      "heat": 16,
       "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1797843007000,
-      "region": "其他"
+      "lang": "mix",
+      "pub": 1797844527000,
+      "region": "台"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Omdia预测明年DRAM售价上涨40%",
-      "summary": "Omdia最新预测称，明年DRAM售价将上涨约40%，反映AI服务器与HBM挤占标准DRAM产能带来的供给紧张。价格大幅上行将改善存储厂商盈利，同时推高终端设备与数据中心的内存成本，是存储周期的重要信号。",
+      "summary": "Omdia最新预测称，明年DRAM售价将上涨约40%，涨幅显著高于此前预期。AI服务器与HBM挤占标准DRAM产能是主因，涨价将传导至PC、手机与服务器整机成本，并强化存储厂商的盈利修复预期。",
       "source": "电子工程专辑EE Times China",
       "url": "https://www.eet-china.com/mp/a548100.html",
       "heat": 15,
@@ -101,9 +89,9 @@
       "region": "其他"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "铠侠拟1.86亿美元收购东芝菲律宾SSD组装业务",
-      "summary": "报道称铠侠计划以约1.86亿美元收购东芝旗下菲律宾企业级SSD组装业务。此举有助于铠侠强化企业级SSD的制造与交付能力，配合AI数据中心对高容量存储的需求增长，是NAND产业链垂直整合的又一动作。",
+      "summary": "铠侠计划以约1.86亿美元收购东芝旗下菲律宾企业级SSD组装业务。此举有助于铠侠强化企业级SSD的后端制造与交付能力，在NAND供给紧张、企业级需求旺盛的背景下提升其在数据中心存储市场的份额。",
       "source": "Tom's Hardware",
       "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-to-buy-the-toshiba-business-that-assembles-its-data-center-ssds-as-ai-demand-grows-toshiba-keeps-hard-drives-and-aims-to-nearly-double-production-capacity",
       "heat": 14,
@@ -113,9 +101,9 @@
       "region": "其他"
     },
     {
-      "rank": 10,
-      "title": "君正DRAM已覆盖20nm至16nm并规模出货",
-      "summary": "国产存储取得新进展，君正股份DRAM产品已覆盖20nm、18nm、16nm节点并实现规模出货。这显示国内在利基DRAM领域的制程推进与量产能力提升，对国产存储替代与供应链自主具有参考意义。",
+      "rank": 9,
+      "title": "君正DRAM覆盖20nm至16nm并规模出货",
+      "summary": "国产存储取得进展，君正股份DRAM产品已覆盖20nm、18nm、16nm制程并实现规模出货。这标志着国内利基DRAM在成熟制程上的量产能力进一步成熟，对消费电子、工控等对成本敏感的应用形成国产替代支撑。",
       "source": "驱动之家",
       "url": "https://news.mydrivers.com/1/1175/1175068.htm",
       "heat": 13,
@@ -123,6 +111,18 @@
       "lang": "zh",
       "pub": 1797896640000,
       "region": "其他"
+    },
+    {
+      "rank": 10,
+      "title": "三星有望重夺DRAM营收第一，长鑫追赶",
+      "summary": "Digitimes报道，三星有望重新夺回全球DRAM年度营收冠军，同时中国长鑫存储（CXMT）份额持续提升。在DRAM价格上行周期中，头部厂商营收排名出现变化，而国产厂商的产能扩张正成为影响全球供给格局的重要变量。",
+      "source": "digitimes",
+      "url": "https://www.digitimes.com/news/a20261221VL210/samsung-dram-cxmt-revenue-sk-hynix.html",
+      "heat": 13,
+      "mediaCount": 1,
+      "lang": "en",
+      "pub": 1797821640000,
+      "region": "台"
     }
   ]
 }
