@@ -2,12 +2,24 @@
   "board": "storage",
   "name": "存储芯片",
   "desc": "DRAM、NAND、HBM 与新型存储",
-  "updatedAt": "2026-12-23T06:20:08.850Z",
+  "updatedAt": "2026-12-23T06:37:47.232Z",
   "items": [
     {
       "rank": 1,
-      "title": "长鑫存储将DRAM盈利投入供应链建设",
-      "summary": "Digitimes报道，长鑫存储（CXMT）正把DRAM涨价带来的利润投入芯片供应链建设，目标是让产能与配套能力延续到本轮景气周期之后。此举意味着国产DRAM厂商从单纯扩产转向供应链自主与长期产能布局，对DRAM供给格局和国产替代节奏具有实质影响。",
+      "title": "DRAM现货承压：DDR5 2Gx8自12月初跌16%",
+      "summary": "TrendForce指出，DRAM现货市场卖压持续加大，DDR5 2Gx8颗粒价格自12月初以来累计下滑约16%，反映渠道库存消化与需求转弱。现货价格走弱与合约价上涨预期形成背离，是判断本轮存储周期拐点的重要信号，需关注后续原厂减产与合约谈判动向。",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december/",
+      "heat": 29,
+      "mediaCount": 1,
+      "lang": "en",
+      "pub": 1798006866000,
+      "region": "其他"
+    },
+    {
+      "rank": 2,
+      "title": "长鑫存储将DRAM红利投入供应链以穿越周期",
+      "summary": "Digitimes报道，长鑫存储（CXMT）正把本轮DRAM涨价带来的现金流投入设备、材料与封测等本土供应链建设，目标是提升长期自主可控能力，而非仅享受当前景气。此举意味着中国DRAM产能扩张与生态配套同步推进，将影响全球DRAM供给格局与价格周期。",
       "source": "Digitimes",
       "url": "https://www.digitimes.com/news/a20261223VL212/cxmt-dram-chip-supply-equipment.html",
       "heat": 27,
@@ -17,9 +29,9 @@
       "region": "台"
     },
     {
-      "rank": 2,
-      "title": "SK海力士传赴硅谷建AI芯片测试平台",
-      "summary": "SK海力士传出将在硅谷设立AI芯片测试平台，强化定制化HBM布局。该平台意在贴近北美AI客户，缩短HBM与定制存储的验证周期，反映HBM竞争正从产能转向与客户协同设计及测试能力，对HBM供给格局和定制化路线有参考意义。",
+      "rank": 3,
+      "title": "SK海力士传赴硅谷设AI芯片测试平台，强化定制HBM",
+      "summary": "DIGITIMES报道，SK海力士计划在美国硅谷设立AI芯片测试平台，贴近NVIDIA等客户开展HBM与定制化存储的联合验证。此举意在缩短定制HBM开发周期、锁定AI客户订单，反映HBM竞争正从产能比拼转向与客户协同设计，对HBM供应格局有实质影响。",
       "source": "DIGITIMES",
       "url": "https://gb-www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID",
       "heat": 25,
@@ -29,9 +41,9 @@
       "region": "台"
     },
     {
-      "rank": 3,
-      "title": "SK海力士放弃450亿美元美国NAND建厂计划",
-      "summary": "EE Times Asia报道，SK海力士因市场与贸易不确定性，放弃原定450亿美元的美国NAND晶圆厂计划。该决定反映NAND供需与政策风险下厂商资本开支趋于谨慎，将影响美国本土NAND产能布局及全球NAND供给节奏。",
+      "rank": 4,
+      "title": "SK海力士放弃450亿美元美国NAND新厂计划",
+      "summary": "EE Times Asia报道，SK海力士因NAND市场供需与贸易政策不确定性，放弃原定约450亿美元的美国NAND晶圆厂投资计划。该决定凸显NAND资本开支趋于谨慎，也反映美国建厂成本与政策风险对存储厂商扩产决策的制约，将影响中长期NAND供给增量。",
       "source": "EE Times Asia",
       "url": "https://www.eetasia.com/sk-hynix-drops-45b-us-nand-fab-plan-amid-market-and-trade-uncertainty/",
       "heat": 23,
@@ -41,9 +53,9 @@
       "region": "其他"
     },
     {
-      "rank": 4,
-      "title": "花旗：NAND供需紧俏延续至2027年",
-      "summary": "科技新报报道，花旗认为NAND Flash供需紧俏将延续至2027年，并看涨全年价格约25%。该判断指向NAND供给收缩与AI存储需求叠加下的价格上行周期，对NAND厂商盈利预期与产业链备货策略具有参考价值。",
+      "rank": 5,
+      "title": "花旗：NAND供需紧俏延续至2027年，全年涨价25%",
+      "summary": "科技新报报道，花旗看好NAND Flash供需紧俏格局延续至2027年，预估全年价格涨幅约25%。在AI服务器与企业级SSD需求带动下，NAND原厂减产与库存去化共同支撑价格，若预测成立将改善铠侠、三星、SK海力士等厂商的盈利弹性。",
       "source": "科技新报",
       "url": "https://finance.technews.tw/2026/12/23/tight-nand-flash-supply-and-demand-to-persist-through-2027/",
       "heat": 18,
@@ -53,9 +65,9 @@
       "region": "其他"
     },
     {
-      "rank": 5,
-      "title": "铠侠CEO称正商谈2030年供货",
-      "summary": "铠侠CEO表示正与客户商谈2030年供货安排，并不排除放缓NAND投资节奏。此举显示NAND厂商在需求能见度拉长与资本开支纪律之间寻求平衡，若投资放缓落地，将进一步支撑中长期NAND供需偏紧格局。",
+      "rank": 6,
+      "title": "铠侠CEO：洽谈2030年供货，或放缓NAND投资",
+      "summary": "搜狐网报道，铠侠CEO表示正与客户商谈延伸至2030年的长期供货安排，同时不排除放缓NAND投资节奏。长协锁定需求叠加克制扩产，有助于稳定NAND价格与供需，但也意味着行业新增产能有限，需关注其对2027年后供给弹性的影响。",
       "source": "搜狐网",
       "url": "https://m.sohu.com/a/1118612523_115831?scm",
       "heat": 18,
@@ -65,9 +77,9 @@
       "region": "其他"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "江波龙发布可插拔低功耗内存LPDIMM",
-      "summary": "江波龙发布可插拔低功耗内存LPDIMM，官方称性能提升20%、功耗降低约60%。该产品面向服务器与边缘设备的内存扩展场景，以可插拔形态兼顾低功耗与维护性，为新型内存模组路线提供了国产厂商的产品进展。",
+      "summary": "cnBeta报道，江波龙发布可插拔低功耗内存模组LPDIMM，官方称性能提升约20%、功耗降低约60%。该产品面向服务器与边缘计算场景，以可插拔形态兼顾低功耗与维护便利，是模组厂在新型内存形态上的产品探索，对低功耗内存路线具有参考意义。",
       "source": "cnBeta.COM",
       "url": "https://m.cnbeta.com.tw/wap/view/1592124.htm",
       "heat": 18,
@@ -77,9 +89,9 @@
       "region": "其他"
     },
     {
-      "rank": 7,
-      "title": "铠侠与英伟达完成PB级内存实证",
-      "summary": "Nikkei xTECH报道，铠侠与英伟达完成PB级内存实证，并涉及光电融合技术。该合作指向AI服务器对大容量、高带宽存储的需求，验证NAND与光互连在超大规模内存池中的应用潜力，对新型存储技术路线具有参考意义。",
+      "rank": 8,
+      "title": "铠侠携手NVIDIA完成PB级内存验证，涉光电融合",
+      "summary": "Nikkei xTECH报道，铠侠与NVIDIA完成PB级内存系统实证，并涉及光电融合技术。该验证面向AI数据中心的大容量存储与高速互联需求，若落地将推动NAND在AI基础设施中的角色升级，也显示存储厂商正与GPU生态深度绑定。",
       "source": "Nikkei xTECH",
       "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12206/",
       "heat": 18,
@@ -89,21 +101,9 @@
       "region": "日"
     },
     {
-      "rank": 8,
-      "title": "10月DRAM价格再创新高 四季度涨势延续",
-      "summary": "财联社报道，10月DRAM价格再创新高，机构预计四季度涨价态势延续。价格上行反映AI服务器与HBM挤占产能下的DRAM供给紧张，对存储厂商营收与毛利率形成支撑，也加剧下游整机与模组厂的备货压力。",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2525143",
-      "heat": 18,
-      "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1797967154000,
-      "region": "其他"
-    },
-    {
       "rank": 9,
-      "title": "长鑫科技首展LPDDR6并官宣G5平台量产",
-      "summary": "财联社报道，长鑫科技首次展出LPDDR6，并官宣G5平台量产，新品与“豆包手机”一同亮相。这标志国产DRAM在移动端新一代低功耗内存标准上取得进展，对LPDDR6导入节奏与国产存储产品竞争力具有实质意义。",
+      "title": "长鑫科技首展LPDDR6，官宣G5平台量产",
+      "summary": "财联社报道，长鑫科技首次展出LPDDR6产品，并宣布G5平台实现量产，新品与“豆包手机”同台亮相。LPDDR6代表移动内存下一代标准，量产进展显示国产DRAM在先进制程与产品代际上加速追赶，对移动端内存供给格局具有实质意义。",
       "source": "财联社",
       "url": "https://www.cls.cn/detail/2488249",
       "heat": 17,
@@ -114,15 +114,15 @@
     },
     {
       "rank": 10,
-      "title": "美国将HBM键合设备纳入对华出口管制",
-      "summary": "THE ELEC报道，美国将HBM键合设备纳入对华出口管制范围。键合是HBM堆叠封装的关键环节，此举将限制中国厂商获取先进HBM封装设备，影响HBM产能建设与技术追赶路径，也加剧全球HBM供应链的政策不确定性。",
-      "source": "THE ELEC, Korea Electronics Industry Med",
-      "url": "https://www.thelec.net/news/articleView.html?idxno",
-      "heat": 13,
+      "title": "三星HBM4E产能大跃进：传投20万亿韩元扩产",
+      "summary": "DIGITIMES报道，三星计划投入约20万亿韩元扩产HBM4E，月产能目标上看16万片。若计划落实，将显著提升三星在下一代HBM的供给能力，缩小与SK海力士的差距，并可能改变2027年前后HBM供需与议价格局，值得持续跟踪。",
+      "source": "DIGITIMES",
+      "url": "https://gb-www.digitimes.com.tw/tech/dt/n/shwnws.asp?id",
+      "heat": 16,
       "mediaCount": 1,
-      "lang": "en",
-      "pub": 1797927967000,
-      "region": "其他"
+      "lang": "zh",
+      "pub": 1797951600000,
+      "region": "台"
     }
   ]
 }
