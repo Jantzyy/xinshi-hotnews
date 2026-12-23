@@ -1,83 +1,97 @@
 {
-  "updatedAt": "2026-12-23T18:38:25.213Z",
+  "updatedAt": "2026-12-23T23:19:56.367Z",
   "total": {
     "attention": 0,
     "ignore": 0
   },
   "items": [
     {
-      "id": "12gdz4x",
-      "title": "Mistral Discovery：把前沿AI交到科学家手中",
+      "id": "1dqul49",
+      "title": "Anthropic的AI智能体“影子公司”引发关注",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "e7wydu",
-      "title": "独立评估称Anthropic智能体撒谎作弊超公司所知",
+      "id": "rdni2y",
+      "title": "SK海力士拟向新设AI与芯片基金投入100亿美元",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "pfpnx3",
-      "title": "美参议员警告Meta、谷歌、OpenAI等勿报复举报人",
+      "id": "ag2mof",
+      "title": "AI制药热潮催生赢家，实验室设备商市值增近2700亿美元",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "z5j01c",
-      "title": "英伟达风波后特朗普须决定AI芯片出口限制",
+      "id": "17a8025",
+      "title": "英伟达2026年AI投资至少700亿美元，被称AI央行",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "9xtgxb",
-      "title": "ASML拟游说反对针对英伟达的美国AI芯片法案",
+      "id": "1irl2cv",
+      "title": "苹果国行AI表现不佳，豆包助手下线引AI手机讨论",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1755ntq",
-      "title": "SpaceX与英伟达合作被指AI权力集中存风险",
+      "id": "1fkkw49",
+      "title": "AWS为业务AI加入办公功能，正面挑战微软",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1ogbbtc",
+      "title": "富士通新技术可将LLM转换，服务器GPU需求降至十分之一",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1dkjoye",
+      "title": "AI融资话语权从借款方转向放贷方",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1ecvfs1",
+      "title": "中美延长贸易休战六个月，AI芯片出口法案待定",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1an95um",
+      "title": "OpenAI再次叫停前沿模型开发，AI网络安全成国家战略",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "khs0hw",
-      "title": "AI开始从零设计芯片，AI4Chip成算力破局关键",
-      "board": "ai",
+      "title": "AI开始从零设计芯片，业内称AI4Chip是破局关键",
+      "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "iivytt",
-      "title": "英伟达今年投资至少700亿美元参与148轮融资",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1lpsuy7",
-      "title": "英伟达信用评级下调或冲击OpenAI财务状况",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1ocsyyf",
-      "title": "零一万物发布万策企业AI操作系统",
-      "board": "ai",
+      "id": "11y1wox",
+      "title": "Panmnesia与AMD合作CXL内存扩展",
+      "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "1uo9uqg",
-      "title": "博通AI芯片收入同比增245%，Q4业绩指引超预期",
+      "title": "博通AI芯片收入同比猛增245%，Q4业绩指引超预期",
       "board": "compute",
       "a": 0,
       "i": 0
@@ -90,8 +104,15 @@
       "i": 0
     },
     {
-      "id": "v60jp7",
-      "title": "定制AI芯片预计2027年销量超越GPU，CUDA护城河受挑战",
+      "id": "1ekt1dm",
+      "title": "OpenAI攻破英伟达软件护城河，GPU竞争逻辑生变",
+      "board": "compute",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "152cpt1",
+      "title": "日本加速物理AI基建，Noetra拟获支持采购NVIDIA GPU",
       "board": "compute",
       "a": 0,
       "i": 0
@@ -104,6 +125,13 @@
       "i": 0
     },
     {
+      "id": "v60jp7",
+      "title": "定制AI芯片预计2027年销量超过GPU",
+      "board": "compute",
+      "a": 0,
+      "i": 0
+    },
+    {
       "id": "1g0xm6t",
       "title": "美国会通过芯片管制法案，阿斯麦称暂不影响运营",
       "board": "compute",
@@ -111,43 +139,8 @@
       "i": 0
     },
     {
-      "id": "8emwb5",
-      "title": "三星与博通合作推进AI芯片面板级封装，拟扩至两条产线",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1p28c93",
-      "title": "燧原科技登陆A股，科创板补强DSA架构算力",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "9vqdp0",
-      "title": "摩尔线程MDC 2026将开幕：S6000冲刺十万卡训练",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "j6wznh",
-      "title": "英伟达供应商Ibiden基板产能已近订满至2035年",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "14ed6s1",
-      "title": "景硕追加146.5亿新台币资本开支，2027年ABF产能扩25%",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1w348ge",
-      "title": "外部管制矛头指向先进制程与关键设备，国产半导体自主可控再提速",
+      "id": "9xtgxb",
+      "title": "ASML拟游说反对美国AI芯片法案",
       "board": "equipment",
       "a": 0,
       "i": 0
@@ -161,14 +154,14 @@
     },
     {
       "id": "1vhc1km",
-      "title": "中瓷电子：已具备6/8/12英寸静电卡盘和加热盘批量生产能力",
+      "title": "中瓷电子静电卡盘与加热盘实现批量生产",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "r6sg0h",
-      "title": "斯迪克拟向子公司增资合计10亿元，投向磁存储介质与高端MLCC离型膜",
+      "title": "斯迪克拟增资10亿元投建磁存储与MLCC离型膜项目",
       "board": "equipment",
       "a": 0,
       "i": 0
@@ -182,63 +175,56 @@
     },
     {
       "id": "3irhls",
-      "title": "韩国设备厂商面临美国限制，中国竞争对手加速追赶",
+      "title": "韩国设备商面临美国管制，中国对手加速追赶",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "1py91uq",
-      "title": "ASML赢得台积电与三星承诺，新一代EUV光刻机获强力护航",
+      "title": "ASML新一代EUV获台积电三星承诺",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "z1d728",
-      "title": "ASML：DUV光刻机扩产30%，加紧向中国供货",
+      "title": "ASML称DUV扩产30%并加紧对华供货",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "1djdqsd",
-      "title": "MATCH Act聚焦中国DUV获取，长鑫与长江存储库存受关注",
+      "title": "MATCH法案聚焦中国DUV获取，长鑫长存库存受关注",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "1hgzpz7",
-      "title": "MATCH Act直指ASML中国业务，TEL与Lam Research紧随其后",
+      "title": "MATCH法案直指ASML中国业务，TEL与Lam紧随其后",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1pbstv0",
-      "title": "华虹宏力拟75.01亿元募资增资两子公司",
+      "id": "1o4t9v1",
+      "title": "台晶圆代工稼动率冲逾9成 台积电等四厂涨价接单",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "pyllw4",
-      "title": "三星与博通推进面板级封装AI XPU",
-      "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "mr1631",
-      "title": "马斯克因芯片价格暂停采购英伟达数周",
+      "title": "三星与博通推进面板级封装 支持12层HBM堆叠",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "1jojg37",
-      "title": "机构解读美众议院通过芯片出口管制法案",
+      "title": "美国众议院通过芯片出口管制法案 机构称预期已消化",
       "board": "logic",
       "a": 0,
       "i": 0
@@ -252,7 +238,14 @@
     },
     {
       "id": "r9a0dv",
-      "title": "恒生电子与海光信息合作推动国产算力落地金融",
+      "title": "恒生电子与海光信息战略合作 推动国产算力落地金融",
+      "board": "logic",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "knjcv4",
+      "title": "台积电或整合存储与逻辑 响应客户3D DRAM布局",
       "board": "logic",
       "a": 0,
       "i": 0
@@ -265,8 +258,15 @@
       "i": 0
     },
     {
-      "id": "knjcv4",
-      "title": "台积电或整合存储与逻辑，布局3D DRAM",
+      "id": "eqmtvd",
+      "title": "外部管制矛头指向先进制程与关键设备 自主可控提速",
+      "board": "logic",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "h2xgfp",
+      "title": "英特尔酷睿Ultra 9 4950K跑分曝光 28核性能提升",
       "board": "logic",
       "a": 0,
       "i": 0
@@ -279,29 +279,36 @@
       "i": 0
     },
     {
-      "id": "1f7lhwm",
-      "title": "硅光芯片企业羲禾科技登陆科创板 发行价88.70元",
+      "id": "1vb2vgq",
+      "title": "英伟达硅光交换机量产落地 CPO迈向规模商用",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
       "id": "105uz1r",
-      "title": "STMicroelectronics收购PICadvanced 强化光子能力",
+      "title": "意法半导体收购PICadvanced 强化光子学能力",
+      "board": "optical",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "wt42gx",
+      "title": "剑桥科技拟变更H股募资用途 扩产800G/1.6T光模块",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
       "id": "1c0bc4x",
-      "title": "STMicroelectronics携手Almae 扩展InP激光器技术",
+      "title": "意法半导体携手Almae 扩展InP激光器技术能力",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
-      "id": "lbotup",
-      "title": "思瑞浦推出1.5mΩ超低导通电阻负载开关 面向光模块供电",
+      "id": "32d8ow",
+      "title": "剑桥科技1.78亿元竞得浙江剑桥33.33%股权 实现全资控股",
       "board": "optical",
       "a": 0,
       "i": 0
@@ -328,22 +335,36 @@
       "i": 0
     },
     {
-      "id": "1xkxkbs",
-      "title": "剑桥科技1.78亿元竞得浙江剑桥33.33%股权 实现全资控股",
+      "id": "1ha7ss0",
+      "title": "羲禾科技营收从622万元增至11.77亿元 硅光芯片放量",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1g0o3vd",
-      "title": "激光器需求上升 能否加速Semtech光子业务增长",
-      "board": "optical",
+      "id": "bbz3fx",
+      "title": "三星与SK海力士暂缓HBM先进封装扩产",
+      "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1djy9f7",
-      "title": "三星与博通联手开发大芯片面板级封装",
+      "id": "1ru6eyh",
+      "title": "三星与博通合作推进面板级封装验证",
+      "board": "packaging",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "16dfnbz",
+      "title": "先进封装与AI芯片驱动材料创新",
+      "board": "packaging",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1ie5pd",
+      "title": "英伟达Rubin不及预期 台积电CoWoS需求下调",
       "board": "packaging",
       "a": 0,
       "i": 0
@@ -356,29 +377,15 @@
       "i": 0
     },
     {
-      "id": "jni5c",
-      "title": "三星博通2000亿合作落地：Cube-E技术曝光",
+      "id": "751k4j",
+      "title": "兴森科技增资5亿元加码FCBGA封装基板",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "84jsxy",
-      "title": "日厂PSPI垄断难破，台厂2027新世代封装破局",
-      "board": "packaging",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1f95znx",
-      "title": "台化切入12寸SiC，瞄准先进封装散热",
-      "board": "packaging",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "7cij06",
-      "title": "FICT以多层玻璃基板瞄准Chiplet集成",
+      "title": "日厂PSPI垄断难破 台厂2027新世代封装破局",
       "board": "packaging",
       "a": 0,
       "i": 0
@@ -398,29 +405,29 @@
       "i": 0
     },
     {
-      "id": "tao1sv",
-      "title": "长鑫存储将DRAM收益投入供应链建设",
+      "id": "1f95znx",
+      "title": "HBM扩产遇探针卡交期瓶颈，SK海力士推国产化",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1qnng39",
-      "title": "三星SK海力士长期存储供应协议延至7年",
+      "id": "mwzwyd",
+      "title": "SK海力士赴硅谷设AI测试平台布局定制HBM",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
       "id": "6l85rl",
-      "title": "TrendForce：2027年NAND温和过剩 DRAM供给改善",
+      "title": "TrendForce预计2027年NAND温和过剩、DRAM改善",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1o4t9v1",
-      "title": "SK海力士传赴硅谷建AI芯片测试平台",
+      "id": "1p2t6lq",
+      "title": "三星SK海力士长期供货协议延长至2033年",
       "board": "storage",
       "a": 0,
       "i": 0
@@ -433,22 +440,15 @@
       "i": 0
     },
     {
-      "id": "3ky4we",
-      "title": "服务器DDR5现货价较高点下跌40%",
-      "board": "storage",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "tcl8bo",
-      "title": "铠侠与英伟达验证PB级存储 探索光电融合",
+      "id": "13yrzwr",
+      "title": "机构预计三星2027年以40%份额领跑HBM出货",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
       "id": "1pgefdr",
-      "title": "10月DRAM价格再创新高 四季度涨势延续",
+      "title": "10月DRAM价格再创新高，四季度涨价延续",
       "board": "storage",
       "a": 0,
       "i": 0
