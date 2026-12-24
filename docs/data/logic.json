@@ -2,12 +2,12 @@
   "board": "logic",
   "name": "逻辑芯片",
   "desc": "CPU、制程节点与晶圆代工",
-  "updatedAt": "2026-12-24T18:38:17.822Z",
+  "updatedAt": "2026-12-24T19:01:24.285Z",
   "items": [
     {
       "rank": 1,
-      "title": "台积电独吞四季度晶圆代工增长",
-      "summary": "韩媒The Elec报道，四季度全球晶圆代工市场增长几乎由台积电一家独享，其他代工厂份额与营收承压。这反映先进制程与AI芯片订单高度集中于台积电，代工格局进一步向头部倾斜，二线厂商在成熟制程与价格竞争中处境更被动。",
+      "title": "台积电独揽四季度晶圆代工增长",
+      "summary": "韩媒The Elec报道，四季度全球晶圆代工市场增长几乎由台积电一家独享，先进制程订单持续向台积电集中，其他代工厂增长相对有限。这反映出AI芯片需求下先进制程产能与客户结构进一步分化，代工环节议价权继续向头部集中。",
       "source": "The Elec",
       "url": "https://www.thelec.kr/news/articleView.html?idxno=67398",
       "heat": 29,
@@ -18,8 +18,8 @@
     },
     {
       "rank": 2,
-      "title": "博通首度认可三星电机半导体玻璃基板可靠性",
-      "summary": "The Elec报道，博通对三星电机半导体玻璃基板给出首个合格评价，认可其可靠性。玻璃基板被视为下一代先进封装关键材料，可改善大尺寸芯片的翘曲与互连密度，博通背书有助于三星电机切入AI芯片封装供应链。",
+      "title": "博通认证三星电机半导体玻璃基板可靠性",
+      "summary": "韩媒The Elec报道，博通对三星电机半导体玻璃基板给出首个合格评价，认可其可靠性。玻璃基板被视为下一代先进封装的关键材料，可提升大尺寸芯片的互连密度与平整度，此次认证意味着玻璃基板产业化验证向前推进。",
       "source": "The Elec",
       "url": "https://www.thelec.kr/news/articleView.html?idxno=67378",
       "heat": 22,
@@ -30,8 +30,20 @@
     },
     {
       "rank": 3,
-      "title": "台湾代工厂产能利用率破90%，台积电联电涨价",
-      "summary": "Digitimes报道，台湾晶圆代工厂整体产能利用率升至90%以上，台积电与联电同步上调报价。产能吃紧叠加涨价，说明AI与高性能计算需求持续拉动先进及成熟制程供给，代工环节议价能力回升，下游芯片成本压力将传导至终端。",
+      "title": "致远互联与海光信息合作布局国产AI算力底座",
+      "summary": "中国证券报报道，致远互联与海光信息达成战略合作，围绕组织AI场景共建国产算力底座。合作将海光CPU等算力产品与协同办公软件结合，推动国产芯片在政企AI应用中的落地，属于国产CPU生态拓展的实质性进展。",
+      "source": "中国证券报",
+      "url": "https://finance.eastmoney.com/a/202612243963576432.html",
+      "heat": 21,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1798114015000,
+      "region": "其他"
+    },
+    {
+      "rank": 4,
+      "title": "台湾晶圆代工产能利用率破90%，台积电联电涨价",
+      "summary": "Digitimes报道，台湾晶圆代工厂产能利用率已升至90%以上，台积电与联电同步上调报价。产能紧张叠加AI与消费电子补库存需求，成熟与先进制程供给趋紧，代工价格上行将传导至下游芯片成本，是供给端的重要变化信号。",
       "source": "Digitimes",
       "url": "https://www.digitimes.com/news/a20261224PD225/tsmc-expansion-capacity-umc-taiwan.html",
       "heat": 18,
@@ -41,9 +53,9 @@
       "region": "台"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "三星拟2027年建1.4nm试产线挑战台积电",
-      "summary": "Digitimes报道，三星计划于2027年建设1.4nm试产线，目标在先进制程节点上追赶台积电。此举意味着三星在2nm之后继续加码GAA路线，试图以更激进节点争夺AI芯片代工订单，先进制程竞赛将进入1.4nm阶段。",
+      "summary": "Digitimes报道，三星计划于2027年建设1.4nm制程试产线，意在缩小与台积电在先进制程上的差距。此举意味着2nm之后的节点竞赛提前展开，若试产顺利将影响全球先进制程代工格局与高端客户分配，但量产良率仍是关键变量。",
       "source": "Digitimes",
       "url": "https://www.digitimes.com/news/a20261224VL223/samsung-2027-1.4nm-tsmc-production.html",
       "heat": 18,
@@ -53,11 +65,23 @@
       "region": "台"
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "title": "三季度全球晶圆代工营收创新高",
+      "summary": "中华网报道，三季度全球晶圆代工市场营收创下历史新高，行业景气度随AI算力需求回升而水涨船高。先进制程与先进封装成为主要增长引擎，代工环节整体营收规模扩张，为后续产能投资与价格谈判提供支撑。",
+      "source": "中华网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWX3U1SUllWXVuanhJam1rZnlPZmJYRkJhQ3o0X1NwMzh3Nk4wRzJIS1lDdzMzM2V0aExIaXZVSXhoR0FacWY2QVdvZkFkN3hSaHFLTjN3bFdYd2FNSWk0WDg2Si1UcHU4XzBfMk9qbjA?oc=5",
+      "heat": 17,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1798099232000,
+      "region": "其他"
+    },
+    {
+      "rank": 7,
       "title": "晶圆代工2.0营收年增32%，台积电占43%",
-      "summary": "DIGITIMES报道，晶圆代工2.0市场营收年增32%，台积电囊括其中43%份额并独占高价值订单。该口径将代工与封测等环节合并统计，数据显示台积电在先进制程与先进封装上的主导地位进一步强化，行业集中度持续提升。",
+      "summary": "DIGITIMES报道，晶圆代工2.0口径下行业营收同比增长32%，其中台积电囊括43%份额并独占高价值订单。该口径将代工与封测等环节合并统计，显示台积电在先进制程与先进封装上的双重优势，行业集中度进一步提升。",
       "source": "DIGITIMES",
-      "url": "https://gb-www.digitimes.com.tw/tech/dt/n/shwnws.asp?id",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSUlGSGRETGQtdW1FZUN2YWkyczdQSGxlUXVLN09FQmdXa21HWUZhRXJsUHB5YlExdHBDQWwwNnl4SkJyRTBjakNIajdQYnF5VjFUSUdyVS1fazUyU0loa1RpRzlSMF9nQTZnR1JYSlI3UGxpQTZITm0yWFVUQXRFOTQtRkgtRkY0cS16eFc3SVZ3T0gxOWZnZ19wMA?oc=5",
       "heat": 17,
       "mediaCount": 1,
       "lang": "zh",
@@ -65,33 +89,21 @@
       "region": "台"
     },
     {
-      "rank": 6,
-      "title": "KEC拟在龟尾投5000亿韩元建晶圆代工厂",
-      "summary": "韩媒THE ELEC报道，KEC计划在龟尾投资5000亿韩元建设晶圆代工厂。该项目指向功率半导体等特色工艺代工产能扩张，反映韩国厂商在存储之外加码代工与特色制程，以承接车用与工业需求并分散业务结构。",
-      "source": "THE ELEC, Korea Electronics Industry Med",
+      "rank": 8,
+      "title": "KEC拟投5000亿韩元在龟尾建晶圆代工厂",
+      "summary": "韩媒THE ELEC报道，KEC计划投资5000亿韩元在龟尾建设晶圆代工厂，加码功率半导体等特色工艺代工产能。在成熟制程供给紧张、客户寻求多元供应的背景下，韩国本土代工扩产有助于缓解特定工艺产能瓶颈。",
+      "source": "THE ELEC",
       "url": "https://www.thelec.net/news/articleView.html?idxno",
-      "heat": 17,
+      "heat": 16,
       "mediaCount": 1,
       "lang": "en",
       "pub": 1798089429000,
       "region": "其他"
     },
     {
-      "rank": 7,
-      "title": "台积电产能利用率升至97%，先进制程排至2027年",
-      "summary": "报道称台积电产能利用率已升至97%，先进制程订单能见度排至2027年。高利用率与长订单周期表明AI加速器与高性能计算需求强劲，台积电扩产节奏成为全球算力供给的关键变量，也支撑其价格与资本开支策略。",
-      "source": "www.itsdw.cn",
-      "url": "https://www.itsdw.cn/news/64900.html",
-      "heat": 16,
-      "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1798125723000,
-      "region": "其他"
-    },
-    {
-      "rank": 8,
-      "title": "三星发布Exynos 2700，采用并排封装降低热阻",
-      "summary": "Digitimes报道，三星发布Exynos 2700，采用并排封装设计以降低热阻。该方案针对移动SoC高负载发热问题优化封装与散热路径，体现三星在先进封装与自研芯片上的协同，也为其代工与封装业务积累工艺经验。",
+      "rank": 9,
+      "title": "三星发布Exynos 2700，采用2nm GAA与并排封装",
+      "summary": "Digitimes报道，三星正式发布Exynos 2700，采用2nm GAA制程与Xclipse 970 GPU，并引入并排式封装以降低热阻。该产品是三星2nm节点的重要落地，封装散热改进针对高负载场景，将影响其旗舰SoC竞争力与代工口碑。",
       "source": "digitimes",
       "url": "https://www.digitimes.com/news/a20261223PD238/samsung-exynos-ap-cpu-performance.html",
       "heat": 14,
@@ -101,27 +113,15 @@
       "region": "台"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "台积电11年6代工艺路线图曝光，2029年逼近1.2nm",
-      "summary": "台积电11年6代制程路线图曝光，规划从当前节点逐步推进，至2029年逼近1.2nm。路线图显示其以约两年一代的节奏延续摩尔定律，配合先进封装提升系统性能，为AI芯片客户提供可预期的技术演进路径。",
+      "summary": "有报道披露台积电路线图，显示其计划在11年内推进6代工艺，2029年前后逼近1.2nm节点。路线图勾勒出2nm之后A14、A10等节点的演进节奏，为设备、材料与EDA厂商的研发规划提供参照，也强化先进制程的长期资本开支预期。",
       "source": "www.itsdw.cn",
-      "url": "https://www.itsdw.cn/news/64922.html",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56RE40MWRVSFkxMi1XVUJJVWwxWDQ0U05tMXRPOW84aHJYcFFhenVqRTluVlV2eVY1VnhoOWVlNklVQXRZN0dScDFncGc?oc=5",
       "heat": 12,
       "mediaCount": 1,
       "lang": "zh",
       "pub": 1798127839000,
-      "region": "其他"
-    },
-    {
-      "rank": 10,
-      "title": "传SK海力士结束七年128层NAND生产",
-      "summary": "超能网援引消息称，受企业级SSD需求推动，SK海力士结束长达七年的128层NAND闪存生产。此举意味着其产线向更高层数产品切换，以提升单位晶圆容量与成本效率，反映AI数据中心存储需求正加速推动NAND技术迭代。",
-      "source": "超能网",
-      "url": "https://www.expreview.com/119003.html",
-      "heat": 12,
-      "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1798127340000,
       "region": "其他"
     }
   ]

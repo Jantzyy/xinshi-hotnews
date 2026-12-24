@@ -2,14 +2,14 @@
   "board": "optical",
   "name": "光通信",
   "desc": "光模块、硅光、CPO 与光互连",
-  "updatedAt": "2026-12-24T18:37:50.904Z",
+  "updatedAt": "2026-12-24T19:00:55.607Z",
   "items": [
     {
       "rank": 1,
       "title": "英集芯拟6.48亿元收购亿芯源 布局高速光通信芯片",
-      "summary": "英集芯公告拟以6.48亿元收购亿芯源，切入高速光通信芯片赛道。亿芯源主营光通信电芯片，产品覆盖高速率传输场景。此次并购反映国内模拟芯片厂商向光互连核心器件延伸的趋势，有助于补齐国产高速电芯片供给短板，也印证光通信产业链并购正在升温。",
+      "summary": "英集芯公告拟以6.48亿元收购亿芯源，切入高速光通信芯片赛道。亿芯源主营光通信电芯片，此次并购意味着国内模拟芯片厂商向光模块上游核心器件延伸，有望补强高速率电芯片国产供给，也反映光通信芯片环节并购整合正在加速。",
       "source": "搜狐网",
-      "url": "https://m.sohu.com/a/1119182991_128242?scm",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNEstNGU4ZG1rLVNOZTUydG51OVVwNjEyOU0xVUtLYTk1aGtTX09oU0trYTgwYVVHd3FYZWJ0aGtOZ2N6bGlVZVNrZ1BCbndZcWFyemhjNGJ1UURnR1IwVk1yRnRRRmZFcS14ZjJ3WWx2QlFJRDRtSUl3V2oxVGRCVjA2el9pMlpC?oc=5",
       "heat": 25,
       "mediaCount": 2,
       "lang": "zh",
@@ -19,10 +19,10 @@
     {
       "rank": 2,
       "title": "光通信领域并购升温 上市公司加快布局芯片及测试设备",
-      "summary": "证券日报报道，光通信领域并购持续升温，上市公司加快在光芯片、电芯片及测试设备环节的布局。AI算力驱动下，光模块产业链向上游核心器件延伸成为趋势，并购成为快速补齐技术与产能的手段，反映行业对高速率器件供给的争夺加剧。",
+      "summary": "证券日报报道光通信领域并购持续升温，上市公司加快布局光通信芯片与测试设备环节。在AI算力驱动下，光模块产业链上游的电芯片、硅光器件及测试设备成为资本整合重点，反映行业从扩产转向补齐核心器件与设备短板。",
       "source": "证券日报",
       "url": "https://finance.eastmoney.com/a/202612243963587015.html",
-      "heat": 22,
+      "heat": 21,
       "mediaCount": 1,
       "lang": "zh",
       "pub": 1798115640000,
@@ -31,9 +31,9 @@
     {
       "rank": 3,
       "title": "星汉光子硅光芯片量产交付中心设备搬入 月产能达百万量级",
-      "summary": "星汉光子硅光芯片量产交付中心完成设备搬入，月产能跨入百万颗量级。该中心聚焦硅光芯片的规模化制造与交付，产能爬坡后将缓解国内硅光器件供给紧张局面，为800G/1.6T光模块及CPO方案提供本土硅光芯片支撑，是硅光产业化落地的关键节点。",
+      "summary": "星汉光子硅光芯片量产交付中心完成设备搬入，月产能跨入百万颗量级。硅光芯片是CPO与高速光模块的核心器件，该产线投运将提升国内硅光芯片规模化交付能力，为800G/1.6T光模块及光互连方案提供本土供给支撑。",
       "source": "讯石光通讯网",
-      "url": "http://www.iccsz.com/site/cn/News/2026/12/24/20261224114927253574.htm",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UUENRYmw5M3R6YXdNd1JFZFE5NmhRUFBid295S252SERjM21mV1JYTGtzSXc3RF9vVUdxLUxGZ3BQZnNVaDNLOUpSNk1jMFNjYkVCdE5janpvSVZkdnAtOXR2RnBVWElENmVURVVWc3lFUUJZejB6MQ?oc=5",
       "heat": 21,
       "mediaCount": 1,
       "lang": "zh",
@@ -43,10 +43,10 @@
     {
       "rank": 4,
       "title": "意法半导体发布AI数据中心光引擎平台",
-      "summary": "STMicroelectronics推出面向AI数据中心的光引擎平台，整合硅光与高速电芯片能力，瞄准机架间及芯片间高带宽光互连需求。此举标志传统半导体大厂正式加码数据中心光互连，将加剧光引擎与硅光方案竞争，也推动CPO与可插拔光模块供应链格局变化。",
-      "source": "THE ELEC",
+      "summary": "STMicroelectronics推出面向AI数据中心的光引擎平台，将硅光与光互连技术整合为可量产方案。此举标志传统半导体大厂正式加码数据中心光互连，与CPO、硅光模块路线形成竞争与协同，有望推动光引擎标准化并扩大上游硅光器件需求。",
+      "source": "THE ELEC, Korea Electronics Industry Med",
       "url": "https://www.thelec.net/news/articleView.html?idxno",
-      "heat": 17,
+      "heat": 16,
       "mediaCount": 1,
       "lang": "en",
       "pub": 1798089429000,
@@ -54,8 +54,8 @@
     },
     {
       "rank": 5,
-      "title": "2025年光通信电芯片10G市场增长两倍 100G成2026后关键",
-      "summary": "讯石观察数据显示，2025年光通信电芯片10G市场同比增长约两倍，需求由AI数据中心与接入网升级共同拉动；报告指出2026年以后100G电芯片将成为竞争关键。该数据反映光模块速率迭代对电芯片的拉动节奏，为国产电芯片厂商的产品规划提供参考。",
+      "title": "2025年光通信电芯片10G市场增长两倍 100G成后续关键",
+      "summary": "讯石观察指出，2025年光通信电芯片10G市场增长约两倍，2026年以后100G将成为关键节点。电芯片是光模块速率升级的瓶颈环节，10G放量对应接入与中低速光模块需求回暖，而100G电芯片进展将决定高速光模块国产化节奏。",
       "source": "讯石光通讯网",
       "url": "http://www.iccsz.com/site/cn/News/2026/12/24/20261224033907670161.htm",
       "heat": 16,
@@ -67,7 +67,7 @@
     {
       "rank": 6,
       "title": "英伟达硅光交换机量产落地 CPO迈向规模商用",
-      "summary": "英伟达硅光交换机进入量产落地阶段，CPO从技术验证迈向规模商用。硅光交换与共封装光学方案可显著降低功耗与互连延迟，是AI集群scale-up网络的核心方向。量产落地意味着CPO供应链（硅光芯片、光引擎、封装测试）订单能见度提升，产业节奏明显加快。",
+      "summary": "英伟达硅光交换机实现量产落地，CPO从技术验证阶段迈向规模商用。硅光交换机将光引擎与交换芯片共封装，可显著降低功耗与延迟，其量产意味着CPO产业链从样品走向交付，对硅光芯片、光引擎及封装测试环节形成直接拉动。",
       "source": "财联社",
       "url": "https://www.cls.cn/detail/2456817",
       "heat": 13,
@@ -79,7 +79,7 @@
     {
       "rank": 7,
       "title": "日本NTT将为AI数据中心铺设更高速光纤电缆",
-      "summary": "日本NTT宣布将为AI数据中心铺设更高速率的光纤电缆，提升数据中心间及园区内光传输容量。随着AI训练集群规模扩张，光纤基础设施成为带宽瓶颈，运营商加速升级光缆与传输系统，将带动高速光模块、光纤及光传输设备需求，是海外光互连基建投入的又一信号。",
+      "summary": "日本NTT宣布将为AI数据中心铺设更高速光纤电缆，提升数据中心间与内部光传输能力。随着AI集群规模扩大，光纤布线密度与速率成为瓶颈，运营商加码高速光缆建设将带动光模块、光纤连接器及光互连器件需求。",
       "source": "东方财富快讯",
       "url": "https://finance.eastmoney.com/a/202612253963693093.html",
       "heat": 11,
@@ -90,8 +90,20 @@
     },
     {
       "rank": 8,
+      "title": "爱普生苏州工厂加速布局AI光模块与北斗高端晶振",
+      "summary": "爱普生苏州工厂宣布加速布局AI光模块与北斗高端晶振业务，将石英晶体器件能力延伸至光通信领域。光模块对高精度晶振与时钟器件依赖度高，爱普生加码本地化生产，有助于缓解高速光模块关键时钟器件的供给压力。",
+      "source": "中国科技网",
+      "url": "https://www.stdaily.com/web/gdxw/2026-12/24/content_635749.html",
+      "heat": 11,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1798122659000,
+      "region": "其他"
+    },
+    {
+      "rank": 9,
       "title": "Scintil与SemiNex推出200mW集成激光器 瞄准AI光互连瓶颈",
-      "summary": "Scintil Photonics与SemiNex合作推出输出功率200mW的集成激光器，面向AI数据中心光互连的功率与带宽瓶颈。高功率集成光源是硅光与CPO方案提升链路预算的关键器件，该产品进展有助于推动硅光平台在长距、高密度互连场景的商用落地。",
+      "summary": "Scintil Photonics与SemiNex合作推出200mW集成激光器，瞄准AI数据中心光互连的功率瓶颈。高功率集成激光器是硅光与CPO光源的关键，该产品有望提升光引擎输出功率与链路预算，为高密度光互连提供新的光源方案。",
       "source": "futurumgroup.com",
       "url": "https://futurumgroup.com/insights/scintil-and-seminex-target-ais-optical-bottleneck-with-200-mw-integrated-lasers/",
       "heat": 10,
@@ -101,27 +113,15 @@
       "region": "其他"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "方正科技已批量生产1.6T交换机与光模块用PCB",
-      "summary": "方正科技表示已批量生产应用于1.6T高速交换机、1.6T光模块及AI服务器等领域的PCB产品。1.6T世代对高频高速PCB的材料与工艺要求显著提升，批量供货说明国内PCB厂商已跟上光模块速率升级节奏，为1.6T光模块放量提供配套保障。",
+      "summary": "方正科技表示已批量生产应用于1.6T高速交换机、1.6T光模块及AI服务器的PCB产品。1.6T世代对高频高速PCB材料与工艺要求显著提升，批量供货说明国内PCB厂商已切入高速光模块配套供应链，支撑下一代光模块放量。",
       "source": "36Kr",
       "url": "https://36kr.com/newsflashes/4126091954803206",
       "heat": 10,
       "mediaCount": 1,
       "lang": "zh",
       "pub": 1798110909000,
-      "region": "其他"
-    },
-    {
-      "rank": 10,
-      "title": "瑞可达与头部光通信Z公司签署联合开发框架协议",
-      "summary": "瑞可达公告与头部光通信企业Z公司签署联合开发框架协议，围绕光互连相关产品展开协同开发。连接器厂商切入光互连配套环节，体现AI数据中心对高速连接与光模块配套件的需求外溢，也显示国内供应链正围绕光模块龙头形成联合开发生态。",
-      "source": "东方财富",
-      "url": "https://wap.eastmoney.com/a/202612083950288658.html",
-      "heat": 9,
-      "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1798118604000,
       "region": "其他"
     }
   ]

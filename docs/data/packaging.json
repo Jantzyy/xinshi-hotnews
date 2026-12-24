@@ -2,12 +2,12 @@
   "board": "packaging",
   "name": "封装",
   "desc": "先进封装、Chiplet 与测试",
-  "updatedAt": "2026-12-24T18:37:57.536Z",
+  "updatedAt": "2026-12-24T19:01:02.913Z",
   "items": [
     {
       "rank": 1,
-      "title": "台湾晶圆代工产能利用率突破90%，台积电、联电涨价",
-      "summary": "Digitimes报道，台湾晶圆代工厂产能利用率普遍升至90%以上，台积电与联电同步上调代工报价。先进制程与成熟制程同步吃紧，反映AI与消费电子需求回暖，代工涨价将传导至封装测试环节，先进封装产能与报价有望随之走强。",
+      "title": "台湾晶圆代工产能利用率破90%，台积电联电涨价",
+      "summary": "Digitimes报道，台湾晶圆代工厂产能利用率普遍升至90%以上，台积电与联电同步上调报价。AI与高性能计算需求推动先进制程与成熟制程同步吃紧，代工价格上行将传导至封测与载板环节，先进封装产能与成本压力进一步加大。",
       "source": "Digitimes",
       "url": "https://www.digitimes.com/news/a20261224PD225/tsmc-expansion-capacity-umc-taiwan.html",
       "heat": 18,
@@ -19,7 +19,7 @@
     {
       "rank": 2,
       "title": "三星电机玻璃基板通过博通初步测试，台积电负责封装",
-      "summary": "消息称三星电机半导体玻璃基板已通过博通初步可靠性测试，为业内首次，后续封装环节由台积电承担。玻璃基板被视为下一代先进封装关键材料，可提升大尺寸AI芯片的互连密度与平整度，此次验证意味着玻璃基板产业化迈出实质一步。",
+      "summary": "消息称三星电机玻璃基板已通过博通初步测试，后续封装由台积电承担。玻璃基板被视为替代有机载板的下一代方案，可提升大尺寸AI芯片的互连密度与平整度。此次验证若推进量产，将重塑先进封装载板供应链格局。",
       "source": "新浪网",
       "url": "https://t.cj.sina.cn/articles/view/1826017320/6cd6d028020020wtm",
       "heat": 15,
@@ -30,22 +30,10 @@
     },
     {
       "rank": 3,
-      "title": "台化瞄准非中国SiC供应链，12英寸晶圆用于先进封装",
-      "summary": "Digitimes报道，台化（Formosa Chemicals & Fiber）瞄准非中国SiC供应链，并布局12英寸晶圆用于先进封装。传统化工企业切入半导体材料与晶圆环节，反映SiC与先进封装材料本地化供应需求上升，供应链多元化趋势延续。",
-      "source": "digitimes",
-      "url": "https://www.digitimes.com/news/a20261223PD229/sic-packaging-supply-chain-12-inch-demand.html",
-      "heat": 14,
-      "mediaCount": 1,
-      "lang": "en",
-      "pub": 1798070232000,
-      "region": "台"
-    },
-    {
-      "rank": 4,
-      "title": "三星与SK海力士放缓HBM先进封装节奏，或推迟量产",
-      "summary": "财联社报道，三星与SK海力士在HBM先进封装环节按下暂停键，相关扩产与量产节奏可能推迟。HBM依赖TSV与堆叠封装，节奏放缓将影响上游设备、材料与封测订单，也反映AI存储供需与客户认证进度存在不确定性。",
+      "title": "三星与SK海力士暂停扩产，HBM先进封装节奏或推迟",
+      "summary": "财联社报道，三星与SK海力士按下扩产暂停键，HBM相关先进封装节奏可能推迟。HBM依赖TSV与堆叠封装，扩产放缓将影响封装设备与材料订单节奏，也反映存储厂商对AI需求与价格周期的谨慎判断。",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2422385",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81U1M4RnlwYVR3bUFuV1VXWWMxWjdTOXZOcDNGRTd0bEpoLWdpVlNNbUFqMi1jM29ZZS1TRGJnTFFMbzFHejFhWg?oc=5",
       "heat": 13,
       "mediaCount": 1,
       "lang": "zh",
@@ -53,9 +41,9 @@
       "region": "其他"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "台积电产能利用率升至97%，2/3/5nm几无余量",
-      "summary": "IT之家援引报道称，台积电整体产能利用率升至97%，2nm、3nm、5nm制程节点几乎没有余量。先进制程满载将带动CoWoS等先进封装需求持续紧张，并支撑2027年晶圆涨价预期，凸显AI算力供给瓶颈仍在制造与封装两端。",
+      "summary": "IT之家报道，台积电产能利用率升至97%，2nm、3nm、5nm制程节点几乎没有余量。先进制程满载意味着CoWoS等先进封装配套需求持续紧张，客户排队与涨价压力并存，AI芯片交付周期仍受制于后段封装产能。",
       "source": "IT之家",
       "url": "https://www.ithome.com/1/047/221.htm",
       "heat": 11,
@@ -65,11 +53,11 @@
       "region": "其他"
     },
     {
-      "rank": 6,
-      "title": "长电科技XDFOI先进封装平台已导入生产",
-      "summary": "长电科技表示，高端先进封装平台XDFOI系列工艺已导入生产并形成多路径方案。XDFOI面向2.5D/3D高密度扇出与Chiplet集成，导入量产标志国内封测厂在高算力芯片封装上取得实质进展，有助于承接AI芯片国产化封装需求。",
+      "rank": 5,
+      "title": "长电科技XDFOI系列先进封装工艺已导入生产",
+      "summary": "长电科技表示，高端先进封装平台XDFOI系列工艺已导入生产并形成多路径方案。XDFOI面向2.5D/3D高密度扇出与Chiplet集成，导入量产标志国内厂商在高端封装平台化能力上取得实质进展，有助于承接AI与算力芯片订单。",
       "source": "新京报",
-      "url": "https://m.bjnews.com.cn/detail/1798115307129146.html",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Cb0xuSnRJRy13UG05S3VPNmRmVGxWb3ZGUXJSWkF4SXdqYmRJSmtkRnVVQ2Nsdy1mVmp4VVM5QnFNSkZubzlXZml1MFJqODVLendVVEJYY2RFYVFERjU1RDB3?oc=5",
       "heat": 11,
       "mediaCount": 1,
       "lang": "zh",
@@ -77,11 +65,11 @@
       "region": "其他"
     },
     {
-      "rank": 7,
-      "title": "美光将在纽约州上州工厂生产HBM产品",
-      "summary": "美光宣布将在纽约州上州工厂生产HBM产品，把高带宽存储制造落地美国。HBM需TSV与堆叠封装工艺，本地化生产将带动美国先进封装配套投资，也反映AI存储需求推动厂商重构产能布局。",
+      "rank": 6,
+      "title": "美光将在纽约州北部生产HBM产品",
+      "summary": "美光宣布将在纽约州北部工厂生产HBM产品，把高带宽存储制造落地美国本土。HBM依赖TSV与堆叠封装工艺，本地化生产将强化美光在AI存储供应链的地位，也带动当地先进封装与测试配套投资。",
       "source": "Electronic Products & Technology",
-      "url": "https://www.ept.ca/micron-to-build-hbm-products-in-upstate-new-york/",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RZUFWcWZfclVXa215a2lCa3g5NFhEVTlYajY0YUhhRDZFaUd2YkNiOE1JemptWTlBbWNXVTZUQTBfclN5R2ZDazFFelB4dElZa2xOQmlRRzlrTDg4b1NzSkdfYjhFNERlQWExd3ZTMV9rNVM4SHFZ?oc=5",
       "heat": 10,
       "mediaCount": 1,
       "lang": "en",
@@ -89,11 +77,11 @@
       "region": "其他"
     },
     {
-      "rank": 8,
-      "title": "长电科技2026年资本开支约173亿元，重点投先进封装",
-      "summary": "长电科技公告，2026年公司固定资产投资预算约173亿元，重点投向先进封装产线建设与技术研发。大额资本开支显示封测龙头加速扩产高密度扇出、2.5D/3D与Chiplet产能，以应对AI算力芯片封装需求增长。",
+      "rank": 7,
+      "title": "长电科技2026年资本开支约173亿元投向先进封装",
+      "summary": "长电科技公告，2026年固定资产投资预算约173亿元，重点投向先进封装产线建设与技术研发。大额资本开支指向高密度扇出、2.5D/3D与Chiplet等方向，反映国内封测龙头加速扩产以承接AI算力芯片封装需求。",
       "source": "证券之星",
-      "url": "https://wap.stockstar.com/detail/IG2026122400027643",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wU29wVlczRS1zdkdLUW5IRjNUVWwxaDNQWm1BV19GMUlLWWRhc19UbUFWcTJ5R1NkR2dERmxBc2dLX25ncVhRbDNiMnphMS1lbGROMld2enZ2ZjFzQjlaQg?oc=5",
       "heat": 9,
       "mediaCount": 1,
       "lang": "zh",
@@ -101,11 +89,11 @@
       "region": "其他"
     },
     {
-      "rank": 9,
-      "title": "东部建设签安靠韩国半导体设施扩建合同，4446亿韩元",
-      "summary": "东部建设与安靠（Amkor）签订韩国半导体产业设施扩建工程合同，规模达4446亿韩元。安靠为全球主要封测厂，此次扩建指向先进封装产能扩张，显示韩国正加码封测环节以承接AI与HBM相关封装需求。",
+      "rank": 8,
+      "title": "东部建设签安靠韩国半导体设施扩建合同4446亿韩元",
+      "summary": "东部建设与安靠（Amkor）签订韩国半导体产业设施扩建工程合同，规模达4446亿韩元。安靠为全球主要封测厂，此次扩建指向先进封装产能扩张，反映AI芯片封装需求推动封测厂在韩国加码布局。",
       "source": "매일경제",
-      "url": "https://www.mk.co.kr/cn/realestate/12242562",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FUEpodGE5alFKMjFJRmlPUFFHclIyN2JLLTJlMWFtNFAwTXdobGdWOUZFbl8wd1J0ZEFCcGk1WWJmLW9XTGZhOWpudGRlcFJzS2VMTWdR?oc=5",
       "heat": 9,
       "mediaCount": 1,
       "lang": "zh",
@@ -113,15 +101,27 @@
       "region": "其他"
     },
     {
-      "rank": 10,
-      "title": "三星电子与博通合作推进AI芯片面板级封装",
-      "summary": "三星电子与博通合作推进AI芯片面板级封装，并考虑将生产线扩至两条。面板级封装以更大面积基板提升封装效率与良率，适配多颗HBM与XPU集成，若扩线落地将加速FOPLP从验证走向量产。",
-      "source": "手机新浪网",
-      "url": "https://wap.cj.sina.cn/7x24/5298986",
-      "heat": 8,
+      "rank": 9,
+      "title": "三星联手博通发力AI芯片面板级封装",
+      "summary": "芯智讯报道，三星与博通合作推进AI芯片面板级封装（PLP），瞄准下一代XPU与多组HBM集成。面板级封装以更大面积提升产出效率、降低成本，是玻璃基板与扇出型封装的重要演进方向，头部客户联合验证将加速产业化。",
+      "source": "芯智讯",
+      "url": "https://www.icsmart.cn/145653/",
+      "heat": 7,
       "mediaCount": 1,
       "lang": "zh",
-      "pub": 1798029754000,
+      "pub": 1798078541000,
+      "region": "其他"
+    },
+    {
+      "rank": 10,
+      "title": "兴森科技再投11.78亿元扩产封装载板",
+      "summary": "兴森科技再投11.78亿元扩产封装载板，涉及CSP基板产能扩张。载板是先进封装的关键上游材料，AI芯片与存储需求带动FCBGA、CSP基板供给紧张，国内厂商加码扩产意在抢占国产化替代窗口。",
+      "source": "同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zbVA2N3QtSHpBUXZZTEFQVl9vUi1kY0VjTDYwWkRkV0NteWZPQUNndHdTOFZzUTFGSkR1bzNSMHViaVBwN3hGVFVnSi10bl9JdDJwQ0E5M0xiTG9iNXpqSw?oc=5",
+      "heat": 6,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1798073291000,
       "region": "其他"
     }
   ]
