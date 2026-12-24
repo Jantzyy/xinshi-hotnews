@@ -2,12 +2,12 @@
   "board": "logic",
   "name": "逻辑芯片",
   "desc": "CPU、制程节点与晶圆代工",
-  "updatedAt": "2026-12-24T06:29:27.438Z",
+  "updatedAt": "2026-12-24T06:39:03.785Z",
   "items": [
     {
       "rank": 1,
       "title": "博通首次认可三星电机半导体玻璃基板可靠性",
-      "summary": "The Elec报道，博通对三星电机半导体玻璃基板完成可靠性验证并首次给出合格评价，意味着玻璃基板从样品阶段迈向客户认证。玻璃基板被视为下一代先进封装关键材料，可提升AI芯片互连密度与散热表现，此次认可将加速其在高端逻辑芯片封装中的导入。",
+      "summary": "The Elec报道，博通对三星电机半导体玻璃基板给出首个合格评价，认可其可靠性。玻璃基板被视为先进封装替代有机基板的关键路线，博通背书意味着三星电机在AI芯片封装供应链中取得实质进展，将影响后续高端逻辑芯片封装的材料格局。",
       "source": "The Elec",
       "url": "https://www.thelec.kr/news/articleView.html?idxno=67378",
       "heat": 29,
@@ -19,9 +19,9 @@
     {
       "rank": 2,
       "title": "KEC拟投5000亿韩元在龟尾建晶圆代工厂",
-      "summary": "THE ELEC报道，韩国KEC计划投资5000亿韩元在龟尾建设晶圆代工厂，加码功率半导体与特色工艺代工产能。此举反映韩国在存储之外强化非存储代工布局，若落地将补充全球成熟制程供给，并带动当地设备与材料产业链需求。",
+      "summary": "THE ELEC报道，韩国KEC计划投资5000亿韩元在龟尾建设晶圆代工厂。该项目属于韩国本土特色工艺产能扩张，聚焦功率与模拟等非先进制程，反映在地缘与供应链安全考量下，韩国正加码本土代工产能布局，对区域供给结构有实质影响。",
       "source": "THE ELEC",
-      "url": "https://www.thelec.net/news/articleView.html?idxno",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGdHN4VEFSQlR6bnhwYmt2YTBLTGhZOTEzVnRYbFM2b0x4TFc1ZFF6TGl1dTU2Y1lkeW9LRnVGbjdnUThBdEFsUmJHOGdRWmRQdDFROFgtR2RXdmczeGJHeldtN1FrSzA?oc=5",
       "heat": 27,
       "mediaCount": 1,
       "lang": "en",
@@ -30,8 +30,8 @@
     },
     {
       "rank": 3,
-      "title": "塔塔董事长呼吁自研芯片 首座晶圆厂延至2028年",
-      "summary": "Digitimes报道，塔塔集团董事长呼吁印度建立本土芯片能力，但其首座晶圆厂投产时间推迟至2028年。印度以政策补贴推动代工本土化，然而建设周期拉长凸显人才、设备与供应链短板，短期内难以改变全球晶圆代工格局。",
+      "title": "塔塔董事长呼吁自研芯片能力 首座晶圆厂延至2028年",
+      "summary": "Digitimes报道，塔塔集团董事长呼吁印度建立本土芯片能力，但其首座晶圆厂投产时间推迟至2028年。印度以代工起步切入全球逻辑芯片供应链，进度延后凸显设备、人才与良率爬坡的现实挑战，对新兴市场晶圆制造扩张节奏具有参考意义。",
       "source": "Digitimes",
       "url": "https://www.digitimes.com/news/a20261224VL204/fab-chairman-tata-group-2028-chips.html",
       "heat": 23,
@@ -43,7 +43,7 @@
     {
       "rank": 4,
       "title": "AI从零设计芯片 AI4Chip被视为突破算力瓶颈关键",
-      "summary": "每日经济新闻报道，AI已开始从零参与芯片设计，业内认为AI4Chip是中国缓解算力瓶颈的关键路径。AI辅助设计可缩短验证与布局布线周期、降低对高端EDA工具的依赖，若形成工具链闭环，将影响芯片设计效率与产业竞争格局。",
+      "summary": "每日经济新闻报道，AI开始从零参与芯片设计，业内认为AI4Chip是中国缓解算力瓶颈的关键路径。AI辅助设计可缩短研发周期、优化PPA，但同时也可能松动传统芯片厂商的设计壁垒，对EDA与逻辑芯片研发范式带来结构性影响。",
       "source": "每日经济新闻",
       "url": "https://finance.eastmoney.com/a/202612233962655189.html",
       "heat": 22,
@@ -54,8 +54,8 @@
     },
     {
       "rank": 5,
-      "title": "英特尔推推理GPU D系列 填补中国市场空缺",
-      "summary": "ZDNet Korea报道，英特尔借英伟达在中国市场留下的空缺，以面向推理的GPU D系列发起反击。该产品线瞄准AI推理算力需求，试图在受限市场中争取份额，反映推理侧GPU竞争加剧，也显示英特尔在数据中心加速器路线上的策略调整。",
+      "title": "英特尔推D系列推理GPU 填补中国市场空白",
+      "summary": "ZDNet Korea报道，英特尔借英伟达在中国市场留下的空白，推出面向推理的D系列GPU发起反击。该产品线瞄准AI推理算力需求，试图以差异化定位切入受限市场，反映全球AI芯片竞争正从训练向推理延伸，并受出口管制格局深刻影响。",
       "source": "ZDNet Korea",
       "url": "https://zdnet.co.kr/view/?no=20261224132447",
       "heat": 21,
@@ -67,7 +67,7 @@
     {
       "rank": 6,
       "title": "三星发布Exynos 2700 采用并排封装降低热阻",
-      "summary": "Digitimes报道，三星公布Exynos 2700，采用并排式封装结构以降低热阻，改善高负载下的散热与持续性能。该设计体现移动SoC在先进封装层面的差异化竞争，若量产顺利，将影响旗舰手机芯片的性能释放与三星代工先进制程的客户信心。",
+      "summary": "Digitimes报道，三星公布Exynos 2700，采用并排式封装设计以降低热阻。该设计针对移动SoC高负载发热问题，通过封装结构优化改善散热与持续性能，体现三星在自研AP路线上的封装创新，也反映先进封装正成为逻辑芯片性能竞争的新战场。",
       "source": "Digitimes",
       "url": "https://www.digitimes.com/news/a20261223PD238/samsung-exynos-ap-cpu-performance.html",
       "heat": 21,
@@ -78,22 +78,10 @@
     },
     {
       "rank": 7,
-      "title": "Glasion无钻孔热软化玻璃基板目标2028年量产",
-      "summary": "Digitimes报道，Glasion计划以无钻孔热软化玻璃基板工艺于2028年实现量产。该路线可减少玻璃基板加工中的微裂纹与良率损失，面向先进封装载板需求，若按期推进将为玻璃基板供应链增加新玩家，并影响高端逻辑芯片封装材料选择。",
-      "source": "Digitimes",
-      "url": "https://www.digitimes.com/news/a20261223PD209/production-chips-packaging-copper-technology.html",
-      "heat": 21,
-      "mediaCount": 1,
-      "lang": "mix",
-      "pub": 1798070192000,
-      "region": "台"
-    },
-    {
-      "rank": 8,
-      "title": "台晶圆代工稼动率超九成 台积电等四厂涨价接单",
-      "summary": "DIGITIMES报道，台湾晶圆代工产能利用率已冲上九成以上，台积电、联电、世界先进与力积电同步上调报价并积极接单。稼动率回升叠加涨价，反映成熟制程与先进制程需求同步回暖，代工环节议价能力改善，对全球逻辑芯片供给与价格走势具有风向标意义。",
+      "title": "台晶圆代工稼动率超九成 四大厂涨价接单",
+      "summary": "DIGITIMES报道，台湾晶圆代工产能利用率冲上九成以上，台积电、联电、世界先进与力积电同步涨价接单。稼动率回升叠加报价上调，反映成熟与先进制程需求同步回暖，代工环节议价能力增强，对全球逻辑芯片供给与价格走势具有风向标意义。",
       "source": "DIGITIMES",
-      "url": "https://gb-www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN0FuWXdRLTRaRkZKSlVvM0Npc0wtQV9KcGpCR0ZLOXFVU3FtYjFLSVVfRFFlSzRaY2VvUmZkQ1JQcjRUc042RWpRNXRpRzlHZG5KVUdhMUMyWHJoVl9wTEJZRGgwdXFaM3NSYmRZUkxlY240R2xUcnBQMlVpd1hJNzNsODYxeHNNUDU4Xy1nd3FwdVFXZDhzMFdMQzQ?oc=5",
       "heat": 18,
       "mediaCount": 1,
       "lang": "zh",
@@ -101,9 +89,9 @@
       "region": "台"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "Panmnesia与AMD合作CXL内存扩展",
-      "summary": "The Elec报道，韩国Panmnesia与AMD就CXL内存扩展展开合作，聚焦内存池化与容量扩展方案。CXL被视为突破服务器内存容量与带宽瓶颈的关键互连标准，此次合作有助于推动CXL在数据中心CPU平台落地，影响内存子系统架构演进。",
+      "summary": "The Elec报道，韩国Panmnesia与AMD就CXL内存扩展展开合作。CXL作为CPU与内存池化互联的关键标准，可缓解AI与服务器场景的内存容量瓶颈，此次合作意味着CXL生态在CPU平台侧的落地加速，对逻辑芯片内存子系统架构演进有实质意义。",
       "source": "The Elec",
       "url": "https://www.thelec.kr/news/articleView.html?idxno=67286",
       "heat": 15,
@@ -113,15 +101,27 @@
       "region": "其他"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "三星与博通推进面板级封装 支持12层HBM堆叠",
-      "summary": "TrendForce报道，三星与博通正推进面向AI XPU的面板级封装方案，可支持12层HBM堆叠。面板级封装以更大基板面积提升良率与产能效率，是AI加速器封装的重要演进方向，若导入量产将缓解先进封装产能瓶颈并改变HBM集成路线。",
+      "summary": "TrendForce报道，三星与博通据传正推进面向AI XPU的面板级封装方案，可支持12层HBM堆叠。面板级封装以更大基板面积提升良率与集成度，是AI加速器封装的重要演进方向，若落地将强化三星在先进封装代工环节的竞争力。",
       "source": "TrendForce",
       "url": "https://www.trendforce.com/news/2026/12/23/news-samsung-broadcom-reportedly-advance-panel-level-packaging-for-ai-xpus-with-12-hbm-stacks/",
       "heat": 14,
       "mediaCount": 1,
       "lang": "en",
       "pub": 1798022042000,
+      "region": "其他"
+    },
+    {
+      "rank": 10,
+      "title": "马斯克因芯片价格暂停采购英伟达数周 推进自研芯片工厂",
+      "summary": "财联社报道，马斯克曾因芯片价格问题暂停向英伟达采购数周，并正推进自研芯片工厂。此举显示大型AI算力买家正尝试通过自研与垂直整合压低成本，若自研芯片工厂落地，将对GPU供应格局与代工订单分配产生潜在影响。",
+      "source": "财联社",
+      "url": "https://finance.eastmoney.com/a/202612233962395622.html",
+      "heat": 14,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1798021684000,
       "region": "其他"
     }
   ]
