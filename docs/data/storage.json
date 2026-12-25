@@ -2,14 +2,14 @@
   "board": "storage",
   "name": "存储芯片",
   "desc": "DRAM、NAND、HBM 与新型存储",
-  "updatedAt": "2026-12-25T18:37:40.554Z",
+  "updatedAt": "2026-12-25T18:53:20.188Z",
   "items": [
     {
       "rank": 1,
-      "title": "2026年底存储市场分化：NAND现货急跌，DRAM受AI服务器支撑续涨",
-      "summary": "2026年底存储市场出现明显分化：NAND闪存现货价格快速回落，而DRAM在AI服务器需求支撑下继续上涨。这一分化反映AI算力对高带宽、高容量内存的拉动仍强，但消费端与通用NAND已进入库存消化阶段，对判断存储周期拐点与厂商产品结构有参考意义。",
+      "title": "2026年底存储市场分化：闪存现货急跌，内存受AI服务器支撑续涨",
+      "summary": "虎嗅网报道，2026年底存储市场出现明显分化：NAND闪存现货价格快速回落，而DRAM受AI服务器需求支撑继续上涨。这一分化反映AI算力对内存的刚性拉动与消费端闪存库存调整并存，对判断存储周期拐点与厂商产品结构配置具有参考意义。",
       "source": "虎嗅网",
-      "url": "https://m.huxiu.com/article/4917112.html?type",
+      "url": "https://www.huxiu.com/article/4917112.html",
       "heat": 24,
       "mediaCount": 1,
       "lang": "zh",
@@ -19,7 +19,7 @@
     {
       "rank": 2,
       "title": "美光250亿美元投建美国首座HBM先进封装工厂",
-      "summary": "美光宣布投资250亿美元在美国建设首座HBM先进封装工厂，聚焦高带宽内存的堆叠与封装产能。此举将补齐美国本土HBM后段制造能力，强化其在AI存储供应链中的地位，也意味着HBM产能竞赛从晶圆制造延伸至先进封装环节。",
+      "summary": "美光宣布投资250亿美元在美国建设首座HBM先进封装工厂，聚焦HBM堆叠与先进封装产能。此举将强化美国本土HBM供应链，缓解AI加速器对高带宽内存的封装瓶颈，也意味着美光在HBM产能竞赛中加码，对全球HBM供给格局与封装设备需求形成直接拉动。",
       "source": "Moomoo",
       "url": "https://www.moomoo.com/hans/news/post/1008567873",
       "heat": 18,
@@ -30,8 +30,20 @@
     },
     {
       "rank": 3,
+      "title": "彭博：AI推理推高NAND需求，三星预测2030年KV缓存需求增近40倍",
+      "summary": "彭博报告指出，AI推理正成为NAND闪存需求的新增长引擎，三星预测到2030年KV缓存相关存储需求将增长近40倍。这意味着推理侧对高容量、高耐久闪存的拉动将重塑NAND需求结构，为存储厂商的产品规划与产能投向提供长期依据。",
+      "source": "凤凰网",
+      "url": "https://original.ifeng.com/c/8z9QdzCKHyt",
+      "heat": 17,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1798205570000,
+      "region": "其他"
+    },
+    {
+      "rank": 4,
       "title": "传SK海力士结束七年128层NAND生产，转向企业级SSD",
-      "summary": "传SK海力士受企业级SSD需求推动，结束持续约七年的128层NAND闪存生产，将产能转向更高层数与更高价值产品。这显示NAND厂商正主动收缩低层数旧制程，把资源集中到企业级与高密度产品，以改善供给结构与盈利水平。",
+      "summary": "新浪财经援引消息称，受企业级SSD需求推动，SK海力士已结束长达七年的128层NAND闪存生产，将产能转向更高层数与更高价值产品。这反映NAND厂商正加速淘汰旧制程、向企业级高密度产品集中，对NAND供给结构与层数迭代节奏具有指示意义。",
       "source": "新浪财经",
       "url": "https://finance.sina.com.cn/stock/t/2026-12-25/doc-inkfizsq0879550.shtml",
       "heat": 16,
@@ -41,9 +53,21 @@
       "region": "其他"
     },
     {
-      "rank": 4,
-      "title": "三星与SK海力士放缓HBM先进封装节奏，或推迟扩产",
-      "summary": "报道称三星与SK海力士按下暂停键，HBM先进封装扩产节奏可能推迟。若属实，将影响2027年前后HBM供给释放速度，短期或加剧高端AI内存的供需紧张，也反映厂商在设备、良率与客户认证节奏上的谨慎权衡。",
+      "rank": 5,
+      "title": "集邦：Chiplet成网络ASIC重要方向，2027年三星或重返HBM营收第一",
+      "summary": "集邦咨询指出，Chiplet将逐步成为网络通信ASIC的重要设计方向，并预计2027年三星有望重返HBM营收第一。该判断结合先进封装与HBM竞争格局，为观察三星、SK海力士与美光的HBM份额变化及Chiplet对存储集成方式的影响提供参考。",
+      "source": "凤凰网",
+      "url": "https://feng.ifeng.com/c/8z8tqWqIiZo",
+      "heat": 13,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1798177121000,
+      "region": "其他"
+    },
+    {
+      "rank": 6,
+      "title": "三星与SK海力士暂停HBM先进封装节奏，或推迟扩产",
+      "summary": "财联社报道，三星与SK海力士在HBM先进封装环节按下暂停键，相关扩产节奏可能推迟。若属实，将影响HBM供给释放时点与AI加速器配套内存的交付节奏，也反映厂商在封装良率、成本与需求匹配上的谨慎权衡，值得持续跟踪。",
       "source": "财联社",
       "url": "https://www.cls.cn/detail/2422385",
       "heat": 13,
@@ -53,9 +77,9 @@
       "region": "其他"
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "存储芯片小巨人驰拓科技获超10亿元C轮融资",
-      "summary": "存储芯片企业驰拓科技完成超10亿元C轮融资，中国移动链长基金、中国船舶集团等参与投资。资金将用于新型存储技术研发与产能建设，显示产业资本对国产存储技术路线的持续加码，也为细分存储赛道补充供给能力。",
+      "summary": "东方财富快讯称，存储芯片“小巨人”驰拓科技完成超10亿元C轮融资，中国移动链长基金、中国船舶集团参与投资。融资将用于新型存储技术研发与产业化，反映产业资本对差异化存储路线的押注，对国内新型存储赛道格局具有参考意义。",
       "source": "东方财富快讯",
       "url": "https://finance.eastmoney.com/a/202612253964684761.html",
       "heat": 11,
@@ -65,9 +89,9 @@
       "region": "其他"
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "NAND现货两周回落约20%，存储涨势现拐点",
-      "summary": "NAND闪存现货价格两周内回落约20%，市场认为存储涨势出现拐点，但终端产品降价仍取决于合约价走向。现货急跌与合约价滞后形成对比，说明渠道库存与投机需求降温，而原厂合约谈判仍是决定后续价格走势的关键。",
+      "summary": "智电网报道，NAND闪存现货价格两周内回落约20%，存储涨势出现拐点，但终端产品降价仍需等待合约价调整。现货与合约价的分化说明渠道库存与需求预期正在修正，对判断NAND周期位置及模组、终端厂商成本传导节奏具有参考价值。",
       "source": "智电网",
       "url": "http://news.zdwang.com/a/202612/25104395.html",
       "heat": 11,
@@ -77,33 +101,9 @@
       "region": "其他"
     },
     {
-      "rank": 7,
-      "title": "四维图新与车联天下拟设合营采购平台，集中采购车规DRAM",
-      "summary": "四维图新与车联天下拟设立合营采购平台，集中采购座舱SoC、MCU与车规DRAM等芯片。该模式通过联合采购提升议价与供应保障能力，反映车规存储需求增长下，下游厂商正以平台化方式锁定关键器件供给。",
-      "source": "虎嗅网",
-      "url": "https://www.huxiu.com/article/4916736.html",
-      "heat": 11,
-      "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1798118909000,
-      "region": "其他"
-    },
-    {
-      "rank": 8,
-      "title": "TrendForce预测2027年三星HBM营收份额升至40%重夺第一",
-      "summary": "TrendForce预测，2027年三星电子HBM营收份额将升至约40%并重夺全球第一，超越当前领先的SK海力士。该预测基于三星HBM3E/HBM4量产进度与客户认证改善，若兑现将重塑HBM竞争格局，并影响AI服务器内存的供应与定价。",
-      "source": "虎嗅网",
-      "url": "https://www.huxiu.com/article/4916721.html",
-      "heat": 11,
-      "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1798115912000,
-      "region": "其他"
-    },
-    {
       "rank": 9,
-      "title": "AI企业寻求最长7年内存长期供应协议",
-      "summary": "报道称AI科技公司正寻求最长7年的内存长期供应协议，以锁定未来HBM与DRAM产能。长协期限从一两年拉长至七年，反映AI算力扩张下客户对供给确定性的焦虑，也将强化存储原厂的议价能力与产能规划可见度。",
+      "title": "AI公司寻求最长7年存储长期供应协议",
+      "summary": "Tom's Hardware报道，AI科技公司正寻求最长7年的存储长期供应协议，以锁定内存与闪存产能。长协期限拉长反映AI算力扩张对存储供给稳定性的高度依赖，也意味着存储厂商议价能力与产能预订模式正在变化，对供需格局影响深远。",
       "source": "Tom's Hardware",
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
       "heat": 10,
@@ -115,7 +115,7 @@
     {
       "rank": 10,
       "title": "美叫停SK海力士中国工厂设备运入，纽约投资或生变",
-      "summary": "报道称美国叫停SK海力士中国工厂的设备运入，其450亿美元纽约投资计划也可能受到影响。此举涉及半导体设备出口管制与在华产能维护，若持续将限制SK海力士中国厂的技术升级，并影响全球DRAM/NAND供给布局。",
+      "summary": "朝鲜日报中文版报道，美国叫停SK海力士中国工厂的设备运入，其450亿美元纽约投资也可能受到影响。该动向涉及存储产能布局与出口管制，若持续将影响SK海力士在华产线升级节奏及全球DRAM、NAND供给的区域分布，值得关注。",
       "source": "朝鮮日報中文版",
       "url": "https://cnnews.chosun.com/client/news/viw.asp?nNewsNumb",
       "heat": 9,
