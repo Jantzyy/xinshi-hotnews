@@ -2,12 +2,24 @@
   "board": "storage",
   "name": "存储芯片",
   "desc": "DRAM、NAND、HBM 与新型存储",
-  "updatedAt": "2026-12-25T06:35:12.083Z",
+  "updatedAt": "2026-12-25T06:37:40.303Z",
   "items": [
     {
       "rank": 1,
-      "title": "三星与SK海力士暂缓HBM先进封装扩产",
-      "summary": "财联社报道，三星与SK海力士已按下HBM先进封装扩产的暂停键，相关设备导入与产线建设节奏或推迟。HBM是AI服务器最紧缺的存储品类，封装产能直接决定出货上限；两大韩厂同步放缓，意味着厂商在评估AI需求持续性与价格走势，短期或缓解封装设备订单压力，但也可能延后HBM供给释放。",
+      "title": "SK海力士计划设立100亿美元AI基金",
+      "summary": "Brief IA报道，SK海力士计划设立规模100亿美元的AI基金。作为HBM主要供应商，SK海力士此举意在通过资本纽带绑定AI算力生态与下游客户，在存储需求由AI驱动的周期中提前锁定应用场景，也反映存储原厂正从单纯供货转向产业链投资布局。",
+      "source": "Brief IA",
+      "url": "https://www.briefia.fr/en/article/sk-hynix-prevoit-un-fonds-ia-dote-de-10-milliards-de-dollars",
+      "heat": 22,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1798142934000,
+      "region": "其他"
+    },
+    {
+      "rank": 2,
+      "title": "三星与SK海力士放缓HBM先进封装节奏",
+      "summary": "财联社报道，三星电子与SK海力士已按下HBM先进封装扩产暂停键，相关设备导入与产线建设节奏或推迟。HBM是AI加速卡核心存储，封装环节直接决定出货上限，两家龙头同步放缓意味着2026年HBM供给增量可能低于此前预期，对下游GPU与云厂商的备货节奏构成压力。",
       "source": "财联社",
       "url": "https://www.cls.cn/detail/2422385",
       "heat": 18,
@@ -17,9 +29,9 @@
       "region": "其他"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "NAND闪存现货价格两周下跌约20%",
-      "summary": "21财经报道，NAND闪存现货价格在两周内下跌约20%，为近期存储涨价周期中少见的快速回调。现货价是供需松紧的先行指标，此轮下跌反映渠道库存回补后需求转弱，或影响原厂后续合约价谈判与减产决策，对模组厂与终端成本形成短期利好，但需观察是否传导至合约市场。",
+      "summary": "21财经报道，NAND闪存现货价格在两周内下跌约20%，为近期存储涨价周期中少见的快速回调。现货价是合约价的先行指标，此轮下跌反映渠道库存回补结束、消费端拉货转弱，若跌势延续，可能压制原厂下一季度合约报价，对模组厂与终端SSD成本形成利好。",
       "source": "21财经",
       "url": "https://m.21jingji.com/article/20261225/herald/63bc2738af6c2345bff10c62e9956251.html",
       "heat": 17,
@@ -29,9 +41,9 @@
       "region": "其他"
     },
     {
-      "rank": 3,
-      "title": "TrendForce预计2027年三星重夺HBM第一",
-      "summary": "TrendForce预测，到2027年三星电子HBM营收份额将升至约40%，并重新夺回全球第一。三星此前在HBM3E认证上落后于SK海力士，若按此预测其份额回升，意味着HBM竞争格局将从一家独大转向双雄并立，价格与供货条件有望改善，对AI加速卡成本结构产生影响。",
+      "rank": 4,
+      "title": "TrendForce预测2027年三星HBM营收份额升至40%",
+      "summary": "TrendForce预测，2027年三星电子HBM营收份额将升至约40%，并重新夺回全球第一。三星此前因HBM3E认证进度落后于SK海力士，份额一度承压；随着HBM4量产与客户认证推进，其份额回升将改变HBM双寡头格局，并影响AI服务器存储的议价结构。",
       "source": "虎嗅网",
       "url": "https://www.huxiu.com/article/4916721.html",
       "heat": 15,
@@ -41,9 +53,9 @@
       "region": "其他"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "AI厂商寻求最长七年存储长约锁供",
-      "summary": "Tom's Hardware报道，AI科技公司正寻求最长七年的长期存储供应协议，手机、汽车等行业客户也在锁定多年合约以保障存储芯片供应。长约期限从一两年拉长至七年，说明买方对DRAM与NAND长期紧缺的担忧加剧，原厂产能被提前锁定，现货市场流动性将进一步收紧。",
+      "summary": "Tom's Hardware报道，AI科技公司正寻求最长七年的存储长期供应协议，手机、汽车等行业客户也在锁定多年合约以确保存储芯片供应。长约期限从过去的一至两年拉长至七年，说明买方对HBM与DRAM供给紧张的担忧加剧，原厂议价能力与产能预订可见度同步提升。",
       "source": "Tom's Hardware",
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
       "heat": 14,
@@ -53,21 +65,9 @@
       "region": "其他"
     },
     {
-      "rank": 5,
-      "title": "库克称存储芯片短缺涨价不可避免",
-      "summary": "苹果CEO蒂姆·库克公开表示，存储芯片短缺与涨价已不可避免，并以“百年一遇的大洪水”形容当前供应紧张程度。作为全球最大存储采购方之一，苹果高管的表态印证DRAM与NAND供需缺口仍在扩大，将推高手机、PC等终端BOM成本，也强化原厂议价能力与扩产预期。",
-      "source": "朝鮮日報中文版",
-      "url": "https://cnnews.chosun.com/client/news/viw.asp?cate",
-      "heat": 13,
-      "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1798175490000,
-      "region": "其他"
-    },
-    {
       "rank": 6,
-      "title": "SK海力士因HBM需求激增寻韩国探针卡供应商",
-      "summary": "Digitimes报道，随着HBM需求激增，SK海力士正寻求韩国本土探针卡供应商，以强化测试环节供应链。探针卡是HBM晶圆测试与良率控制的关键耗材，本土化采购反映韩厂在扩产同时推动设备材料国产替代，也显示HBM测试产能正成为新的供给瓶颈。",
+      "title": "SK海力士因HBM需求激增寻求韩国探针卡供应商",
+      "summary": "Digitimes报道，随着HBM需求激增，SK海力士正寻求韩国本土探针卡供应商。探针卡是HBM晶圆测试与堆叠良率验证的关键耗材，需求随HBM层数增加而上升；本土化采购有助于缩短交期、降低测试成本，也带动韩国半导体设备与耗材供应链受益。",
       "source": "Digitimes",
       "url": "https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-probe.html",
       "heat": 13,
@@ -78,8 +78,8 @@
     },
     {
       "rank": 7,
-      "title": "SK海力士拟停产128层NAND产线",
-      "summary": "TrendForce报道，SK海力士在投产约七年后计划逐步关停128层NAND产线，将资源转向企业级SSD等高价值产品。该产线停摆意味着旧制程产能退出，NAND供给结构向高层数堆叠集中，有助于缓解价格压力并提升单比特成本效率，也反映原厂正以产品组合优化应对AI驱动的企业级存储需求。",
+      "title": "SK海力士据报停产128层NAND产线",
+      "summary": "TrendForce报道，SK海力士在运行约七年后，正逐步关停128层NAND产线，将资源转向企业级SSD所需的高层数产品。该产线停产后，旧制程晶圆供给收缩，有助于缓解NAND价格下行压力，同时反映原厂正以制程升级替代单纯扩产来调节供需。",
       "source": "TrendForce",
       "url": "https://www.trendforce.com/news/2026/12/24/news-sk-hynix-reportedly-winds-down-128-layer-nand-production-after-seven-years-amid-enterprise-ssd-push/",
       "heat": 13,
@@ -91,7 +91,7 @@
     {
       "rank": 8,
       "title": "微软为Windows 11引入原生NVMe驱动",
-      "summary": "Tom's Hardware报道，微软将向Windows 11预览通道用户推送原生NVMe驱动，并同步改进伪SLC缓存盘的表现。新驱动可显著提升SSD性能并降低CPU占用，意味着操作系统层面对NVMe协议的支持从通用驱动转向深度优化，有望释放PCIe 5.0等高速SSD的实际带宽潜力。",
+      "summary": "Tom's Hardware报道，微软将向Windows 11引入原生NVMe驱动，显著提升SSD性能并降低CPU占用，同时针对pseudo-SLC缓存盘推出改进，已向Windows Insider推送。原生驱动替代通用驱动可减少I/O路径开销，对消费级与企业级SSD的实际读写表现和延迟有直接改善。",
       "source": "Tom's Hardware",
       "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
       "heat": 12,
@@ -102,20 +102,20 @@
     },
     {
       "rank": 9,
-      "title": "铠侠将NAND闪存送入太空轨道",
-      "summary": "Digitimes报道，铠侠将NAND闪存应用于太空在轨场景，并指出天基AI正暴露新的硬件瓶颈。太空环境对存储的抗辐射、可靠性与功耗提出更高要求，铠侠此举将NAND从消费与企业级延伸至航天与在轨计算市场，为存储厂商开辟高附加值细分赛道。",
-      "source": "Digitimes",
-      "url": "https://www.digitimes.com/news/a20261224VL216/hardware-kioxia-nand-flash-data-technology.html",
+      "title": "SK海力士128层V6 NAND产线不再投新晶圆",
+      "summary": "科创板日报消息称，SK海力士已不再向其128层V6 NAND生产线投入新晶圆，该产线将在既有晶圆完成制造后停产。这是继TrendForce报道后的进一步细节，意味着旧制程产能退出节奏明确，NAND供给结构向高层数、企业级SSD倾斜，对现货价格形成一定支撑。",
+      "source": "科创板日报",
+      "url": "https://finance.eastmoney.com/a/202612243963297443.html",
       "heat": 12,
       "mediaCount": 1,
-      "lang": "mix",
-      "pub": 1798093800000,
-      "region": "台"
+      "lang": "zh",
+      "pub": 1798093482000,
+      "region": "其他"
     },
     {
       "rank": 10,
-      "title": "三星与SK海力士存储长约延至七年",
-      "summary": "Digitimes报道，三星与SK海力士据称已将部分存储供应协议期限延长至七年，客户覆盖AI与终端厂商。长约拉长意味着原厂对未来产能的锁定程度加深，有助于平滑存储周期波动、稳定营收可见度，但也使中小客户更难获得配额，加剧现货市场紧张格局。",
+      "title": "三星与SK海力士据报将存储供应合约延长至七年",
+      "summary": "Digitimes报道，三星电子与SK海力士据报将存储供应合约期限延长至七年，与AI客户锁长约的趋势一致。长约化意味着DRAM与HBM的产能分配更早被锁定，现货市场可流通量减少，价格波动性或被放大，同时也提高了原厂未来数年的营收确定性。",
       "source": "Digitimes",
       "url": "https://www.digitimes.com/news/a20261224VL211/samsung-sk-hynix-2028-demand-technology.html",
       "heat": 12,
