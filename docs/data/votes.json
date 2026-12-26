@@ -1,55 +1,76 @@
 {
-  "updatedAt": "2026-12-26T12:38:42.745Z",
+  "updatedAt": "2026-12-26T13:32:39.791Z",
   "total": {
     "attention": 0,
     "ignore": 0
   },
   "items": [
     {
-      "id": "zafj2e",
-      "title": "美国AI公司扫描实体书训练大模型后销毁",
+      "id": "1rx4ozp",
+      "title": "马斯克预测明年AI将全面超越人类",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "13hvjas",
-      "title": "英伟达开源新AI智能体，代码可转3D场景",
+      "title": "英伟达开源智能体可将代码转为3D场景",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1czwtf8",
-      "title": "教皇利奥发圣诞呼吁：警惕AI与全球战争",
+      "id": "1pbtnkg",
+      "title": "AI视频独角兽Runway等转向机器人赛道",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "exzo1v",
-      "title": "新紫光3D近存大算力GPGPU芯片点亮",
+      "title": "新紫光3D近存GPGPU芯片天胜一号点亮",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "1m7tq03",
-      "title": "黑客借AI攻击银企直联账户，企业被盗数百万",
+      "title": "黑客借AI攻击银企直联账户盗划数百万",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "w39p9c",
-      "title": "Claude被曝删除科研数据，Anthropic员工承认中招",
+      "id": "1jdgpf2",
+      "title": "Anthropic被曝扫货850吨实体书投喂AI",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "rh4z14",
-      "title": "Grok Bot额度提前耗尽，马斯克称算力太烧钱",
+      "title": "Grok Bot额度提前耗尽 马斯克称算力太烧钱",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "9oygqf",
+      "title": "SpaceX太空数据中心获批 拟发百万颗卫星",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "fjfo9l",
+      "title": "韩国AI黑客事件泄露86万旅客数据",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1ukyuk1",
+      "title": "英伟达拟保留Vera Rubin服务器所有权",
       "board": "ai",
       "a": 0,
       "i": 0
@@ -57,55 +78,27 @@
     {
       "id": "bypc3g",
       "title": "英伟达暂停向东南亚四国交付AI服务器",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "9oygqf",
-      "title": "SpaceX太空数据中心获批，拟发射百万颗卫星",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1ukyuk1",
-      "title": "英伟达拟保留Vera Rubin服务器所有权并分租金",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1d7gmrc",
-      "title": "昇腾950DT千卡集群点亮，深圳算力平台上线",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1htmkg9",
-      "title": "22万块GB300训练20天，Grok单次成本约2.44亿美元",
+      "id": "1d7gmrc",
+      "title": "昇腾950DT千卡集群点亮 深圳平台上线",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "1uo9uqg",
-      "title": "博通AI芯片收入同比猛增245%，Q4超预期",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1fsjgrx",
-      "title": "美国芯片限制写入法律，矛头直指中国AI",
+      "title": "博通AI芯片收入同比猛增245%",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "1ieo53a",
-      "title": "中国移动成立智算公司，注册资本530亿元",
+      "title": "中国移动成立智算公司 注册资本530亿元",
       "board": "compute",
       "a": 0,
       "i": 0
@@ -119,7 +112,21 @@
     },
     {
       "id": "88sar0",
-      "title": "沐曦：国产算力已过“可用”关口，2027供应链紧张",
+      "title": "沐曦：国产算力跨过“可用”关口",
+      "board": "compute",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "n372kg",
+      "title": "AMD RDNA 5编译器加入GFX13架构支持",
+      "board": "compute",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "pikj73",
+      "title": "英伟达否决Linux内核Open-IOV共享提案",
       "board": "compute",
       "a": 0,
       "i": 0
@@ -133,14 +140,21 @@
     },
     {
       "id": "1py91uq",
-      "title": "阿斯麦新一代EUV光刻机获台积电、三星承诺",
+      "title": "ASML新一代EUV获台积电、三星承诺采购",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "q8w8ao",
-      "title": "安徽半导体材料企业安德科铭二度冲刺IPO",
+      "title": "半导体材料企业安德科铭二度冲刺IPO，长鑫科技入股",
+      "board": "equipment",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "r047ac",
+      "title": "杰富瑞：半导体设备景气行情有望持续至2028年",
       "board": "equipment",
       "a": 0,
       "i": 0
@@ -154,7 +168,14 @@
     },
     {
       "id": "vzpe89",
-      "title": "赛微电子MEMS喷墨打印头通过客户验证并试产",
+      "title": "赛微电子MEMS喷墨打印头通过客户验证并启动试产",
+      "board": "equipment",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1rwk6xj",
+      "title": "ASML维持扩产计划，警告美国芯片管制或适得其反",
       "board": "equipment",
       "a": 0,
       "i": 0
@@ -167,43 +188,43 @@
       "i": 0
     },
     {
-      "id": "1j0unyr",
-      "title": "蔡司预警：中国成熟EUV商业化或需15年",
-      "board": "equipment",
-      "a": 0,
-      "i": 0
-    },
-    {
       "id": "19aedl8",
-      "title": "英特尔前CEO基辛格呼吁全面禁止对华出口DUV",
+      "title": "英特尔前CEO基辛格呼吁全面禁止对华出口DUV设备",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "1pow4dj",
-      "title": "中国半导体设备进口额创新高，光刻机采购反降",
+      "title": "中国半导体设备进口额创纪录，光刻机采购反降",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
-      "id": "kbt5s",
-      "title": "中国首条8英寸硅光产线90nm工艺无需EUV",
-      "board": "equipment",
+      "id": "1m0z2pb",
+      "title": "天胜一号GPGPU点亮：四层DRAM两层逻辑堆叠",
+      "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "fn3lsr",
-      "title": "埃科光电：半导体量检测已在部分先进制程初步应用",
+      "title": "埃科光电：半导体量检测已初步应用于先进制程",
+      "board": "logic",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1f4htce",
+      "title": "沐曦：明年全球半导体供应链非常紧张",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "1059dnp",
-      "title": "157亿元！A股巨头一天公告两大硅材料项目投资",
+      "title": "157亿元！A股巨头一天公告两大硅材料项目",
       "board": "logic",
       "a": 0,
       "i": 0
@@ -216,44 +237,23 @@
       "i": 0
     },
     {
-      "id": "ygnp10",
-      "title": "Intel Wildcat Lake登陆Mini-ITX桌面主板",
-      "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "fv59nw",
-      "title": "三星天安C5厂运营面板级封装产线，博通验证AI芯片工艺",
-      "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1p5psvv",
-      "title": "技嘉预告AORUS Z990 STEALTH DUO X ICE主板",
-      "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1043kdm",
-      "title": "七彩虹预览Z990主板，支持Intel Core Ultra 4与LGA1954",
+      "id": "10oa8xg",
+      "title": "西安奕材投建奕斯伟合肥硅材料基地项目",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "isxtde",
-      "title": "Linux移除冗余代码，多代AMD Ryzen获免费性能提升",
+      "title": "Linux移除冗余代码为多代Ryzen带来免费性能提升",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1mxhoyy",
-      "title": "星钥光子8英寸硅光量产线通线",
-      "board": "optical",
+      "id": "ygnp10",
+      "title": "Intel Wildcat Lake登陆Mini-ITX桌面主板",
+      "board": "logic",
       "a": 0,
       "i": 0
     },
@@ -273,42 +273,42 @@
     },
     {
       "id": "1k9p4wd",
-      "title": "羲禾科技科创板上市 硅光芯片厂商",
+      "title": "羲禾科技科创板上市，硅光芯片第三方第一",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
-      "id": "fol7z3",
-      "title": "先导国贸厦门基地设备入场安装",
+      "id": "a7wppf",
+      "title": "先导国贸厦门基地设备入场，布局光模块产业链",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
-      "id": "swg053",
-      "title": "机构调研：硅片供不应求 光模块龙头回应",
+      "id": "186v85m",
+      "title": "Tower半导体Q3业绩推动光子业务扩张",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
       "id": "1opcnm7",
-      "title": "出光兴产拟2029年量产EO聚合物",
+      "title": "出光兴产拟2029年商业化光通信EO聚合物",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
       "id": "16fj5l0",
-      "title": "华工科技800G/1.6T光模块批量交付",
+      "title": "华工科技：800G和1.6T光模块已批量交付",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1v0md0a",
-      "title": "外媒关注光模块成中美芯片博弈筹码",
+      "id": "802jju",
+      "title": "全国首条8英寸硅光量产线在苏州通线",
       "board": "optical",
       "a": 0,
       "i": 0
@@ -321,22 +321,22 @@
       "i": 0
     },
     {
-      "id": "5295yg",
+      "id": "1vjo5rt",
+      "title": "华润微：新一代光模块电源驱动模块开发基本完成",
+      "board": "optical",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1p5ie7s",
       "title": "芯片市场迷雾未散，基板产能为何订到十年后",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1y4zgo4",
-      "title": "长电科技江阴厂区起火，公司称影响较小",
-      "board": "packaging",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "12lxzt2",
-      "title": "美光入股Wolfspeed，封装投产前先省利息",
+      "id": "fv59nw",
+      "title": "三星天安C5厂运营面板级封装产线，博通验证下一代AI芯片",
       "board": "packaging",
       "a": 0,
       "i": 0
@@ -349,64 +349,71 @@
       "i": 0
     },
     {
-      "id": "dfh2xt",
-      "title": "三佳科技：先进封装新品研发进展符合预期",
+      "id": "znb3e6",
+      "title": "三星新一代移动芯片改用并排封装以改善散热",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
-      "id": "fjjeeq",
-      "title": "三星玻璃基板通过博通初评，完成封装可靠性验证",
+      "id": "xciqmh",
+      "title": "长电科技回应子公司厂房火情：无人员伤亡，全年影响较小",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
-      "id": "zwiyu6",
-      "title": "美光250亿美元投建美国首座HBM先进封装工厂",
+      "id": "qxb61w",
+      "title": "芯片检测与先进封装设备需求上升，KLA与Camtek或受益",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
-      "id": "o3sdg4",
-      "title": "三星移动芯片从垂直堆叠转向并排封装以解决散热",
-      "board": "packaging",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "17eqcvi",
+      "id": "1ybyca1",
       "title": "睿熙科技嘉兴智造基地投产，光芯片封装产能落地",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
-      "id": "mcztoy",
-      "title": "长鑫科技首展LPDDR6并宣布G5平台量产",
-      "board": "storage",
+      "id": "nxz5dt",
+      "title": "Qnity扩大台湾布局以满足AI芯片需求",
+      "board": "packaging",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "17ft824",
+      "title": "美光拟投250亿美元在纽约建存储封装厂",
+      "board": "packaging",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "4n2khd",
+      "title": "什么是Chiplet，为何对博通如此重要",
+      "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "1rjb4gh",
-      "title": "三星与SK海力士HBM4E竞赛差距收窄",
+      "title": "2026年回顾：三星HBM4E追赶SK海力士",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
       "id": "1tzj25j",
-      "title": "三星SK海力士拟将产能转移东南亚",
+      "title": "三星、SK海力士拟将产能转向东南亚",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1bpzqv3",
-      "title": "存储三巨头长协延长至7年客户争抢供应",
+      "id": "17bor3o",
+      "title": "存储三巨头长协延长至7年，客户争相锁供",
       "board": "storage",
       "a": 0,
       "i": 0
@@ -419,29 +426,36 @@
       "i": 0
     },
     {
-      "id": "j4f8pp",
-      "title": "三星预测2030年KV缓存需求增近40倍",
+      "id": "jrv8pf",
+      "title": "法巴：NAND疲软蔓延，未来4-6季或跌60%-70%",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "t8ypz8",
-      "title": "美叫停SK海力士中国工厂设备运入",
+      "id": "1eb40jd",
+      "title": "新紫光智遨通3D近存GPGPU“天胜一号”点亮",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1o0dbq9",
-      "title": "SK海力士传结束128层NAND生产",
+      "id": "1c41ys6",
+      "title": "威刚董事长预计DRAM缺货持续至2030年",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "75tj26",
-      "title": "HBM4改变格局三星力争明年重夺第一",
+      "id": "vs1n9h",
+      "title": "韩媒：三星电子新年HBM营收有望登顶",
+      "board": "storage",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "dwvcey",
+      "title": "长鑫存储向腾讯供应200亿元DRAM",
       "board": "storage",
       "a": 0,
       "i": 0
