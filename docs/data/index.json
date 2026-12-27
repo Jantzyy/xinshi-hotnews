@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T00:37:32.438Z",
+  "updatedAt": "2026-12-27T06:08:09.154Z",
   "boards": [
     {
       "key": "storage",
@@ -11,19 +11,19 @@
       "key": "optical",
       "name": "光通信",
       "desc": "光模块、硅光、CPO 与光互连",
-      "count": 10
+      "count": 6
     },
     {
       "key": "packaging",
       "name": "封装",
       "desc": "先进封装、Chiplet 与测试",
-      "count": 10
+      "count": 5
     },
     {
       "key": "equipment",
       "name": "设备与材料",
       "desc": "半导体设备、光刻、材料与零部件",
-      "count": 10
+      "count": 5
     },
     {
       "key": "compute",
