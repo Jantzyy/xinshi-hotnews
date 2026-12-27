@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-27T12:38:31.357Z",
+  "updatedAt": "2026-12-27T13:44:59.251Z",
   "total": {
     "attention": 0,
     "ignore": 0
   },
   "items": [
     {
-      "id": "r5f5m4",
-      "title": "日本年度流行语“gyurareru”：因AI丢工作",
+      "id": "1d5j5o4",
+      "title": "限速与“大睡”：AI时代的囚徒困境",
       "board": "ai",
       "a": 0,
       "i": 0
@@ -21,28 +21,35 @@
     },
     {
       "id": "1w390g3",
-      "title": "美国新法案拟要求下载特定AI模型须身份核验",
+      "title": "美国法案拟要求下载特定AI模型须身份核验",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "668we8",
-      "title": "SK海力士提前量产8层HBM4E，称性能优于三星",
+      "title": "SK海力士提前量产8层HBM4E，强调性能领先三星",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1r1kli7",
-      "title": "首尔大学教授称科研成果被Anthropic使用，停用Claude",
+      "id": "1ozjb7v",
+      "title": "感知AI芯片厂商中星微科创板IPO获受理",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "kikj2s",
-      "title": "境内外多个数据中心项目停建，AI基建扩张受限",
+      "title": "境内外多个数据中心项目停建，AI基建扩张遇约束",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "8gc72v",
+      "title": "SK海力士提前启动HBM4E量产，AI内存竞赛升温",
       "board": "ai",
       "a": 0,
       "i": 0
@@ -55,120 +62,99 @@
       "i": 0
     },
     {
-      "id": "ueuknn",
-      "title": "Meta Muse用户十天达70万，算力不足致故障",
+      "id": "hjbt0m",
+      "title": "国家数据局：我国智算规模达308万PFLOPS",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1n9pk73",
-      "title": "李在明力推国产AI：一个韩国AI胜过十个Claude",
+      "id": "175uq8s",
+      "title": "MiniMax模型设计出55nm AI加速器，能效称超RTX PRO 6000",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "atrvsq",
-      "title": "Anthropic被曝从东亚扫货850吨实体书投喂AI",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "bypc3g",
-      "title": "英伟达暂停向东南亚四国交付AI服务器",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "q5b133",
-      "title": "国产AI产业比拼转向“Token产出效率”",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "9oygqf",
-      "title": "SpaceX太空数据中心获批，拟发射至多100万颗卫星",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1wfij2f",
-      "title": "具身智能芯片融资升温，国产GPU密集下场",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "befgoo",
-      "title": "昇腾950DT千卡集群点亮，深圳算力平台上线",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "exzo1v",
+      "id": "y8wy4w",
       "title": "新紫光3D近存GPGPU芯片“天胜一号”点亮",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1msdy77",
-      "title": "中星微科创板IPO获受理，拟募资38.5亿元",
+      "id": "bypc3g",
+      "title": "广东发布算力发展规划 英伟达暂停向东南亚四国交付AI服务器",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1uo9uqg",
-      "title": "博通AI芯片收入同比增245%，Q4业绩指引超预期",
+      "id": "9oygqf",
+      "title": "SpaceX太空数据中心获批 拟发射至多100万颗卫星",
+      "board": "compute",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "befgoo",
+      "title": "昇腾950DT千卡集群点亮 深圳龙岗算力平台上线",
+      "board": "compute",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "zu9h1k",
+      "title": "机构：HBM需求不再高度依赖英伟达 三星海力士竞争加剧",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "1py91uq",
-      "title": "阿斯麦新一代EUV获台积电三星承诺",
-      "board": "equipment",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1h8sub",
-      "title": "华天先进联合设备材料商攻关2.5D封装",
-      "board": "equipment",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "kni6h3",
-      "title": "美法案或致343台光刻机无法维修",
+      "title": "ASML新一代EUV获台积电、三星承诺",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "puy93o",
-      "title": "美国国会通过更严对华芯片出口管制",
+      "title": "美国国会通过更严格对华芯片出口管制",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
-      "id": "108znv2",
-      "title": "台媒称中国光刻机DUV与EUV双线突破",
+      "id": "kni6h3",
+      "title": "美管制若落地 中国343台光刻机或无法维修",
+      "board": "equipment",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "12nks2h",
+      "title": "金海通8.5亿元可转债获批 12月28日申购",
+      "board": "equipment",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1g0xm6t",
+      "title": "美芯片管制法案通过 ASML称暂不影响运营",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "1e4n10k",
-      "title": "真空系统吸气材料市场受产能扩张拉动",
+      "title": "真空系统吸气材料市场受晶圆扩产拉动上调",
+      "board": "equipment",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1tynzpu",
+      "title": "2.5D封装协同：华天先进联合设备材料商研发",
       "board": "equipment",
       "a": 0,
       "i": 0
@@ -189,28 +175,28 @@
     },
     {
       "id": "1rwk6xj",
-      "title": "阿斯麦维持扩产计划并警告管制反噬",
+      "title": "ASML维持扩产计划 警告美管制或适得其反",
       "board": "equipment",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "rpl9qp",
-      "title": "二向色光学镀膜市场受半导体仪器需求拉动",
-      "board": "equipment",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "y8wy4w",
-      "title": "新紫光3D近存大算力GPGPU芯片“天胜一号”点亮",
-      "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "1ipdr2j",
       "title": "国产CMP装备通过多客户端先进制程验证",
+      "board": "logic",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "86hoo9",
+      "title": "分析：美国芯片管制对台积电影响有限",
+      "board": "logic",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1jismxu",
+      "title": "Intel Core 2000 Raptor Lake-S规格曝光",
       "board": "logic",
       "a": 0,
       "i": 0
@@ -224,14 +210,7 @@
     },
     {
       "id": "1jlm90b",
-      "title": "Linux 7.5性能工具加入AMD Zen 6指标",
-      "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1n7thly",
-      "title": "感知AI芯片企业科创板IPO获受理",
+      "title": "Linux 7.5性能工具加入AMD Zen 6指标，适配Diamond Rapids与Nova Lake",
       "board": "logic",
       "a": 0,
       "i": 0
@@ -252,14 +231,7 @@
     },
     {
       "id": "pzk0vh",
-      "title": "台积电占晶圆代工75%份额 三大客户依赖",
-      "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1st4xiw",
-      "title": "应大厂要求降低堆叠层数 HBM产量增50%",
+      "title": "台积电占晶圆代工75%份额，Nvidia、AMD、苹果依赖",
       "board": "logic",
       "a": 0,
       "i": 0
@@ -279,8 +251,8 @@
       "i": 0
     },
     {
-      "id": "1sjdsm2",
-      "title": "77只银行理财产品获配羲禾科技",
+      "id": "194akps",
+      "title": "星钥光子8英寸硅光量产线通线",
       "board": "optical",
       "a": 0,
       "i": 0
@@ -294,7 +266,7 @@
     },
     {
       "id": "zd0j4h",
-      "title": "黄仁勋回归后报喜 CPO出货带动16强",
+      "title": "黄仁勋回归报喜 CPO出货带动16强",
       "board": "optical",
       "a": 0,
       "i": 0
@@ -314,13 +286,6 @@
       "i": 0
     },
     {
-      "id": "z8rioy",
-      "title": "127家机构调研中际旭创",
-      "board": "optical",
-      "a": 0,
-      "i": 0
-    },
-    {
       "id": "kcfb8e",
       "title": "Tower半导体Q3业绩推动光子业务扩张",
       "board": "optical",
@@ -329,7 +294,14 @@
     },
     {
       "id": "2mgsuk",
-      "title": "国内首条8英寸90纳米专业化硅光产线启用",
+      "title": "国内首条8英寸90纳米硅光产线启用",
+      "board": "optical",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1taal81",
+      "title": "中国8英寸硅光量产线通线 年产6万片",
       "board": "optical",
       "a": 0,
       "i": 0
@@ -337,6 +309,27 @@
     {
       "id": "htwe3i",
       "title": "江城实验室先进封装产业化基地主厂房封顶",
+      "board": "packaging",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "hx2f3n",
+      "title": "先进封装设备商恩纳基启动北交所IPO",
+      "board": "packaging",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1c1zt9d",
+      "title": "三星上调德州芯片计划上限至1330亿美元",
+      "board": "packaging",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1fhph4y",
+      "title": "SK海力士8层32GB HBM4E提前量产",
       "board": "packaging",
       "a": 0,
       "i": 0
@@ -350,42 +343,7 @@
     },
     {
       "id": "1rz99xy",
-      "title": "英伟达HBM采购占比将跌破半数 定制化成关键",
-      "board": "packaging",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "19h6jj0",
-      "title": "圣泉集团万吨级再扩产 加码封装材料",
-      "board": "packaging",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1tynzpu",
-      "title": "华天先进与设备商材料商联合研发2.5D封装",
-      "board": "packaging",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1fawjk4",
-      "title": "SK海力士提前量产HBM4E 8层 32GB产品",
-      "board": "packaging",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "m11y8z",
-      "title": "日载板龙头订单排至2035年 台厂承接外溢",
-      "board": "packaging",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "5295yg",
-      "title": "芯片市场迷雾未散 基板产能为何订到十年后",
+      "title": "英伟达HBM采购占比将跌破半数 定制化成下一代关键",
       "board": "packaging",
       "a": 0,
       "i": 0
@@ -399,42 +357,63 @@
     },
     {
       "id": "fv59nw",
-      "title": "三星天安C5厂运营面板级封装产线 博通验证工艺",
+      "title": "三星天安C5厂运营面板级封装产线 博通验证下一代AI芯片",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
+      "id": "m70ren",
+      "title": "Qnity Electronics投3800万美元扩建台湾半导体研发制造",
+      "board": "packaging",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "9vo5xh",
+      "title": "SK海力士HBM4E量产：32GB、16Gbps、能效提升20%",
+      "board": "storage",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1wlsddt",
+      "title": "英伟达HBM需求份额明年预计降至43%",
+      "board": "storage",
+      "a": 0,
+      "i": 0
+    },
+    {
       "id": "1mdg9t",
-      "title": "NAND闪存走向定制化，存储原厂转向客户协同设计",
+      "title": "NAND闪存走向定制化",
+      "board": "storage",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "4plo36",
+      "title": "Omdia：2027年HBM价格或涨50%至90%",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
       "id": "1pgefdr",
-      "title": "10月DRAM价格再创新高，机构预计四季度涨势延续",
+      "title": "10月DRAM价格再创新高，四季度涨价延续",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "6jcrhc",
-      "title": "Omdia：2027年HBM价格或涨50%-90%，英伟达份额降至43%",
-      "board": "storage",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "z6d6u4",
-      "title": "HBM4E成本高企，SK海力士改用12nm工艺缩减容量",
+      "id": "z5ixjc",
+      "title": "美光HBM 2027年产能售罄，SK海力士提前量产HBM4E",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
       "id": "14kwuay",
-      "title": "SK海力士优先8层HBM4E，HBM产出最高提升50%",
+      "title": "SK海力士8层HBM4E提前量产，HBM产出最高提升50%",
       "board": "storage",
       "a": 0,
       "i": 0
@@ -448,21 +427,7 @@
     },
     {
       "id": "k5h156",
-      "title": "三星推动HBM供应多元化，称明年市占率将登顶",
-      "board": "storage",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "t8ypz8",
-      "title": "SK海力士营业利润率72%，创纪录居全球第一",
-      "board": "storage",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "lgg8ld",
-      "title": "机构：HBM需求不再高度依赖英伟达，三星海力士竞争加剧",
+      "title": "三星分散HBM供应，称明年份额将登顶",
       "board": "storage",
       "a": 0,
       "i": 0
