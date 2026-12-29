@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:37:35.054Z",
+  "updatedAt": "2026-12-29T18:37:43.087Z",
   "boards": [
     {
       "key": "storage",
@@ -35,7 +35,7 @@
       "key": "logic",
       "name": "逻辑芯片",
       "desc": "CPU、制程节点与晶圆代工",
-      "count": 10
+      "count": 9
     },
     {
       "key": "ai",
