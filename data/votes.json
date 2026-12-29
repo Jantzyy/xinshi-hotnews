@@ -1,55 +1,69 @@
 {
-  "updatedAt": "2026-12-29T06:39:15.514Z",
+  "updatedAt": "2026-12-29T07:53:21.720Z",
   "total": {
     "attention": 0,
     "ignore": 0
   },
   "items": [
     {
-      "id": "oezu7o",
-      "title": "英伟达重组AI芯片核心测试部门",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
       "id": "zpzeke",
-      "title": "上海：提升AI电脑、AI手机市占率",
+      "title": "上海：提升AI电脑、AI手机等产品市占率",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "zbd6qz",
-      "title": "Mistral AI披露数据泄露事件",
+      "title": "Mistral AI披露数据泄露，要求用户轮换凭证",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1j91pzo",
-      "title": "蚂蚁具身智能公司融资8.99亿美元",
+      "id": "i0f83s",
+      "title": "蚂蚁具身智能公司完成8.99亿美元融资",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1py6pzc",
-      "title": "摩尔线程拟发布MTT S6000等新品",
+      "id": "884ejr",
+      "title": "解读国内首部人工智能法的四个“时间”",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
-      "id": "114fal7",
-      "title": "OpenAI新功能支持iPhone直接开发App",
+      "id": "1tts4lh",
+      "title": "刘强东启动“涅槃计划”力保京东一线岗位",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "5qsu66",
+      "title": "摩尔线程计划实现AI算力供应链全面国产化",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1d6y2lh",
+      "title": "英伟达将于2027年推出2万亿参数Nemotron模型",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "19wct99",
-      "title": "大模型进入芯片设计，国产EDA迎机会",
+      "title": "大模型进入芯片设计，国产EDA迎来机会",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "ngizz9",
+      "title": "消息称英伟达重组AI芯片测试部门",
       "board": "ai",
       "a": 0,
       "i": 0
@@ -62,99 +76,99 @@
       "i": 0
     },
     {
-      "id": "17m9upe",
-      "title": "上海：2028年孵化AI创新企业3000家",
-      "board": "ai",
+      "id": "ra22vc",
+      "title": "小鹏官宣芯片公司极睿智芯，易斌任负责人",
+      "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "w7m1b1",
-      "title": "境内发现针对AI开发环境的木马",
-      "board": "ai",
+      "id": "t3p88i",
+      "title": "摩尔线程发布新一代GPU及十万卡集群方案",
+      "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "2hpw0y",
-      "title": "摩尔线程将发布新一代旗舰GPU MTT S6000及十万卡智算集群方案",
+      "id": "gw0z8w",
+      "title": "三星电机据称通过博通玻璃基板测试",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "13p9n54",
-      "title": "韩国RTX 5090走私案引发美国出口管制风险",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "ypk7d8",
-      "title": "AI芯片越做越大 台积电、三星争相改圆为方",
+      "title": "韩国RTX 5090走私案凸显出口管制风险",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "1t7oc3b",
-      "title": "新加坡首度起诉Megaspeed 涉非法转移搭载Nvidia芯片服务器",
+      "title": "新加坡起诉Megaspeed涉非法转移英伟达服务器",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "1qi3xg0",
-      "title": "华为昇腾明年出货目标超200万颗 多家AI企业扩大适配",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1bi8pzi",
-      "title": "英伟达重组SLT部门 应对GPU设计复杂度与年度迭代压力",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1po6z6i",
-      "title": "国家计算机病毒应急处理中心预警：境内发现针对AI开发环境的木马病毒",
+      "title": "华为昇腾明年出货目标超200万颗",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "1bwznre",
-      "title": "腾讯拟与燧原科技达成AI芯片合作至2028年",
+      "title": "腾讯拟与燧原科技达成至2028年AI芯片合作",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "2hfxyq",
-      "title": "Nvidia占HBM需求份额2027年将跌破50%",
+      "title": "英伟达HBM需求占比2027年将跌破50%",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "b7gglh",
-      "title": "Nvidia AI芯片或消耗全球9% EUV产能 HBM占大半需求",
+      "id": "1bi8pzi",
+      "title": "英伟达重组SLT部门应对GPU迭代压力",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1mxe041",
-      "title": "Lam Research印度硅零部件工厂获经济特区地位",
+      "id": "1re9q70",
+      "title": "英伟达AI芯片将占全球EUV产能8%-9%",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
-      "id": "109ezlo",
-      "title": "估算：Nvidia AI芯片存储用EUV产能已超GPU",
+      "id": "1rcm9u7",
+      "title": "安徽发布前沿材料产业三年行动方案",
+      "board": "equipment",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1mxe041",
+      "title": "泛林印度硅零部件工厂获经济特区地位",
+      "board": "equipment",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1sfo50q",
+      "title": "中芯国际旗下基金投资一家光刻机企业",
+      "board": "equipment",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "b7gglh",
+      "title": "英伟达AI芯片或吃掉全球9%EUV产能",
       "board": "equipment",
       "a": 0,
       "i": 0
@@ -167,36 +181,15 @@
       "i": 0
     },
     {
-      "id": "oq2rco",
-      "title": "集微咨询发布2026年高k介质抛光液行业报告",
-      "board": "equipment",
-      "a": 0,
-      "i": 0
-    },
-    {
       "id": "2amhbm",
-      "title": "中国半导体设备进口额创新高，光刻机采购反降",
-      "board": "equipment",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1ir9f34",
-      "title": "量测与检测成半导体良率关键环节",
+      "title": "中国半导体设备进口额创新高，光刻机反降",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
       "id": "mfne7b",
-      "title": "三星将于2月评估S&S TECH的EUV掩模版",
-      "board": "equipment",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1tt1p5d",
-      "title": "华为六重图案化挖掘DUV潜力探索1.4nm",
+      "title": "三星2月评估S&S TECH的EUV掩模版",
       "board": "equipment",
       "a": 0,
       "i": 0
@@ -209,71 +202,78 @@
       "i": 0
     },
     {
+      "id": "brb7tq",
+      "title": "英特尔High-NA EUV采购领先，2029年底达8台",
+      "board": "equipment",
+      "a": 0,
+      "i": 0
+    },
+    {
       "id": "9mvny3",
-      "title": "台积电回应先进制程涨价传闻 重申不评论价格",
+      "title": "台积电回应先进制程涨价传闻：不评论价格",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1twz375",
-      "title": "成熟制程代工报价明年一季度或上涨两成",
+      "id": "1m66le2",
+      "title": "成熟制程涨价蔓延 部分报价明年一季度或升两成",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
-      "id": "ngizz9",
-      "title": "消息称英伟达重组AI芯片测试部门",
+      "id": "1e6dja7",
+      "title": "传台积电先进制程明年拟再涨价5%至10%",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "18cr8d9",
-      "title": "Arm：agentic AI将加速CPU需求增长",
+      "title": "Arm：agentic AI将加速CPU需求 部署节奏是关键",
+      "board": "logic",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "18borca",
+      "title": "昇腾代工厂开工率达97% 明年出货目标超200万颗",
+      "board": "logic",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "m0e246",
+      "title": "台积电2027年涨价方案传定案",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "1g7yxdy",
-      "title": "代工产能调配叠加出口管制 国产设计承接溢出",
+      "title": "代工产能调配叠加出口管制 国产设计承接需求溢出",
+      "board": "logic",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "142xai6",
+      "title": "中国台湾成熟制程代工价明年一季度或涨两成",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "gwyxev",
-      "title": "SemiAnalysis展望2027：CPU出货增速或比肩GPU",
+      "title": "SemiAnalysis展望2027：CPU出货增速有望比肩GPU",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
-      "id": "14xwtea",
-      "title": "芯片元器件涨价函集中生效 AI配套挤压晶圆排产",
-      "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "de9j2",
-      "title": "面板级封装2027年或提速 台积电评估CoPoS设备",
-      "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "fgt5dn",
-      "title": "中芯联合创始人：中国晶片制造落后台积电五六年",
-      "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1lapdtg",
-      "title": "三星斥资1330亿美元扩大美国芯片制造基地",
+      "id": "2q3l4w",
+      "title": "成熟制程代工明年首季传涨两成 联电力积电受惠",
       "board": "logic",
       "a": 0,
       "i": 0
@@ -350,14 +350,14 @@
     },
     {
       "id": "rwzns5",
-      "title": "AI芯片尺寸激增，台积电三星竞逐方形载板",
+      "title": "AI芯片越做越大 台积电三星竞逐面板级封装",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "6r5fz2",
-      "title": "台积电传2027年一季度先进制程涨价5%-10%",
+      "title": "台积电传2027年一季度先进制程涨价5%至10%",
       "board": "packaging",
       "a": 0,
       "i": 0
@@ -370,36 +370,36 @@
       "i": 0
     },
     {
-      "id": "1o4t9v1",
-      "title": "中国首条8英寸硅光子产线启用，规划2027年初投产",
+      "id": "9ubc1n",
+      "title": "华天科技推进2.5D技术平台规模化量产",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "eg2ibf",
-      "title": "台积电三星推进面板级封装，先进封装转向方形载体",
+      "title": "台积电三星推进面板级封装 转向方形载体",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "1ql3baj",
-      "title": "面板级封装或2027年提速，台积电评估CoPoS设备",
+      "title": "面板级封装有望2027年提速 台积电评估CoPoS设备",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
-      "id": "k9sgiv",
-      "title": "荷兰禁令升级，芯片封装设备出口受限",
+      "id": "1ujmm19",
+      "title": "Foundry 2.0三季度营收达1090亿美元",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1asgjdp",
-      "title": "电标院谈芯粒：以标准引领产业高质量发展",
+      "id": "1l89s7m",
+      "title": "海极半导体宣布TGV玻璃基批量交付",
       "board": "packaging",
       "a": 0,
       "i": 0
