@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-29T07:28:59.488Z",
+  "updatedAt": "2026-12-29T12:37:35.054Z",
   "boards": [
+    {
+      "key": "storage",
+      "name": "存储芯片",
+      "desc": "DRAM、NAND、HBM 与新型存储",
+      "count": 10
+    },
+    {
+      "key": "optical",
+      "name": "光通信",
+      "desc": "光模块、硅光、CPO 与光互连",
+      "count": 10
+    },
     {
       "key": "packaging",
       "name": "封装",
