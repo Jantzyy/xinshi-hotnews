@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:38:35.610Z",
+  "updatedAt": "2026-12-30T06:55:15.721Z",
   "total": {
     "attention": 0,
     "ignore": 0
@@ -27,8 +27,8 @@
       "i": 0
     },
     {
-      "id": "1qprlqd",
-      "title": "英国招聘巨头称AI正“吞噬”就业岗位",
+      "id": "yw3zqf",
+      "title": "印度要求银行模拟AI网络攻击",
       "board": "ai",
       "a": 0,
       "i": 0
@@ -36,13 +36,6 @@
     {
       "id": "7gc4v",
       "title": "Nature研究：大模型幻觉引文2025年或超12万条",
-      "board": "ai",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1p3j1d8",
-      "title": "东京电子等扩产晶圆探针台，AI测试需求驱动",
       "board": "ai",
       "a": 0,
       "i": 0
@@ -63,84 +56,91 @@
     },
     {
       "id": "1cljbpj",
-      "title": "马斯克、奥尔特曼等AI掌门将出席美国国会听证",
+      "title": "马斯克、奥特曼等AI掌门将出席美国国会听证",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "19fduwz",
-      "title": "甲骨文举债至多160亿美元采购OpenAI芯片",
+      "title": "甲骨文借款160亿美元采购OpenAI Jalapeño芯片",
+      "board": "ai",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "z5y70r",
+      "title": "Sand.ai发布MAGI-2.5，定价与MAGI-2一致",
       "board": "ai",
       "a": 0,
       "i": 0
     },
     {
       "id": "hb68iq",
-      "title": "谷歌TPU产量明年或追平英伟达AI GPU",
+      "title": "谷歌AI芯片产量明年或将追平英伟达",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1bqjmpc",
-      "title": "摩尔线程创始人：中美AI算力差距约1:7",
-      "board": "compute",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "vdi8jj",
-      "title": "摩尔线程MTT S180游戏GPU配96GB显存",
+      "id": "1237b3q",
+      "title": "摩尔线程发布MTT T1000推理GPU与超节点",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "ibdr5w",
-      "title": "谷歌TPU 2027年产量据报追平英伟达",
+      "title": "谷歌TPU产量2027年或追平英伟达",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1p9231o",
-      "title": "摩尔线程发布S6000，瞄准十万卡集群",
+      "id": "djegoi",
+      "title": "现代汽车在硅谷推进L4自动驾驶与英伟达合作",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1uv8kqt",
-      "title": "摩尔线程发布十余款智算产品，开发者破百万",
+      "id": "12huyqe",
+      "title": "摩尔线程发布S6000并瞄准十万卡集群",
+      "board": "compute",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1vgwcte",
+      "title": "博通拟向甲骨文提供157亿美元融资",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "3e5c2e",
-      "title": "英伟达AI芯片将消耗全球约9% EUV产能",
+      "title": "英伟达AI芯片将消耗全球约9%EUV产能",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "iawv32",
-      "title": "AMD与Intel数据中心AI加速器竞争升温",
+      "title": "AMD与Intel数据中心竞争升温",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
-      "id": "179fqiy",
-      "title": "定制AI芯片2027年出货或超英伟达GPU",
+      "id": "za9kjv",
+      "title": "摩尔线程发布十余款智算产品",
       "board": "compute",
       "a": 0,
       "i": 0
     },
     {
       "id": "n4cenu",
-      "title": "韩国BNK金融引入FuriosaAI国产AI芯片服务器",
+      "title": "韩国BNK金融引入国产AI芯片服务器",
       "board": "compute",
       "a": 0,
       "i": 0
@@ -148,6 +148,13 @@
     {
       "id": "6cm2w",
       "title": "中微公司Nanova刻蚀设备全球出货突破2000个反应腔",
+      "board": "equipment",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1p3j1d8",
+      "title": "Tokyo Electron与Tokyo Seimitsu扩产晶圆探针台",
       "board": "equipment",
       "a": 0,
       "i": 0
@@ -167,29 +174,29 @@
       "i": 0
     },
     {
-      "id": "p3s3kw",
-      "title": "ChipMOS投资2.278亿新台币入股Jtron强化设备技术",
-      "board": "equipment",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "y6r8l6",
-      "title": "TrendForce：2026年中国芯片自给进展与EUV动向",
-      "board": "equipment",
-      "a": 0,
-      "i": 0
-    },
-    {
       "id": "r6fmwd",
-      "title": "中芯国际关联基金投资国产光刻初创企业",
+      "title": "中芯国际关联基金投资国产光刻机初创企业",
       "board": "equipment",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1o5ckit",
-      "title": "传三星与SK海力士拟暂停NAND扩产转向产线升级",
+      "id": "v1lqzl",
+      "title": "华为公布密集布线芯片工艺专利，探索DUV光刻路线",
+      "board": "equipment",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1vdc2pu",
+      "title": "三星为西安NAND厂订购1570万美元设备，出口许可待续",
+      "board": "equipment",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "jy5bin",
+      "title": "昂坤半导体完成10亿元战略融资",
       "board": "equipment",
       "a": 0,
       "i": 0
@@ -224,7 +231,7 @@
     },
     {
       "id": "l129ce",
-      "title": "SK海力士招募Intel人才，sHBM或延伸至服务器CPU",
+      "title": "SK海力士招募英特尔背景人才，sHBM或延伸至服务器CPU",
       "board": "logic",
       "a": 0,
       "i": 0
@@ -237,13 +244,6 @@
       "i": 0
     },
     {
-      "id": "1ywqr69",
-      "title": "年度盘点：涨价、缺货、扩产搅动半导体产业链",
-      "board": "logic",
-      "a": 0,
-      "i": 0
-    },
-    {
       "id": "18v9q6e",
       "title": "英伟达将消耗全球近9%的EUV产能",
       "board": "logic",
@@ -251,99 +251,113 @@
       "i": 0
     },
     {
-      "id": "yiowm6",
-      "title": "中国首条8英寸90nm硅光量产线通线",
+      "id": "eocymd",
+      "title": "地平线确认星空6P芯片正常生产发货",
       "board": "logic",
       "a": 0,
       "i": 0
     },
     {
-      "id": "ahl1fa",
-      "title": "中国电信联合中兴完成全球首次6G 50Gb/s前传光模块试验",
-      "board": "optical",
+      "id": "nv272p",
+      "title": "三星代工公布2nm SF2较3nm SF3性能提升",
+      "board": "logic",
       "a": 0,
       "i": 0
     },
     {
       "id": "3fvuns",
-      "title": "IDM厂商抢补InP缺口，台湾厂商卡位硅光竞争",
+      "title": "IDM厂商抢补InP缺口，台厂卡位硅光",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
       "id": "ki5l0b",
-      "title": "DIGITIMES：2027下半年光短缺集中于高功率激光器与3nm DSP",
+      "title": "DIGITIMES：2027下半年缺货集中于高功率激光器与3nm DSP",
+      "board": "optical",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "w2cqf",
+      "title": "光模块涨价传闻发酵，多家A股公司回应",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
       "id": "1jke2ww",
-      "title": "长飞光纤拟出资3.51亿元设立光通信产业并购基金",
+      "title": "长飞光纤拟出资3.51亿元设立光通信并购基金",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
       "id": "wu9uui",
-      "title": "DSP供应趋紧推升光模块价格，1.6T模块报价最高涨30%",
+      "title": "DSP供应趋紧，1.6T光模块报价最高涨30%",
+      "board": "optical",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "yiowm6",
+      "title": "中国首条8英寸90nm硅光量产线通线",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
       "id": "hypdvg",
-      "title": "硅光逼近电光转换里程碑，ASE瞄准2027年供应链",
+      "title": "硅光逼近电光转换里程碑，ASE瞄准2027供应链",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
       "id": "1ynu01d",
-      "title": "台湾经济部目标2029年12.8Tbps硅光模块、2031年市占50%",
+      "title": "台湾目标2029年推出12.8Tbps硅光模块",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1uaniw6",
-      "title": "空芯光纤新进展：首次同步开展时频信号与大容量通信现网验证",
+      "id": "zojkp7",
+      "title": "芯片缺货贯穿年末，光模块现货涨10%",
       "board": "optical",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1tr540z",
-      "title": "MetaOptics与德州大学奥斯汀分校合作推进CPO玻璃基超透镜项目",
+      "id": "vtfsgb",
+      "title": "中国电信完成全球首次6G前传50Gb光模块试验",
       "board": "optical",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1h2t6pt",
+      "title": "渝企芯片封装“铜代银”突破降本路径",
+      "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "wcluj4",
-      "title": "CG Semi扩产先进封装，日产能目标1450万颗",
+      "title": "CG Semi扩产先进封装 日产能目标1450万颗",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "6r5fz2",
-      "title": "台积电据报2027年一季度先进制程涨价5%-10%",
+      "title": "台积电传2027年一季度先进制程涨价5%至10%",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "1d9ta67",
-      "title": "生益科技拟68.8亿元建苏州第二工厂加码先进封装材料",
-      "board": "packaging",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "uox67k",
-      "title": "IDC预测2027年全球芯片收入达2.9万亿美元",
+      "title": "生益科技68.8亿建苏州第二工厂加码先进封装材料",
       "board": "packaging",
       "a": 0,
       "i": 0
@@ -351,13 +365,6 @@
     {
       "id": "11kk4l9",
       "title": "珠海规划150亿元先进封装项目",
-      "board": "packaging",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "19js6e5",
-      "title": "海光信息回应Chiplet话题：深算四号采用多芯粒架构",
       "board": "packaging",
       "a": 0,
       "i": 0
@@ -371,70 +378,84 @@
     },
     {
       "id": "1iokdd2",
-      "title": "浙江芯片封测小巨人启动IPO，年产能超100亿颗",
+      "title": "浙江芯片封测小巨人启动IPO 年产能超100亿颗",
+      "board": "packaging",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "19js6e5",
+      "title": "海光信息深算四号采用多芯粒架构",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "1ppabr9",
-      "title": "Counterpoint：中介层成为弥合芯片互连鸿沟的关键",
+      "title": "Counterpoint解析插入层如何弥合封装鸿沟",
       "board": "packaging",
       "a": 0,
       "i": 0
     },
     {
       "id": "1jlacvc",
-      "title": "机构：2028年AI服务器ASIC HBM需求将激增35倍",
+      "title": "机构：2028年AI服务器ASIC用HBM需求将激增35倍",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "jitgm2",
+      "id": "1ijwilk",
+      "title": "君正股份推进3D DRAM及Wide I/O DRAM研发",
+      "board": "storage",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "1yo6oiw",
       "title": "美国国防部将长鑫存储移出“中国军事企业”名单",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "ei3vcc",
-      "title": "三星为西安NAND厂订购1570万美元设备 出口许可待续",
+      "id": "1ugyl5y",
+      "title": "韩国FADU获3530万美元eSSD控制器订单",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1fl7ldg",
-      "title": "2026回顾：存储需求飙升带动全球产能扩张",
+      "id": "1wfs2dt",
+      "title": "美国数据中心热潮推升DRAM需求前景",
+      "board": "storage",
+      "a": 0,
+      "i": 0
+    },
+    {
+      "id": "ei3vcc",
+      "title": "三星为西安工厂订购芯片设备，美国许可期限临近",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
       "id": "3ru6a9",
-      "title": "2026回顾：AI热潮推动三星、SK海力士、美光签多年期存储长约",
+      "title": "AI热潮推动三星、SK海力士、美光签多年期存储协议",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
       "id": "znyzrt",
-      "title": "一季度合约价：DRAM上涨3-8%，Flash下跌3-8%",
+      "title": "Q1合约价：DRAM上涨3-8%，NAND下跌3-8%",
       "board": "storage",
       "a": 0,
       "i": 0
     },
     {
-      "id": "1hcs4ns",
-      "title": "韩媒：长期供应协议或抑制明年DRAM价格涨幅",
-      "board": "storage",
-      "a": 0,
-      "i": 0
-    },
-    {
-      "id": "1eqtco2",
-      "title": "德明利推出PCIe Gen6企业级SSD 顺序读取28GB/s",
+      "id": "w2mtoh",
+      "title": "三星或超越SK海力士成为全球最大HBM供应商",
       "board": "storage",
       "a": 0,
       "i": 0

@@ -2,12 +2,12 @@
   "board": "packaging",
   "name": "封装",
   "desc": "先进封装、Chiplet 与测试",
-  "updatedAt": "2026-12-30T06:37:56.419Z",
+  "updatedAt": "2026-12-30T06:54:39.825Z",
   "items": [
     {
       "rank": 1,
-      "title": "IDM加速填补InP缺口，硅光封装竞争升温",
-      "summary": "Digitimes报道，IDM厂商正加速填补InP（磷化铟）供给缺口，以应对硅光子技术竞争，台湾厂商同步卡位。硅光子与CPO依赖InP激光器与先进封装集成，材料与封装能力将成为下一代光互连竞争的关键。",
+      "title": "IDM补位InP缺口 硅光封装竞争升温",
+      "summary": "Digitimes报道，IDM厂商正加快填补InP（磷化铟）产能缺口，以应对硅光子技术竞争，台湾厂商亦积极卡位。硅光子依赖InP激光器与先进封装集成，材料与封装能力的补齐将影响800G/1.6T光模块及共封装光学（CPO）的产业化节奏。",
       "source": "Digitimes",
       "url": "https://www.digitimes.com/news/a20261230PD227/tsmc-inp-photonics-silicon-vpec.html",
       "heat": 25,
@@ -18,8 +18,20 @@
     },
     {
       "rank": 2,
-      "title": "CG Semi扩产先进封装，日产能目标1450万颗",
-      "summary": "CG Semi宣布扩大先进芯片封装业务，设定日产能1450万颗的目标。该扩产计划显示先进封装需求持续外溢，二线封测厂正通过提升产能抢占AI与消费电子芯片封装订单，行业供给格局趋于多元。",
+      "title": "渝企芯片封装“铜代银”突破降本路径",
+      "summary": "重庆企业披露芯片封装环节的“铜代银”技术突破，以铜替代银浆等材料降低封装成本。在封装材料价格波动与降本压力下，此类材料替代对引线框架、互连与基板环节的成本结构有实际意义，也体现国内封装材料端的工艺进展。",
+      "source": "搜狐网",
+      "url": "https://m.sohu.com/a/1121692259_120388781?scm",
+      "heat": 17,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1798592697000,
+      "region": "其他"
+    },
+    {
+      "rank": 3,
+      "title": "CG Semi扩产先进封装 日产能目标1450万颗",
+      "summary": "CG Semi宣布扩大先进芯片封装业务，目标日产能达1450万颗。该扩产计划显示封测环节正加速承接AI与消费电子芯片的封装需求，产能规模与爬坡节奏将成为观察封装供给紧张程度的一个参考指标。",
       "source": "Sahi",
       "url": "https://www.sahi.com/news/cg-semi-expands-advanced-chip-packaging-with-14-5-million-daily-unit-target",
       "heat": 12,
@@ -29,9 +41,9 @@
       "region": "其他"
     },
     {
-      "rank": 3,
-      "title": "台积电据报2027年一季度先进制程涨价5%-10%",
-      "summary": "TrendForce报道，台积电据传将在2027年一季度对先进制程提价5%-10%，市场关注其1月财报电话会指引。先进制程与CoWoS等先进封装产能持续紧张，涨价反映AI芯片需求强劲，也将推高下游客户成本。",
+      "rank": 4,
+      "title": "台积电传2027年一季度先进制程涨价5%至10%",
+      "summary": "TrendForce报道，台积电据传计划在2027年第一季度对先进制程报价上调5%至10%，市场关注其1月财报电话会的相关表态。先进制程与先进封装产能持续紧张，涨价将传导至AI芯片客户成本，也反映代工端议价能力仍强。",
       "source": "TrendForce",
       "url": "https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call/",
       "heat": 12,
@@ -41,9 +53,9 @@
       "region": "其他"
     },
     {
-      "rank": 4,
-      "title": "生益科技拟68.8亿元建苏州第二工厂加码先进封装材料",
-      "summary": "生益科技子公司拟投资约68.8亿元建设苏州第二工厂，加码AI服务器与先进封装用高端覆铜板等材料研发生产。高端覆铜板是先进封装基板与高速PCB的关键上游，扩产有助于缓解AI算力硬件材料供给紧张。",
+      "rank": 5,
+      "title": "生益科技68.8亿建苏州第二工厂加码先进封装材料",
+      "summary": "生益科技子公司拟投资约68.8亿元建设苏州第二工厂，重点加码AI服务器与先进封装用高端覆铜板等材料。覆铜板是封装基板的核心原材料，此次扩产指向高端材料国产化与AI算力需求，对先进封装材料供应链的供给结构有直接影响。",
       "source": "上海有色金属网",
       "url": "https://news.smm.cn/news/5HOCARIUSKTHQAVBGAYWZUY6LWKLNYWKG7KC2QY",
       "heat": 11,
@@ -53,21 +65,9 @@
       "region": "其他"
     },
     {
-      "rank": 5,
-      "title": "IDC预测2027年全球芯片收入达2.9万亿美元",
-      "summary": "IDC预测2027年全球芯片收入将达创纪录的2.9万亿美元。AI算力需求推动先进制程与先进封装产能扩张，封装测试环节价值量随之提升，行业景气度为封测厂扩产与技术升级提供支撑。",
-      "source": "EE Times Asia",
-      "url": "https://www.eetasia.com/idc-forecasts-global-chip-revenue-to-hit-record-2-9t-in-2027/",
-      "heat": 11,
-      "mediaCount": 1,
-      "lang": "en",
-      "pub": 1798511469000,
-      "region": "其他"
-    },
-    {
       "rank": 6,
       "title": "珠海规划150亿元先进封装项目",
-      "summary": "TrendForce报道，广东珠海规划投资约150亿元人民币建设先进封装项目。该项目落地将补充华南地区先进封装产能，反映地方政府与资本正加速布局Chiplet、2.5D等高端封装环节，以承接AI与高性能计算芯片需求。",
+      "summary": "TrendForce报道，广东珠海规划建设投资约150亿元人民币的先进封装项目。该项目若落地，将成为华南地区规模较大的先进封装产能布局之一，反映地方政府与资本正围绕Chiplet、2.5D等封装环节加大投入，对区域封测供给格局有实质影响。",
       "source": "TrendForce",
       "url": "https://www.trendforce.com/news/2026/12/29/news-advanced-packaging-project-with-rmb-15-billion-planned-in-zhuhai-of-chinas-guangdong-province/",
       "heat": 11,
@@ -78,20 +78,8 @@
     },
     {
       "rank": 7,
-      "title": "海光信息回应Chiplet话题：深算四号采用多芯粒架构",
-      "summary": "海光信息12月29日回应Chiplet先进封装话题，称深算四号采用多芯粒架构。国产高端算力芯片转向Chiplet设计，将带动2.5D/3D封装、中介层与先进测试需求，对国内封测产业链形成实质拉动。",
-      "source": "证券之星",
-      "url": "https://stock.stockstar.com/RB2026123000006962.shtml",
-      "heat": 10,
-      "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1798585396000,
-      "region": "其他"
-    },
-    {
-      "rank": 8,
       "title": "华天科技推进2.5D先进封装平台规模化量产",
-      "summary": "华天科技表示将持续加快先进封装技术研发与量产，重点推进2.5D技术平台规模化量产。2.5D是Chiplet与HBM集成的主流路径，国内封测厂推进量产有助于承接AI算力芯片封装需求，缩小与台积电CoWoS等海外平台的差距。",
+      "summary": "华天科技表示将持续加快先进封装技术研发与量产，重点推进2.5D技术平台规模化量产。2.5D是Chiplet与HBM集成的主流封装路线，该表态意味着国内封测厂正从技术验证转向产能落地，对国产先进封装供给能力具有指标意义。",
       "source": "搜狐网",
       "url": "https://m.sohu.com/a/1121406375_121157270?scm",
       "heat": 10,
@@ -101,9 +89,9 @@
       "region": "其他"
     },
     {
-      "rank": 9,
-      "title": "浙江芯片封测小巨人启动IPO，年产能超100亿颗",
-      "summary": "浙江一家芯片封测“小巨人”企业启动IPO，年产能超过100亿颗。封测环节资本化提速，募资有望用于扩产与先进封装技术升级，反映国内封测中小厂商正借资本市场加码产能与技术迭代。",
+      "rank": 8,
+      "title": "浙江芯片封测小巨人启动IPO 年产能超100亿颗",
+      "summary": "浙江一家芯片封测“小巨人”企业启动IPO，年产能超过100亿颗。封测环节资本开支密集，该企业上市将补充扩产资金，反映国内中小封测厂在成熟制程与分立器件封装领域的产能扩张与资本化趋势。",
       "source": "凤凰网财经",
       "url": "https://finance.ifeng.com/c/8zFvVWDhb5Y",
       "heat": 10,
@@ -113,9 +101,21 @@
       "region": "其他"
     },
     {
+      "rank": 9,
+      "title": "海光信息深算四号采用多芯粒架构",
+      "summary": "海光信息回应Chiplet先进封装话题时表示，深算四号采用多芯粒架构。这是国产高端算力芯片明确采用Chiplet路线的案例，意味着设计端对2.5D封装、die-to-die互连与测试提出更高要求，将带动国内先进封装与测试环节需求。",
+      "source": "证券之星",
+      "url": "https://stock.stockstar.com/RB2026123000006962.shtml",
+      "heat": 9,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1798585396000,
+      "region": "其他"
+    },
+    {
       "rank": 10,
-      "title": "Counterpoint：中介层成为弥合芯片互连鸿沟的关键",
-      "summary": "Counterpoint Research发布报告指出，中介层（Interposer）正成为弥合芯片间互连鸿沟的关键环节。随着Chiplet与HBM集成度提升，中介层尺寸、布线密度与良率成为2.5D封装的核心瓶颈，也带动相关材料与设备需求。",
+      "title": "Counterpoint解析插入层如何弥合封装鸿沟",
+      "summary": "Counterpoint Research发布关于插入层（Interposer）的分析，指出其作为2.5D/3D封装中连接逻辑die与HBM的关键结构，正成为弥合算力与存储带宽鸿沟的核心环节。该分析有助于理解先进封装中插入层产能与技术演进对AI芯片供给的约束。",
       "source": "Counterpoint Research",
       "url": "https://counterpointresearch.com/cn/insights/interposers-bridging-the-gap",
       "heat": 7,
