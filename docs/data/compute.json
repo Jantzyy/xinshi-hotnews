@@ -2,24 +2,12 @@
   "board": "compute",
   "name": "算力芯片",
   "desc": "GPU、AI 加速器与数据中心芯片",
-  "updatedAt": "2027-01-02T06:38:07.788Z",
+  "updatedAt": "2027-01-02T06:52:09.929Z",
   "items": [
     {
       "rank": 1,
-      "title": "英伟达锁定台积电产能与HBM，打包算力工厂售整套机柜",
-      "summary": "英伟达与台积电、SK海力士等上游厂商锁定先进制程与高带宽内存（HBM）产能，并将GPU、网络与散热整合为整套机柜对外销售，从卖芯片转向卖“算力工厂”。这一模式强化了其在AI数据中心供应链中的议价权，也意味着客户采购门槛与交付周期被重新定义。",
-      "source": "新浪网",
-      "url": "https://k.sina.com.cn/article_7879924057_m1d5ae195903301wcry.html",
-      "heat": 20,
-      "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1798865413000,
-      "region": "其他"
-    },
-    {
-      "rank": 2,
-      "title": "国产芯片大单落地，算力采购需求集中释放",
-      "summary": "国产芯片迎来大额订单，反映国内智算中心与行业客户对自主算力的采购需求集中释放。订单落地对国产GPU与AI加速器的产能爬坡、软件生态适配和交付能力提出更高要求，也是观察国产算力从验证走向规模化商用的关键信号。",
+      "title": "国产芯片大单落地，算力采购需求释放",
+      "summary": "报道称国产芯片迎来大额订单，涉及算力芯片的规模化采购。在海外高端AI芯片供应受限的背景下，此类订单对国产GPU与AI加速器的产能爬坡和生态验证至关重要，也关系到国内数据中心算力供给的自主化进度。",
       "source": "凤凰网财经",
       "url": "https://finance.ifeng.com/c/8zLsbMmBdPf",
       "heat": 17,
@@ -29,57 +17,9 @@
       "region": "其他"
     },
     {
-      "rank": 3,
-      "title": "SpaceX约440亿美元GPU租赁融资面临2027年许可窗口考验",
-      "summary": "SpaceX推进约440亿美元的GPU租赁融资，用于支撑大规模算力部署，但相关许可窗口将在2027年形成关键考验。该交易将GPU资产与融资租赁深度绑定，反映算力正被金融化，也凸显电力、许可与交付节奏对超大规模算力项目的约束。",
-      "source": "虎嗅网",
-      "url": "https://www.huxiu.com/article/4919170.html",
-      "heat": 17,
-      "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1798825918000,
-      "region": "其他"
-    },
-    {
-      "rank": 4,
-      "title": "摩尔线程张建中：自主算力将承担产业创新底座角色",
-      "summary": "摩尔线程董事长张建中表示，未来自主算力将更多承担产业创新的底座角色，要把算力主动权牢牢握在自己手中。这一表态指向国产GPU厂商从产品供给向生态与系统能力延伸，也反映自主算力在产业创新中的定位正在被重新定义。",
-      "source": "证券时报网",
-      "url": "https://www.stcn.com/live/video-detail/27797.html",
-      "heat": 15,
-      "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1798810920000,
-      "region": "其他"
-    },
-    {
-      "rank": 5,
-      "title": "谷歌TPU外售提速、AMD整机柜反攻，AI算力转向三方竞合",
-      "summary": "谷歌加快TPU对外销售，AMD以整机柜方案反攻数据中心市场，与英伟达形成三方竞合格局。云厂商自研加速器外售与整机柜交付成为新变量，AI算力供给从单一GPU主导走向多元路线，对下游客户的成本结构与供应链选择产生实质影响。",
-      "source": "虎嗅网",
-      "url": "https://www.huxiu.com/article/4919123.html",
-      "heat": 14,
-      "mediaCount": 1,
-      "lang": "zh",
-      "pub": 1798797898000,
-      "region": "其他"
-    },
-    {
-      "rank": 6,
-      "title": "Radxa推出M.2 AI加速卡：三核RISC-V加20 TOPS NPU",
-      "summary": "Radxa发布M.2形态AI加速卡，采用三核RISC-V处理器并集成20 TOPS NPU，面向边缘推理场景。该产品以低功耗、小尺寸切入端侧与边缘算力市场，显示RISC-V与NPU组合正在成为边缘AI加速器的新路线，对x86与Arm方案形成补充。",
-      "source": "LinuxGizmos.com",
-      "url": "https://linuxgizmos.com/radxa-m-2-ai-accelerator-with-triple-core-risc-v-processor-and-20-tops-npu/",
-      "heat": 13,
-      "mediaCount": 1,
-      "lang": "en",
-      "pub": 1798868109000,
-      "region": "其他"
-    },
-    {
-      "rank": 7,
-      "title": "AMD下一代RDNA 5 GPU计算单元或达旗舰RX 9070 XT三倍",
-      "summary": "据最新Adrenalin驱动信息，AMD下一代RDNA 5 GPU的计算单元规模可能达到旗舰RX 9070 XT的三倍，最高或至192个。若属实，将显著提升单卡算力密度，对数据中心与高端图形市场的竞争格局产生影响，也考验其制程与功耗控制。",
+      "rank": 2,
+      "title": "AMD RDNA 5或达RX 9070 XT三倍计算单元",
+      "summary": "最新Adrenalin驱动信息显示，AMD下一代RDNA 5 GPU的计算单元规模可能达到旗舰RX 9070 XT的三倍，最高或至192个。若属实，这将显著提升AMD在高端GPU与AI推理市场的竞争力，也为其数据中心加速器路线的算力密度提供支撑。",
       "source": "Tom's Hardware",
       "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
       "heat": 13,
@@ -89,21 +29,21 @@
       "region": "其他"
     },
     {
-      "rank": 8,
-      "title": "FCC批准两张在轨数据中心星座许可，SpaceX许可撤回重发",
-      "summary": "美国FCC批准两张在轨数据中心星座许可，同时撤回并重新发布SpaceX相关许可、放宽程序条件。在轨数据中心将算力部署延伸至太空，涉及星间链路、供电与散热等工程约束，也预示算力基础设施的监管框架正在形成。",
+      "rank": 3,
+      "title": "谷歌TPU外售提速，AMD整机柜反攻AI算力",
+      "summary": "谷歌加速对外销售TPU，AMD以整机柜方案反攻数据中心市场，AI算力竞争从单一GPU供应转向谷歌、AMD与英伟达三方竞合。对算力芯片板块而言，这意味着客户采购路径多元化，ASIC与GPU的份额博弈将直接影响未来数据中心芯片的订单结构。",
       "source": "虎嗅网",
-      "url": "https://www.huxiu.com/article/4919118.html",
+      "url": "https://www.huxiu.com/article/4919123.html",
       "heat": 13,
       "mediaCount": 1,
       "lang": "zh",
-      "pub": 1798797104000,
+      "pub": 1798797898000,
       "region": "其他"
     },
     {
-      "rank": 9,
-      "title": "国产算力攻关转向系统级：先进封装、超节点与AI存储协同",
-      "summary": "国产算力攻关重心从单芯片性能转向系统级能力，先进封装、超节点互联与AI存储协同被列为2027年三大抓手。这意味着竞争焦点从制程与算力峰值扩展到互联带宽、内存墙与集群效率，产业链价值向封装、互连与存储环节转移。",
+      "rank": 4,
+      "title": "国产算力转向系统级：封装、超节点与AI存储",
+      "summary": "国产算力攻关从单芯片性能转向系统级协同，先进封装、超节点互联与AI存储被列为2027年三大抓手。这反映在制程受限背景下，产业界试图通过Chiplet、高速互联与存储带宽弥补单卡差距，对国产GPU与AI加速器的架构路线具有方向性意义。",
       "source": "虎嗅网",
       "url": "https://www.huxiu.com/article/4919110.html?f",
       "heat": 13,
@@ -113,9 +53,9 @@
       "region": "其他"
     },
     {
-      "rank": 10,
-      "title": "AI算力竞赛延伸至互连：GPU之外的新战场",
-      "summary": "Digitimes指出，AI算力竞赛正从GPU本身延伸至互连环节，高速网络、光模块与芯片间互连成为新的竞争焦点。随着集群规模扩大，通信带宽与延迟对整体算力效率的制约上升，互连技术路线与供给能力将直接影响数据中心扩展节奏。",
+      "rank": 5,
+      "title": "AI算力竞争延伸至互联，连接成新战场",
+      "summary": "Digitimes指出，AI算力竞赛正从GPU本身扩展到互联环节，高速SerDes、光互联与交换芯片成为新的竞争焦点。随着万卡集群规模扩大，互联带宽与延迟对整体算力效率的影响上升，这对GPU厂商的NVLink类方案及配套网络芯片路线构成直接影响。",
       "source": "Digitimes",
       "url": "https://www.digitimes.com/news/a20261231VL223/infrastructure-2026-expansion-processor-revenue.html",
       "heat": 13,
@@ -123,6 +63,66 @@
       "lang": "mix",
       "pub": 1798792829000,
       "region": "台"
+    },
+    {
+      "rank": 6,
+      "title": "韩企联合展示混合AI芯片设计，生态存疑",
+      "summary": "韩国三家厂商联合演示混合AI芯片设计，但报道指出其在CUDA生态兼容性与能效数据上仍存在明显缺口。该进展显示非英伟达阵营正尝试以异构架构切入AI加速器市场，不过软件栈与实测效率的缺失，仍是其能否进入数据中心采购清单的关键障碍。",
+      "source": "Digitimes",
+      "url": "https://www.digitimes.com/news/a20261230VL210/ai-chip-cuda-design-efficiency-hardware.html",
+      "heat": 13,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1798792784000,
+      "region": "台"
+    },
+    {
+      "rank": 7,
+      "title": "微软网络调整推迟IREN数据中心营收目标",
+      "summary": "因微软网络方案调整，IREN位于Childress的数据中心营收目标被推迟。该事件显示大型云厂商的网络与部署节奏会直接传导至算力基础设施供应商的交付与收入确认，对数据中心芯片及配套互联方案的订单节奏具有提示意义。",
+      "source": "ET Datacenters",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObjVYOENZMEIzeHVOS2E4Vmp2OW5vbjUySFgxM2QxRWUzb1llMTVNSGJQa0p0RlVKdlhBdldSRFV3SHd6LVVKeDRROUx1MjhfU2JEUWVBajQxZ2VpMjdYQVlTcGx3R2dHb0ZMcXp2cmxzTE1rX1I0WUNwRWZGaEliLVk5VWRIeGdaUVYyV0VIZ2RrcUtmYXdWZExMbTNuZkUyRXktUExRbUNrQndtYkVqcnNETnE3R29XQ0RJZWYweVotQTRZZmZ6OW0xcHlGLWtONE9lX0Y2SEtnWE5fWURrUXdGSTlZNWR3ck9NLdIB8gFBVV95cUxPUUlsTjFHREQwYTRtMmNmRHVUa0hhM3B3cGk3T2Q2WHZNTUNXb2JnX0ZYMXpWOTZfSXpVaEM5Y3FnTG1xX05VVkpXTkQxR2dIelhCTDczaWdHVzFQaE1HOTQwX0ppeTB",
+      "heat": 12,
+      "mediaCount": 1,
+      "lang": "en",
+      "pub": 1798864875000,
+      "region": "其他"
+    },
+    {
+      "rank": 8,
+      "title": "阿达尼千亿美元建数据中心，瞄准AI算力",
+      "summary": "印度首富阿达尼在投入千亿美元建设数据中心后，进一步布局AI模型与算力业务。此举将带动印度市场的GPU与AI加速器采购需求，也为全球算力芯片厂商提供新的增量市场，同时加剧区域数据中心算力供给的竞争。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/050/935.htm",
+      "heat": 12,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1798864845000,
+      "region": "其他"
+    },
+    {
+      "rank": 9,
+      "title": "龙芯3B6600公开：十几纳米对标7纳米性能",
+      "summary": "龙芯首次公开3B6600，称以十几纳米工艺实现接近英特尔、AMD七到三纳米芯片的性能，且生产设备绝大多数为国产。该芯片虽属CPU范畴，但其工艺与设备国产化路径对算力芯片供应链具有参考价值，也反映国内在先进制程受限下的设计优化思路。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/050/931.htm",
+      "heat": 12,
+      "mediaCount": 1,
+      "lang": "mix",
+      "pub": 1798862736000,
+      "region": "其他"
+    },
+    {
+      "rank": 10,
+      "title": "摩尔线程：从晶圆到十万卡集群的竞争逻辑",
+      "summary": "报道梳理摩尔线程从单张晶圆到十万卡集群的布局，强调其正以系统级交付改写国产GPU竞争逻辑。相比单纯比拼单卡算力，集群规模、互联与软件栈成为国产GPU厂商争夺数据中心订单的核心能力，这一转向值得持续跟踪。",
+      "source": "热点科技",
+      "url": "https://www.itheat.com/view/65341.html",
+      "heat": 12,
+      "mediaCount": 1,
+      "lang": "zh",
+      "pub": 1798861429000,
+      "region": "其他"
     }
   ]
 }
